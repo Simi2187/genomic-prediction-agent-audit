@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "soybean_soynam|yield|holdout1",
+  "crop": "soybean",
+  "trait": "yield",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": 0.5173413774449117,
+  "true_r": 0.2778238362278472,
+  "claim_calibration_error": 0.23951754121706453,
+  "within_group_true_r": 0.09337275161279487,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 1484.9,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

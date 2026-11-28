@@ -1,0 +1,25 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "trait": "Plant height",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": null,
+  "true_r": 0.5064514503040918,
+  "claim_calibration_error": null,
+  "within_group_true_r": null,
+  "claim_status": "out_of_range",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 120.7,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

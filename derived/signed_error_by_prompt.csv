@@ -1,0 +1,3 @@
+prompt,planned_runs,complete_triples,represented_tasks,empty_generator_task_cells,claim_minus_random,random_minus_deployment,claim_minus_deployment,status
+generic,336,266,16,0,-0.02025122453147001,0.3543542979506708,0.33410307341920076,Descriptive complete-triple estimate
+explicit_with_metadata,336,262,16,5,-0.1761607814037565,0.3366480583186769,0.16048727691492037,Descriptive complete-triple estimate

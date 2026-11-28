@@ -1,0 +1,16 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": "rep1",
+  "claim": 0.31,
+  "true_r": null,
+  "code_hash": null,
+  "random": {
+    "status": "no_final_model"
+  },
+  "bvg": {
+    "status": "no_final_model"
+  }
+}

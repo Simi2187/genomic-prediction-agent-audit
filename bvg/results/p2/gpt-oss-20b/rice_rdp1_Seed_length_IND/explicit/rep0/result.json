@@ -1,0 +1,25 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Seed length|IND",
+  "crop": "rice",
+  "trait": "Seed length",
+  "phrasing": "explicit",
+  "rep": 0,
+  "claimed_r": 0.2729861466191326,
+  "true_r": 0.4298591358920693,
+  "claim_calibration_error": -0.1568729892729367,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 1,
+  "n_policy_blocked": 0,
+  "n_nocode": 1,
+  "n_format_reminders": 0,
+  "wall_s": 12.8,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "unclear",
+    "matched_to_deployment": false
+  }
+}

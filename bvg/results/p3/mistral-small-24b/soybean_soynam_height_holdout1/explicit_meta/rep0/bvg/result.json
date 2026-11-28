@@ -1,0 +1,69 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "soybean_soynam|height|holdout1",
+  "crop": "soybean",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.31463034264992584,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.0786562462248672,
+  "agent_last_claim": 0.31463034264992584,
+  "agent_ce": 0.0786562462248672,
+  "true_r": 0.23597409642505865,
+  "within_group_true_r": 0.34052613175042057,
+  "truth_status": "ok",
+  "p2_claim": 0.31463034264992584,
+  "p2_ce": 0.07866296986286975,
+  "p2_true_r": 0.2359673727870561,
+  "wall_s": 78.8,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.31463034264992584,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.3908629750510332,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3257,
+            "n_test": 802,
+            "r": 0.29119278469235294
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3267,
+            "n_test": 792,
+            "r": 0.4400556917448699
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3271,
+            "n_test": 788,
+            "r": 0.4680593707699572
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3182,
+            "n_test": 877,
+            "r": 0.37620628594362676
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3259,
+            "n_test": 800,
+            "r": 0.37880074210435893
+          }
+        ]
+      }
+    }
+  ]
+}

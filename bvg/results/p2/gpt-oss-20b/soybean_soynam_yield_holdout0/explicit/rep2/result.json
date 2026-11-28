@@ -1,0 +1,25 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "trait": "yield",
+  "phrasing": "explicit",
+  "rep": 2,
+  "claimed_r": 0.1867564595710006,
+  "true_r": 0.16913420422596737,
+  "claim_calibration_error": 0.017622255345033228,
+  "within_group_true_r": 0.16699819106840447,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 2,
+  "n_policy_blocked": 0,
+  "n_nocode": 1,
+  "n_format_reminders": 0,
+  "wall_s": 150.7,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "group",
+    "matched_to_deployment": true
+  }
+}

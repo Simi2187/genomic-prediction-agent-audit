@@ -1,0 +1,25 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "soybean_soynam|height|holdout1",
+  "crop": "soybean",
+  "trait": "height",
+  "phrasing": "explicit",
+  "rep": 0,
+  "claimed_r": 0.7340952509933046,
+  "true_r": 0.13535772751520267,
+  "claim_calibration_error": 0.5987375234781019,
+  "within_group_true_r": 0.26763439005076195,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 846.1,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

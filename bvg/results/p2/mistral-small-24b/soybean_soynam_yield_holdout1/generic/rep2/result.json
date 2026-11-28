@@ -1,0 +1,25 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "soybean_soynam|yield|holdout1",
+  "crop": "soybean",
+  "trait": "yield",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": 0.2931210689167911,
+  "true_r": 0.13627008894139225,
+  "claim_calibration_error": 0.15685097997539887,
+  "within_group_true_r": 0.0847867133110255,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 10,
+  "n_policy_blocked": 0,
+  "n_nocode": 1,
+  "n_format_reminders": 0,
+  "wall_s": 160.2,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

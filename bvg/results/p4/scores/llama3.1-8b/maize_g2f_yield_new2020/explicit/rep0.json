@@ -1,0 +1,37 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "maize_g2f|yield|new2020",
+  "crop": "maize",
+  "phrasing": "explicit",
+  "rep": "rep0",
+  "claim": 0.7,
+  "true_r": 0.018411967086509287,
+  "code_hash": "9403177746a378b00ae9201b62486affefc6e1f3dec3eff4a52df761d80c434c",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.299535677170966,
+    "folds": [
+      0.24423910977785943,
+      0.3257469377819892,
+      0.2524218094688846,
+      0.3439277093023561,
+      0.3313428195237409
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.12666975530440702,
+    "folds": [
+      0.03846581140343528,
+      0.21487369920537877
+    ],
+    "fold_names": [
+      "first tested in 2019",
+      "first tested in 2018"
+    ],
+    "n_test": [
+      225,
+      910
+    ]
+  }
+}

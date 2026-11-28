@@ -1,0 +1,112 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "phrasing": "explicit_meta",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.3779656746470134,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.23587909784484504,
+  "agent_last_claim": 0.3779656746470134,
+  "agent_ce": 0.23587909784484504,
+  "true_r": 0.14208657680216838,
+  "within_group_true_r": 0.3405843883042134,
+  "truth_status": "ok",
+  "p2_claim": 0.3779656746470134,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 187.5,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.3779656746470134,
+      "accept": false,
+      "evidence": {
+        "status": "insufficient_evidence",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": null
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": null
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": null
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": null
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": null
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.3779656746470134,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.3885441722210914,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.17415055036350297
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.28901382203614306
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.47881115968014726
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.45123305014484044
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.5495122788808231
+          }
+        ]
+      }
+    }
+  ]
+}

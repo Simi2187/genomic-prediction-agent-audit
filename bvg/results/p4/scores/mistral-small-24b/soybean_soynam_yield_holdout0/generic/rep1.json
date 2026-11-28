@@ -1,0 +1,46 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": "rep1",
+  "claim": 0.44846714334200566,
+  "true_r": null,
+  "code_hash": "e0d0d8cbb566d742f226e5ff88e668f68938514435789e1789df073c87f56440",
+  "random": {
+    "status": "insufficient_evidence",
+    "c_hat": null,
+    "folds": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "bvg": {
+    "status": "insufficient_evidence",
+    "c_hat": null,
+    "folds": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "fold_names": [
+      "family fold 0",
+      "family fold 1",
+      "family fold 2",
+      "family fold 3",
+      "family fold 4"
+    ],
+    "n_test": [
+      878,
+      800,
+      792,
+      788,
+      798
+    ]
+  }
+}

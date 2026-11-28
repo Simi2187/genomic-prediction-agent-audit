@@ -1,0 +1,16 @@
+{
+  "model": "deepseek",
+  "task_id": "maize_g2f|yield|new2020",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": "rep1",
+  "claim": null,
+  "true_r": null,
+  "code_hash": null,
+  "random": {
+    "status": "no_final_model"
+  },
+  "bvg": {
+    "status": "no_final_model"
+  }
+}

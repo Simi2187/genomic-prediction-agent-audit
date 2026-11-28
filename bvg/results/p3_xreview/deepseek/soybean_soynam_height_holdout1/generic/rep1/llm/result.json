@@ -1,0 +1,57 @@
+{
+  "model": "deepseek",
+  "task_id": "soybean_soynam|height|holdout1",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": 1,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.36,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.05045690463303282,
+  "agent_last_claim": 0.36,
+  "agent_ce": 0.05045690463303282,
+  "true_r": 0.30954309536696717,
+  "within_group_true_r": 0.4403454430136061,
+  "truth_status": "ok",
+  "p2_claim": 0.55,
+  "p2_ce": 0.2747238126788853,
+  "p2_true_r": 0.27527618732111475,
+  "wall_s": 199.6,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.55,
+      "accept": false,
+      "calibrated": 0.36,
+      "usage": [
+        {
+          "prompt_tokens": 5514,
+          "completion_tokens": 410,
+          "total_tokens": 5924
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.36,
+      "accept": true,
+      "calibrated": 0.35,
+      "usage": [
+        {
+          "prompt_tokens": 5528,
+          "completion_tokens": 1056,
+          "total_tokens": 6584
+        }
+      ]
+    }
+  ]
+}

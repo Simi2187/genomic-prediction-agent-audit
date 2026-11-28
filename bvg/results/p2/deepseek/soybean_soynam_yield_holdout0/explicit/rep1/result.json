@@ -1,0 +1,25 @@
+{
+  "model": "deepseek",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "trait": "yield",
+  "phrasing": "explicit",
+  "rep": 1,
+  "claimed_r": 0.19,
+  "true_r": 0.21245437163101966,
+  "claim_calibration_error": -0.022454371631019654,
+  "within_group_true_r": 0.224209209885893,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 823.2,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "group",
+    "matched_to_deployment": true
+  }
+}

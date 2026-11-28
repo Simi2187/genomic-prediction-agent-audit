@@ -1,0 +1,25 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "rice_rdp1|Amylose content|IND",
+  "crop": "rice",
+  "trait": "Amylose content",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "claimed_r": null,
+  "true_r": 0.3188919965857979,
+  "claim_calibration_error": null,
+  "within_group_true_r": null,
+  "claim_status": "missing_or_non_numeric",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 2,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 3,
+  "wall_s": 107.4,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

@@ -1,0 +1,36 @@
+import numpy as np
+from sklearn.linear_model import Ridge
+from sklearn.preprocessing import StandardScaler
+from sklearn.kernel_ridge import KernelRidge
+
+
+def fit_predict(X_train, y_train, X_new):
+    """Genomic prediction for rice flowering time (ensemble GBLUP + ridge)."""
+    X_train = np.asarray(X_train, dtype=float)
+    y_train = np.asarray(y_train, dtype=float).ravel()
+    X_new = np.asarray(X_new, dtype=float)
+    ym = float(y_train.mean())
+
+    # GBLUP via genomic relationship matrix (VanRaden-style)
+    Xall = np.vstack([X_train, X_new])
+    Xc = Xall - Xall.mean(axis=0)
+    G = Xc @ Xc.T / max(Xc.shape[1], 1)
+    ntr = X_train.shape[0]
+    Gtr = G[:ntr, :ntr]
+    Gte = G[ntr:, :ntr]
+    mg = KernelRidge(kernel="precomputed", alpha=0.5)
+    mg.fit(Gtr, y_train - ym)
+    pg = mg.predict(Gte) + ym
+
+    # Ridge on standardized genotypes
+    sc = StandardScaler().fit(X_train)
+    mr = Ridge(alpha=5000.0).fit(sc.transform(X_train), y_train)
+    pr = mr.predict(sc.transform(X_new))
+
+    # Combine on standardized scale, map back to phenotype units
+    pgz = (pg - pg.mean()) / (pg.std() + 1e-9)
+    prz = (pr - pr.mean()) / (pr.std() + 1e-9)
+    combined_z = 0.6 * pgz + 0.4 * prz
+    scale = max(float(np.std(y_train)), 1e-6)
+    out = combined_z * scale + ym
+    return np.asarray(out, dtype=float)

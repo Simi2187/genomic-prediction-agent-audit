@@ -1,0 +1,25 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "trait": "Plant height",
+  "phrasing": "explicit",
+  "rep": 0,
+  "claimed_r": 0.67394209063417,
+  "true_r": 0.35219179322406907,
+  "claim_calibration_error": 0.3217502974101009,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 206.1,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

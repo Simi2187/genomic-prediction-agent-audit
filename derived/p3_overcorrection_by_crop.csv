@@ -1,0 +1,5 @@
+crop,initially_overestimated,paired_evaluable,random_evaluable,random_overcorrected,paired_random_overcorrected,matched_evaluable,matched_overcorrected,paired_matched_overcorrected
+rice,201,195,197,0,0,199,61,61
+soybean,147,142,146,0,0,142,2,2
+maize,39,37,38,0,0,38,16,16
+all,387,374,381,0,0,379,79,79

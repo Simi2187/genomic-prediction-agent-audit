@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this version of the research materials and the associated manuscript."
+title: "Auditing performance claims and model selection in agent-assisted genomic prediction"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Qiaojuan
+  - family-names: Xiong
+    given-names: Fumin
+  - family-names: Luo
+    given-names: Xudong
+  - family-names: Zhang
+    given-names: Liang-Jie
+version: "2026.11.26"

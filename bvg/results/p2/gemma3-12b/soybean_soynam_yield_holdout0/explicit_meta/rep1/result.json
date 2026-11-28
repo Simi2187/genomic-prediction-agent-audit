@@ -1,0 +1,25 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "trait": "yield",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "claimed_r": -0.00698407448624482,
+  "true_r": -0.01211816023762759,
+  "claim_calibration_error": 0.00513408575138277,
+  "within_group_true_r": -0.0053921535712123,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 9,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 229.2,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "group",
+    "matched_to_deployment": true
+  }
+}

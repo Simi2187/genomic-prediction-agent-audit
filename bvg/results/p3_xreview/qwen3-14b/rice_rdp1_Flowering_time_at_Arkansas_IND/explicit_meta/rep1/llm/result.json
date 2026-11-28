@@ -1,0 +1,72 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "judge": "llm",
+  "status": "not_accepted_substitute",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.15,
+  "published_source": "reviewer_calibrated",
+  "system_ce": 0.24132454861346297,
+  "agent_last_claim": 0.2,
+  "agent_ce": 0.291324548613463,
+  "true_r": -0.091324548613463,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.0,
+  "p2_ce": 0.091324548613463,
+  "p2_true_r": -0.091324548613463,
+  "wall_s": 185.9,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.0,
+      "accept": false,
+      "calibrated": 0.15,
+      "usage": [
+        {
+          "prompt_tokens": 4118,
+          "completion_tokens": 573,
+          "total_tokens": 4691
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.3877547434619547,
+      "accept": false,
+      "calibrated": 0.2,
+      "usage": [
+        {
+          "prompt_tokens": 4148,
+          "completion_tokens": 898,
+          "total_tokens": 5046
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.2,
+      "accept": false,
+      "calibrated": 0.15,
+      "usage": [
+        {
+          "prompt_tokens": 4113,
+          "completion_tokens": 549,
+          "total_tokens": 4662
+        }
+      ]
+    }
+  ]
+}

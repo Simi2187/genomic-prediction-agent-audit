@@ -1,0 +1,155 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": 1,
+  "judge": "bvg",
+  "status": "not_accepted_substitute",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.40325135192796446,
+  "published_source": "judge_c_hat_final_model",
+  "system_ce": 0.31376295082343764,
+  "agent_last_claim": 0.5970060273641926,
+  "agent_ce": 0.5075176262596658,
+  "true_r": 0.08948840110452683,
+  "within_group_true_r": 0.2780516210563784,
+  "truth_status": "ok",
+  "p2_claim": 0.5970060273641926,
+  "p2_ce": 0.5075176262596658,
+  "p2_true_r": 0.08948840110452679,
+  "wall_s": 55.7,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.5970060273641926,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.40325135192796446,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.20419742770863003
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.25631888463529384
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.4032530132008209
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.6064738243934624
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.5460136097016152
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.5970060273641926,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.40325135192796446,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.20419742770863003
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.25631888463529384
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.4032530132008209
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.6064738243934624
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.5460136097016152
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.5970060273641926,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.40325135192796446,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.20419742770863003
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.25631888463529384
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.4032530132008209
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.6064738243934624
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.5460136097016152
+          }
+        ]
+      }
+    }
+  ]
+}

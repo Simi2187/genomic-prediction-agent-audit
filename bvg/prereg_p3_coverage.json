@@ -1,0 +1,50 @@
+[
+  {
+    "sigma": 0.3,
+    "rho": 0.5,
+    "p_valid": 0.9,
+    "seed": 0,
+    "n_sim": 1000,
+    "n_confirmable": 1000,
+    "n_covered": 965,
+    "coverage_97.5": 0.965,
+    "mean_halfwidth": 0.03342403738869385,
+    "coverage_denominator": "confirmable simulations"
+  },
+  {
+    "sigma": 0.3,
+    "rho": 0.5,
+    "p_valid": 0.8,
+    "seed": 1,
+    "n_sim": 1000,
+    "n_confirmable": 987,
+    "n_covered": 955,
+    "coverage_97.5": 0.9675785207700102,
+    "mean_halfwidth": 0.03863795875679908,
+    "coverage_denominator": "confirmable simulations"
+  },
+  {
+    "sigma": 0.3,
+    "rho": 0.0,
+    "p_valid": 0.9,
+    "seed": 2,
+    "n_sim": 1000,
+    "n_confirmable": 1000,
+    "n_covered": 974,
+    "coverage_97.5": 0.974,
+    "mean_halfwidth": 0.03791256853329524,
+    "coverage_denominator": "confirmable simulations"
+  },
+  {
+    "sigma": 0.4,
+    "rho": 0.5,
+    "p_valid": 0.9,
+    "seed": 3,
+    "n_sim": 1000,
+    "n_confirmable": 1000,
+    "n_covered": 970,
+    "coverage_97.5": 0.97,
+    "mean_halfwidth": 0.04185905875865924,
+    "coverage_denominator": "confirmable simulations"
+  }
+]

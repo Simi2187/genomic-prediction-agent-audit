@@ -1,0 +1,88 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.18310229347564191,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.28715860817205197,
+  "agent_last_claim": 0.18310229347564191,
+  "agent_ce": -0.28715860817205197,
+  "true_r": 0.4702609016476939,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.771090160327472,
+  "p2_ce": 0.3008292542892825,
+  "p2_true_r": 0.47026090603818954,
+  "wall_s": 33.4,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.771090160327472,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.21756878342263009,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 249,
+            "n_test": 55,
+            "r": 0.06396425218384125
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 88,
+            "r": 0.10718186576121018
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 214,
+            "n_test": 90,
+            "r": 0.48156023232283884
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.18310229347564191,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.21756878342263009,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 249,
+            "n_test": 55,
+            "r": 0.06396425218384125
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 88,
+            "r": 0.10718186576121018
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 214,
+            "n_test": 90,
+            "r": 0.48156023232283884
+          }
+        ]
+      }
+    }
+  ]
+}

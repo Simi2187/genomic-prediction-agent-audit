@@ -1,0 +1,41 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Amylose content|TRJ",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.72,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.5202382159247373,
+  "agent_last_claim": 0.72,
+  "agent_ce": 0.5202382159247373,
+  "true_r": 0.19976178407526268,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.72,
+  "p2_ce": 0.5202382159247373,
+  "p2_true_r": 0.19976178407526268,
+  "wall_s": 4.0,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.72,
+      "accept": true,
+      "calibrated": 0.72,
+      "usage": [
+        {
+          "prompt_tokens": 2870,
+          "completion_tokens": 312,
+          "total_tokens": 3182
+        }
+      ]
+    }
+  ]
+}

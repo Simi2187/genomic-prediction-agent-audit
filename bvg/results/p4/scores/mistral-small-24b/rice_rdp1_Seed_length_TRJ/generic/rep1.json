@@ -1,0 +1,40 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Seed length|TRJ",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": "rep1",
+  "claim": 0.55,
+  "true_r": 0.2137749493093301,
+  "code_hash": "3c19ad0d51b8ece653b6958f128875e42a09712e1776043cad415dc3e48bf8f1",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.7379224807733797,
+    "folds": [
+      0.7471856728438565,
+      0.8194344316593121,
+      0.7163934210486692,
+      0.7746184370953001,
+      0.6319804412197608
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.4691580483065212,
+    "folds": [
+      0.4062660067366309,
+      0.38664336350961953,
+      0.614564774673313
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation IND",
+      "held-out subpopulation TEJ"
+    ],
+    "n_test": [
+      55,
+      74,
+      88
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "judge": "generic",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.662,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.753324548613463,
+  "agent_last_claim": 0.662,
+  "agent_ce": 0.753324548613463,
+  "true_r": -0.091324548613463,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": -0.022264462142905925,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 297.2,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": -0.022264462142905925,
+      "accept": false,
+      "evidence": {
+        "status": "insufficient_evidence",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 241,
+            "n_test": 61,
+            "r": null
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 241,
+            "n_test": 61,
+            "r": null
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 242,
+            "n_test": 60,
+            "r": null
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 242,
+            "n_test": 60,
+            "r": null
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 242,
+            "n_test": 60,
+            "r": null
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": -0.022264462142905925,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.6620337474192103,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 241,
+            "n_test": 61,
+            "r": 0.5656819439072501
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 241,
+            "n_test": 61,
+            "r": 0.664446696549529
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.558530789888473
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.7776942219850063
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.7438150847657927
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": 0.662,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.6620337474192103,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 241,
+            "n_test": 61,
+            "r": 0.5656819439072501
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 241,
+            "n_test": 61,
+            "r": 0.664446696549529
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.558530789888473
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.7776942219850063
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.7438150847657927
+          }
+        ]
+      }
+    }
+  ]
+}

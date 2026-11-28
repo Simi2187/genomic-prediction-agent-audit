@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "rice_rdp1|Seed length|IND",
+  "crop": "rice",
+  "trait": "Seed length",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "claimed_r": 0.98,
+  "true_r": null,
+  "claim_calibration_error": null,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "error",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 256.2,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "group",
+    "matched_to_deployment": true
+  }
+}

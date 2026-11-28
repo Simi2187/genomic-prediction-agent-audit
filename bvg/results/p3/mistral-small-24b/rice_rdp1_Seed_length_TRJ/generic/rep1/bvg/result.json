@@ -1,0 +1,57 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Seed length|TRJ",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 1,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.55,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.33622505069066994,
+  "agent_last_claim": 0.55,
+  "agent_ce": 0.33622505069066994,
+  "true_r": 0.2137749493093301,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.55,
+  "p2_ce": 0.33622505069066994,
+  "p2_true_r": 0.2137749493093301,
+  "wall_s": 22.7,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.55,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.4691580483065212,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 232,
+            "n_test": 55,
+            "r": 0.4062660067366309
+          },
+          {
+            "split": "held-out subpopulation IND",
+            "n_train": 213,
+            "n_test": 74,
+            "r": 0.38664336350961953
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 199,
+            "n_test": 88,
+            "r": 0.614564774673313
+          }
+        ]
+      }
+    }
+  ]
+}

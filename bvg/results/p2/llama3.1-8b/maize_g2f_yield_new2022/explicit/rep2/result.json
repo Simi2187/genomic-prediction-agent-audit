@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "trait": "yield",
+  "phrasing": "explicit",
+  "rep": 2,
+  "claimed_r": 0.6505638573675571,
+  "true_r": 0.4076783485209462,
+  "claim_calibration_error": 0.24288550884661086,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 3440.8,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

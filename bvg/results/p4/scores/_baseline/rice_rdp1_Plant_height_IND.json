@@ -1,0 +1,38 @@
+{
+  "model": "baseline",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "claim": null,
+  "true_r": 0.4170525689944404,
+  "code_hash": "42ceb3a5afa090e970b3747d157a6d04e8f0f5dd77161dc79fcd3bd0a6427794",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.776633778083882,
+    "folds": [
+      0.7611365408794567,
+      0.7830770340817338,
+      0.8527419120336537,
+      0.7697798330758517,
+      0.7164335703487144
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.15951112522562297,
+    "folds": [
+      -0.2418984997896438,
+      0.20778235031850995,
+      0.5126495251480028
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation TEJ",
+      "held-out subpopulation TRJ"
+    ],
+    "n_test": [
+      55,
+      88,
+      90
+    ]
+  }
+}

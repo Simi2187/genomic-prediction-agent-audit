@@ -1,0 +1,673 @@
+prompt,crop,task,generator,replicate,claim,random_score,deployment_score
+explicit_with_metadata,maize,maize_g2f|yield|new2020,deepseek,0,,0.5758527495995069,0.2594874278290602
+explicit_with_metadata,maize,maize_g2f|yield|new2020,deepseek,1,,,
+explicit_with_metadata,maize,maize_g2f|yield|new2020,deepseek,2,0.373,0.5815750490435176,0.294746031725544
+generic,maize,maize_g2f|yield|new2020,deepseek,0,0.5,0.5774527668139026,0.30732898048730783
+generic,maize,maize_g2f|yield|new2020,deepseek,1,0.5947,0.5815894301820644,0.29469157504779026
+generic,maize,maize_g2f|yield|new2020,deepseek,2,0.573,0.5818030891551211,0.29321968988149344
+explicit_with_metadata,maize,maize_g2f|yield|new2022,deepseek,0,0.64,0.6338829856089631,0.5411243516651951
+explicit_with_metadata,maize,maize_g2f|yield|new2022,deepseek,1,0.65,0.6366270228003035,0.4609821828133812
+explicit_with_metadata,maize,maize_g2f|yield|new2022,deepseek,2,0.282,0.4365822759820987,0.2765272354051574
+generic,maize,maize_g2f|yield|new2022,deepseek,0,0.64,0.6372947763790698,0.4958315100306073
+generic,maize,maize_g2f|yield|new2022,deepseek,1,0.62,0.6372947763790702,0.4958315100306025
+generic,maize,maize_g2f|yield|new2022,deepseek,2,0.55,0.6338829856089631,0.5411243516651951
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,deepseek,0,0.38,0.744285774157086,-0.017494709063071493
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,deepseek,1,0.28,0.7960693326919459,-0.10089781924224998
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,deepseek,2,0.392,0.722789645157,0.01060444187438699
+generic,rice,rice_rdp1|Amylose content|IND,deepseek,0,0.8,0.8062068950384645,0.14680345005798456
+generic,rice,rice_rdp1|Amylose content|IND,deepseek,1,0.7830995227603006,0.7939212442057624,0.14598016476479403
+generic,rice,rice_rdp1|Amylose content|IND,deepseek,2,0.795,0.8175667433564499,0.10914767147124937
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,deepseek,0,0.72,0.790600464435361,0.19976178407526268
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,deepseek,1,0.373,0.7457718883748745,0.137403812252204
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,deepseek,2,0.26,0.8018040026581339,0.2703730223218147
+generic,rice,rice_rdp1|Amylose content|TRJ,deepseek,0,0.8,0.8014859314746741,0.27193738868413636
+generic,rice,rice_rdp1|Amylose content|TRJ,deepseek,1,0.8084,0.803503106538809,0.2726265266504041
+generic,rice,rice_rdp1|Amylose content|TRJ,deepseek,2,0.8,0.8110907617162543,0.4463931454806436
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,deepseek,0,0.335,0.6780118675464557,-0.07839812284180914
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,deepseek,1,0.231,0.6517381105749486,0.029771054707751304
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,deepseek,2,0.396,0.656476323276051,0.17898080029967475
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,deepseek,0,0.6822,0.6580330761444415,0.09296302910989639
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,deepseek,1,0.695,0.6861351851896761,-0.03371476730643041
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,deepseek,2,0.67,0.6557069083951623,0.15450103585714128
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,deepseek,0,0.43,0.6638777599100558,0.24116486437278756
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,deepseek,1,0.36,0.6792507644768386,0.28608452622142255
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,deepseek,2,0.278,0.6830161390104997,0.29310323682008405
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,deepseek,0,0.6757,0.6669498999241739,0.22073796067073115
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,deepseek,1,0.6755718786080138,0.6800307594987529,0.28843069757491074
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,deepseek,2,0.69,0.7007681919524795,0.30921243891365763
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,deepseek,0,0.25,0.7657210758445305,0.39845197103488783
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,deepseek,1,0.25,0.7518976102100247,0.3016330663671379
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,deepseek,2,0.29,0.7470940487323199,0.2881752368405844
+generic,rice,rice_rdp1|Plant height|IND,deepseek,0,0.78,0.7850413406065013,0.34954564576665026
+generic,rice,rice_rdp1|Plant height|IND,deepseek,1,0.65,0.7769205426606834,0.42141805919137765
+generic,rice,rice_rdp1|Plant height|IND,deepseek,2,0.7845,0.7769205426606837,0.42141805919137765
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,deepseek,0,0.34,0.6758065614401132,0.4484802252749765
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,deepseek,1,0.29,0.6407365962643994,0.4054132232575914
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,deepseek,2,0.02400571022682168,0.7616442472724968,0.5063161062987765
+generic,rice,rice_rdp1|Plant height|TRJ,deepseek,0,0.573,0.7611034423595188,0.5313413978312426
+generic,rice,rice_rdp1|Plant height|TRJ,deepseek,1,0.738,0.7578099118116726,0.5416749680415894
+generic,rice,rice_rdp1|Plant height|TRJ,deepseek,2,0.73,0.7627609485466639,0.5302749151049605
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,deepseek,0,0.3419,0.7243030084602549,0.4091026780364049
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,deepseek,1,0.443,0.7668943049178163,0.3968378882431143
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,deepseek,2,0.436,0.7705523660356702,0.2954480065483073
+generic,rice,rice_rdp1|Seed length|IND,deepseek,0,0.78,0.7719158795992056,0.15824498818489574
+generic,rice,rice_rdp1|Seed length|IND,deepseek,1,0.77,0.7711834468901496,0.4679589813531225
+generic,rice,rice_rdp1|Seed length|IND,deepseek,2,0.78,0.7836972439840592,0.4498424907504961
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,deepseek,0,0.32,0.6960010988647019,0.3386996344299864
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,deepseek,1,0.3337,0.6679210247514586,0.333655424535371
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,deepseek,2,0.3247425820233769,0.7071722788689287,0.3481715701946062
+generic,rice,rice_rdp1|Seed length|TRJ,deepseek,0,0.72,0.7094519720272147,0.38545388640138595
+generic,rice,rice_rdp1|Seed length|TRJ,deepseek,1,0.7127,0.7090544013559297,0.3757914505094162
+generic,rice,rice_rdp1|Seed length|TRJ,deepseek,2,0.7126067219438054,0.7147813654690575,0.38208039865387455
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,deepseek,0,0.429,0.5629502486983563,0.13583242594757328
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,deepseek,1,0.421,0.556626193316288,0.1427388649331343
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,deepseek,2,0.37,0.5556504055788654,0.13870471127200631
+generic,soybean,soybean_soynam|R8|holdout0,deepseek,0,0.59,0.583860616598588,0.09725168493604545
+generic,soybean,soybean_soynam|R8|holdout0,deepseek,1,0.415,0.5829971333629194,0.09772516538016371
+generic,soybean,soybean_soynam|R8|holdout0,deepseek,2,0.45,0.5794191728003425,0.08473387044405795
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,deepseek,0,0.47,0.6025577747585368,0.08593389736121354
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,deepseek,1,0.5,0.6068912356851986,0.08261029535694585
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,deepseek,2,0.45,0.6037930845934376,0.0820965765178077
+generic,soybean,soybean_soynam|R8|holdout1,deepseek,0,0.517,0.6087093892610593,0.07901916621426756
+generic,soybean,soybean_soynam|R8|holdout1,deepseek,1,0.615,0.6171156641310329,0.06927198096077616
+generic,soybean,soybean_soynam|R8|holdout1,deepseek,2,0.48,0.6037930845934373,0.08209657651780972
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,deepseek,0,0.42,0.5765219391035068,0.24993909875639406
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,deepseek,1,0.406,0.5749999186108319,0.2565462686429325
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,deepseek,2,0.41,0.5765219391035068,0.2499390987563953
+generic,soybean,soybean_soynam|height|holdout0,deepseek,0,0.58,0.5825451999529879,0.2288554197197499
+generic,soybean,soybean_soynam|height|holdout0,deepseek,1,0.319,0.546029305732238,0.3058764322525463
+generic,soybean,soybean_soynam|height|holdout0,deepseek,2,0.726,0.5530306916027478,0.29711574875013713
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,deepseek,0,0.3915709502839718,0.5526354220559953,0.3055156502492902
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,deepseek,1,0.42,0.5530680570605729,0.30983257599758557
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,deepseek,2,0.424,0.5546041204428365,0.3082241226510413
+generic,soybean,soybean_soynam|height|holdout1,deepseek,0,0.48,0.5607558299253228,0.29862937356644975
+generic,soybean,soybean_soynam|height|holdout1,deepseek,1,0.55,0.5648837346419987,0.27527618732111475
+generic,soybean,soybean_soynam|height|holdout1,deepseek,2,0.5,0.5070251836494621,0.32447308019274795
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,deepseek,0,0.182,0.33281600614370016,0.20878097047288954
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,deepseek,1,0.22133701076774293,0.40268399747325107,0.16868258898641228
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,deepseek,2,0.1954,0.3941915527591252,0.17520018780151694
+generic,soybean,soybean_soynam|yield|holdout0,deepseek,0,0.2321,0.40268399747325107,0.16868258898641228
+generic,soybean,soybean_soynam|yield|holdout0,deepseek,1,,,
+generic,soybean,soybean_soynam|yield|holdout0,deepseek,2,0.46,0.4159256823111372,0.12756229692526294
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,deepseek,0,0.2,0.3754376316321074,0.13100300242499777
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,deepseek,1,0.1853,0.3672109358955193,0.13307713192351278
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,deepseek,2,0.154,0.2732261829321048,0.1476647108296973
+generic,soybean,soybean_soynam|yield|holdout1,deepseek,0,0.42,0.3911648541014934,0.12883188662444273
+generic,soybean,soybean_soynam|yield|holdout1,deepseek,1,0.3921,0.3936071704476089,0.12680029341636498
+generic,soybean,soybean_soynam|yield|holdout1,deepseek,2,0.41,0.3935599924158481,0.12661176741183686
+explicit_with_metadata,maize,maize_g2f|yield|new2020,gemma3-12b,0,,,
+explicit_with_metadata,maize,maize_g2f|yield|new2020,gemma3-12b,1,0.0,0.19262317679789026,0.02744278043115673
+explicit_with_metadata,maize,maize_g2f|yield|new2020,gemma3-12b,2,0.5158,0.6176749838168527,0.33062610458005803
+generic,maize,maize_g2f|yield|new2020,gemma3-12b,0,0.07,0.1655414963473009,0.03226755225827267
+generic,maize,maize_g2f|yield|new2020,gemma3-12b,1,0.025694896020588304,0.00022472496128795246,0.054237651785949824
+generic,maize,maize_g2f|yield|new2020,gemma3-12b,2,0.2866337249836354,0.568414747503081,0.2695259576933029
+explicit_with_metadata,maize,maize_g2f|yield|new2022,gemma3-12b,0,0.033722820031114834,0.4400222107005419,0.18460430606849426
+explicit_with_metadata,maize,maize_g2f|yield|new2022,gemma3-12b,1,0.13787505581163112,0.6167777064106409,0.5022429232299986
+explicit_with_metadata,maize,maize_g2f|yield|new2022,gemma3-12b,2,0.38587153491583304,0.6183368795452543,0.526642203509744
+generic,maize,maize_g2f|yield|new2022,gemma3-12b,0,-0.08078449453365406,0.05148170810446016,0.022873610407343068
+generic,maize,maize_g2f|yield|new2022,gemma3-12b,1,0.83,0.2604896797097651,0.03703286193565083
+generic,maize,maize_g2f|yield|new2022,gemma3-12b,2,0.4452723675213375,0.4400222107005419,0.18460430606849426
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,gemma3-12b,0,0.6047895806513155,0.7509195143570524,0.16105046746911109
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,gemma3-12b,1,0.82,0.7509195143570524,0.16105046746911109
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,gemma3-12b,2,-0.18229948879071217,0.7509195143570524,0.16105046746911109
+generic,rice,rice_rdp1|Amylose content|IND,gemma3-12b,0,0.82,0.7509195143570524,0.16105046746911109
+generic,rice,rice_rdp1|Amylose content|IND,gemma3-12b,1,0.8204429366000072,0.7509195143570524,0.16105046746911109
+generic,rice,rice_rdp1|Amylose content|IND,gemma3-12b,2,0.8179959901305833,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,gemma3-12b,0,0.6316339368653164,0.6878295586162486,0.12716762715368707
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,gemma3-12b,1,0.6382299696860337,0.7816605236626163,0.19856941131633093
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,gemma3-12b,2,0.638,0.7816125734051947,0.1984786174893537
+generic,rice,rice_rdp1|Amylose content|TRJ,gemma3-12b,0,0.8156713218695739,0.7343330874338826,-0.08668212505078202
+generic,rice,rice_rdp1|Amylose content|TRJ,gemma3-12b,1,0.740585702236639,0.7816125734051947,0.1984786174893537
+generic,rice,rice_rdp1|Amylose content|TRJ,gemma3-12b,2,0.74,0.7816605236626163,0.19856941131633093
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,gemma3-12b,0,0.68,0.6186291807271225,-0.05683291953978569
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,gemma3-12b,1,0.54,0.6186291807271225,-0.05683291953978569
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,gemma3-12b,2,,0.6186291807271225,-0.05683291953978569
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,gemma3-12b,0,0.386,0.6575242496091586,-0.06949027710012273
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,gemma3-12b,1,0.5035,0.6216291427207594,-0.05631412982650878
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,gemma3-12b,2,0.5,0.6186291807271225,-0.05683291953978569
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gemma3-12b,0,0.155,0.6655295457576699,0.21469730988571056
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gemma3-12b,1,0.6497283646548169,0.6655368834967288,0.21469769782459686
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gemma3-12b,2,-0.8,0.6655368834967288,0.21469769782459686
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gemma3-12b,0,0.49,0.6655368834967288,0.21469769782459686
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gemma3-12b,1,0.6370184585623725,0.6655368834967288,0.21469769782459686
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gemma3-12b,2,0.6792842871120841,0.661545658537636,0.20805303746756326
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,gemma3-12b,0,0.3,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,gemma3-12b,1,0.7527413156688669,0.7413420358552313,0.4703948936759319
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,gemma3-12b,2,0.771090160327472,0.74064478841703,0.47026090603818954
+generic,rice,rice_rdp1|Plant height|IND,gemma3-12b,0,0.77,0.7413420358552313,0.4703948936759319
+generic,rice,rice_rdp1|Plant height|IND,gemma3-12b,1,0.3,0.776384491779299,0.3338929528580223
+generic,rice,rice_rdp1|Plant height|IND,gemma3-12b,2,0.5047426514852,0.5314308528134297,0.17589951332865594
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,gemma3-12b,0,-0.30384120279988297,0.7615867991978322,0.506102854245112
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,gemma3-12b,1,0.2396,0.7566507985948849,0.5064514503040918
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,gemma3-12b,2,0.023729724039205594,0.7616158894410445,0.5062080147815093
+generic,rice,rice_rdp1|Plant height|TRJ,gemma3-12b,0,0.45,0.7615867991978322,0.506102854245112
+generic,rice,rice_rdp1|Plant height|TRJ,gemma3-12b,1,0.627,0.7566507985948849,0.5064514503040918
+generic,rice,rice_rdp1|Plant height|TRJ,gemma3-12b,2,0.67,0.758640512969589,0.5138596998288875
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,gemma3-12b,0,0.773553529809215,0.7617907638486631,0.4298591358920693
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,gemma3-12b,1,0.396,0.7617907638486631,0.4298591358920693
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,gemma3-12b,2,0.396,0.7617618994612021,0.42952915919509194
+generic,rice,rice_rdp1|Seed length|IND,gemma3-12b,0,0.3,,
+generic,rice,rice_rdp1|Seed length|IND,gemma3-12b,1,0.51,0.51558811078077,0.11407207320203165
+generic,rice,rice_rdp1|Seed length|IND,gemma3-12b,2,0.77,,0.42956013782088515
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,gemma3-12b,0,,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,gemma3-12b,1,0.28743755036188323,0.7112591457707449,0.397449508500461
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,gemma3-12b,2,0.726,0.7112591457707449,0.397449508500461
+generic,rice,rice_rdp1|Seed length|TRJ,gemma3-12b,0,0.6326816704626639,0.7112591457707449,0.397449508500461
+generic,rice,rice_rdp1|Seed length|TRJ,gemma3-12b,1,0.71,0.7053469629797059,0.4025937435305957
+generic,rice,rice_rdp1|Seed length|TRJ,gemma3-12b,2,0.632,0.7112591457707449,0.397449508500461
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,gemma3-12b,0,0.5670342149702594,0.5417831636345581,0.07640802600097095
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,gemma3-12b,1,0.3881127880368841,0.6304646811182362,0.10640058541475986
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,gemma3-12b,2,0.44208825744169644,0.41136609420709985,0.08396421347191575
+generic,soybean,soybean_soynam|R8|holdout0,gemma3-12b,0,0.6355726069399316,0.6329990353571,0.10964305283104436
+generic,soybean,soybean_soynam|R8|holdout0,gemma3-12b,1,0.31,,
+generic,soybean,soybean_soynam|R8|holdout0,gemma3-12b,2,0.38,0.6304646811182362,0.10640058541475986
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,gemma3-12b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,gemma3-12b,1,0.5900891556137612,0.6294498792166341,0.11865418890189912
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,gemma3-12b,2,0.0,0.6157510105991258,0.06550236516477613
+generic,soybean,soybean_soynam|R8|holdout1,gemma3-12b,0,0.57,0.7857408359794213,0.2877631843028618
+generic,soybean,soybean_soynam|R8|holdout1,gemma3-12b,1,0.6456385847701086,0.6157510105991258,0.06550236516477613
+generic,soybean,soybean_soynam|R8|holdout1,gemma3-12b,2,0.584,0.2759293665467196,0.09364202105513834
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,gemma3-12b,0,0.6,,
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,gemma3-12b,1,0.12698540320128876,,
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,gemma3-12b,2,0.5212953710341904,0.5484234011509636,0.303094305473467
+generic,soybean,soybean_soynam|height|holdout0,gemma3-12b,0,0.225,0.19281352413425382,0.09422696650033568
+generic,soybean,soybean_soynam|height|holdout0,gemma3-12b,1,0.5650141389638342,0.5811054126845818,0.18833963740719328
+generic,soybean,soybean_soynam|height|holdout0,gemma3-12b,2,0.3643326032475798,,0.13267359624714845
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,gemma3-12b,0,-0.009970393017005275,0.22475160037203476,-0.040693590335747896
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,gemma3-12b,1,0.0,0.5608194491389459,0.3434316656480792
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,gemma3-12b,2,0.1,0.30809420875271465,0.2517795909805343
+generic,soybean,soybean_soynam|height|holdout1,gemma3-12b,0,0.5,0.22475160037203476,-0.040693590335747896
+generic,soybean,soybean_soynam|height|holdout1,gemma3-12b,1,,,
+generic,soybean,soybean_soynam|height|holdout1,gemma3-12b,2,0.09492414213161537,0.4957430528449535,0.08864942612476978
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,gemma3-12b,0,-0.022724564872740972,0.1317813476876462,0.03702091389246308
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,gemma3-12b,1,-0.00698407448624482,0.010035982674928242,-0.01211816023762759
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,gemma3-12b,2,0.199,0.16316377480356864,0.08166173134812046
+generic,soybean,soybean_soynam|yield|holdout0,gemma3-12b,0,0.020322541093708013,0.14980748513167852,0.1968373554320601
+generic,soybean,soybean_soynam|yield|holdout0,gemma3-12b,1,0.0,0.1317813476876462,0.03702091389246308
+generic,soybean,soybean_soynam|yield|holdout0,gemma3-12b,2,1.0,0.16316377480356864,0.08166173134812046
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,gemma3-12b,0,-1.3682144306415012e-10,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,gemma3-12b,1,0.14,0.39176153271134256,0.12628420854652897
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,gemma3-12b,2,0.026414142867222164,0.24037658572908088,0.13567633813939173
+generic,soybean,soybean_soynam|yield|holdout1,gemma3-12b,0,0.0,0.15084544587916127,0.032650328326837
+generic,soybean,soybean_soynam|yield|holdout1,gemma3-12b,1,0.54,-0.0008596564780841975,0.050616625698026683
+generic,soybean,soybean_soynam|yield|holdout1,gemma3-12b,2,0.2,0.255423986390669,0.13717281850637833
+explicit_with_metadata,maize,maize_g2f|yield|new2020,gpt-oss-20b,0,0.37496345447496576,0.3751705392265487,0.050857824878358715
+explicit_with_metadata,maize,maize_g2f|yield|new2020,gpt-oss-20b,1,0.4856658944684672,0.5777165335920067,0.30356480717553774
+explicit_with_metadata,maize,maize_g2f|yield|new2020,gpt-oss-20b,2,0.2838640393027192,0.2680932523104509,0.03628130255988375
+generic,maize,maize_g2f|yield|new2020,gpt-oss-20b,0,0.48566589446846725,,
+generic,maize,maize_g2f|yield|new2020,gpt-oss-20b,1,0.5723982415230472,,
+generic,maize,maize_g2f|yield|new2020,gpt-oss-20b,2,0.37496345447496576,0.3751705392265487,0.050857824878358715
+explicit_with_metadata,maize,maize_g2f|yield|new2022,gpt-oss-20b,0,0.11151729037253855,0.4400222107005419,0.18460430606849426
+explicit_with_metadata,maize,maize_g2f|yield|new2022,gpt-oss-20b,1,0.632294933262698,0.6329808529916957,0.551557673107225
+explicit_with_metadata,maize,maize_g2f|yield|new2022,gpt-oss-20b,2,1.0,0.6417988181488843,0.3852525878663255
+generic,maize,maize_g2f|yield|new2022,gpt-oss-20b,0,0.6329808526614056,0.6329808529916957,0.551557673107225
+generic,maize,maize_g2f|yield|new2022,gpt-oss-20b,1,0.44219247809806583,0.4400222107005419,0.18460430606849426
+generic,maize,maize_g2f|yield|new2022,gpt-oss-20b,2,0.6328784428819284,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,gpt-oss-20b,0,0.19345635759036733,0.783895187508015,-0.10638403676784376
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,gpt-oss-20b,1,0.38650578775294286,0.810394034568804,0.26369859593844763
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,gpt-oss-20b,2,0.28720354082957333,0.7510714451843057,0.160507139865506
+generic,rice,rice_rdp1|Amylose content|IND,gpt-oss-20b,0,,,
+generic,rice,rice_rdp1|Amylose content|IND,gpt-oss-20b,1,0.7904309276277827,,
+generic,rice,rice_rdp1|Amylose content|IND,gpt-oss-20b,2,0.7850172075163558,0.7823931981262723,0.3207040638935515
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,gpt-oss-20b,0,0.13419724019575544,0.8049840259884224,0.2095327506873583
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,gpt-oss-20b,1,0.24718653585755496,0.792689460026227,0.24152612655846373
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,gpt-oss-20b,2,0.09008047006732332,0.7956110756341925,0.2079002864186932
+generic,rice,rice_rdp1|Amylose content|TRJ,gpt-oss-20b,0,,,
+generic,rice,rice_rdp1|Amylose content|TRJ,gpt-oss-20b,1,,,
+generic,rice,rice_rdp1|Amylose content|TRJ,gpt-oss-20b,2,0.7738206505010379,0.795610907441181,0.20789538827707094
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,gpt-oss-20b,0,0.1560074729131043,0.5460091197566515,0.3248359475309694
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,gpt-oss-20b,1,0.34459589674125957,0.6739589560698224,-0.02753082192659859
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,gpt-oss-20b,2,0.35222234956838633,0.648091602730277,0.21128883693753472
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,gpt-oss-20b,0,0.5618664076449563,0.5460091197566515,0.3248359475309694
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,gpt-oss-20b,1,0.6331213564454479,0.5460091197566515,0.3248359475309694
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,gpt-oss-20b,2,0.6672925959444245,0.6672925959444242,-0.061747157410414547
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gpt-oss-20b,0,0.2939324103674298,0.6656478460159884,0.2151805762734768
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gpt-oss-20b,1,0.3411659225734531,0.7112051272244472,0.21228702880326894
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gpt-oss-20b,2,0.2902171822145706,0.673266999570751,0.2882476982943339
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gpt-oss-20b,0,,,
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gpt-oss-20b,1,0.6721467735118721,0.6721454468710967,0.2882476982943339
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,gpt-oss-20b,2,0.6461402265263635,0.6656478460159884,0.2151805762734768
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,gpt-oss-20b,0,0.27493517775172893,0.7740462149646442,0.3492596598164587
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,gpt-oss-20b,1,0.1737016306332962,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,gpt-oss-20b,2,,,
+generic,rice,rice_rdp1|Plant height|IND,gpt-oss-20b,0,0.7447,0.7413420358552313,0.4703948936759319
+generic,rice,rice_rdp1|Plant height|IND,gpt-oss-20b,1,0.7573238453792799,0.7180293788610492,0.15980529422759263
+generic,rice,rice_rdp1|Plant height|IND,gpt-oss-20b,2,0.7792357116920152,0.7769205516276843,0.4214180985051658
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,gpt-oss-20b,0,0.05031179081233802,0.7448895897871668,0.34401412220012606
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,gpt-oss-20b,1,0.023996219696789417,0.7616158894410445,0.5062080147815093
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,gpt-oss-20b,2,0.10363167608013243,0.7396470658459088,0.41592124955726745
+generic,rice,rice_rdp1|Plant height|TRJ,gpt-oss-20b,0,0.7323860869960427,0.7607267153196158,0.5256199217411773
+generic,rice,rice_rdp1|Plant height|TRJ,gpt-oss-20b,1,,,
+generic,rice,rice_rdp1|Plant height|TRJ,gpt-oss-20b,2,0.6999238002048568,0.7616158894410445,0.5062080147815093
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,gpt-oss-20b,0,0.18172198836879683,0.7574448279899416,0.15824802654951903
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,gpt-oss-20b,1,0.19387900370874384,0.7408487545678966,0.34597581976405045
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,gpt-oss-20b,2,0.2729861466191326,0.7617907638486631,0.4298591358920693
+generic,rice,rice_rdp1|Seed length|IND,gpt-oss-20b,0,0.7953617498435519,0.7648548947478274,0.45777473471844476
+generic,rice,rice_rdp1|Seed length|IND,gpt-oss-20b,1,0.7914535885344766,0.7709156198753184,0.46715716359133724
+generic,rice,rice_rdp1|Seed length|IND,gpt-oss-20b,2,0.7817771385755081,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,gpt-oss-20b,0,0.36807090393032194,0.7143889434220544,0.3868159493906575
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,gpt-oss-20b,1,0.3595447841343305,0.7112735483537396,0.39733225292284774
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,gpt-oss-20b,2,0.35954478413433044,0.7112735483537396,0.39733225292284774
+generic,rice,rice_rdp1|Seed length|TRJ,gpt-oss-20b,0,0.7091832436607699,0.7053664678546174,0.40251177440475316
+generic,rice,rice_rdp1|Seed length|TRJ,gpt-oss-20b,1,0.7145111043949957,0.7137017477169747,0.1519516178848636
+generic,rice,rice_rdp1|Seed length|TRJ,gpt-oss-20b,2,0.4725823600251998,0.5201093249244321,-0.05233109703144227
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,gpt-oss-20b,0,0.22352395315447526,0.41136609420709985,0.08396421347191575
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,gpt-oss-20b,1,0.4180722283126004,0.5370159300864799,0.15859447504984153
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,gpt-oss-20b,2,0.19745735539187456,0.24758010800263172,0.10303932456867095
+generic,soybean,soybean_soynam|R8|holdout0,gpt-oss-20b,0,0.588965718449469,0.5457046863915093,0.15226318044616743
+generic,soybean,soybean_soynam|R8|holdout0,gpt-oss-20b,1,0.5970060273641926,0.5768735309664345,0.08948840110452679
+generic,soybean,soybean_soynam|R8|holdout0,gpt-oss-20b,2,0.4095089170421537,0.3867447353284442,0.07884937934203858
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,gpt-oss-20b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,gpt-oss-20b,1,0.18418463362874038,0.4359869832032728,0.10287043136350625
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,gpt-oss-20b,2,0.20139138612288315,0.4359869832032728,0.10287043136350625
+generic,soybean,soybean_soynam|R8|holdout1,gpt-oss-20b,0,0.44186334418727086,0.4359869832032728,0.10287043136350625
+generic,soybean,soybean_soynam|R8|holdout1,gpt-oss-20b,1,0.5877512427894125,0.5912428846170135,0.09271263184606773
+generic,soybean,soybean_soynam|R8|holdout1,gpt-oss-20b,2,0.44109555182078825,0.4359869832032728,0.10287043136350625
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,gpt-oss-20b,0,0.2175792533590517,0.3757675610507231,0.10058757828612112
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,gpt-oss-20b,1,0.4198562660333784,,
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,gpt-oss-20b,2,0.41376486861428075,0.5484234011509636,0.303094305473467
+generic,soybean,soybean_soynam|height|holdout0,gpt-oss-20b,0,0.36926710190133205,0.3506252880628482,0.09167054776393539
+generic,soybean,soybean_soynam|height|holdout0,gpt-oss-20b,1,0.5874055640398395,0.5800332381761619,0.23949610345150715
+generic,soybean,soybean_soynam|height|holdout0,gpt-oss-20b,2,0.3906589110732101,0.3757675610507231,0.10058757828612112
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,gpt-oss-20b,0,0.37212161203019933,0.371321764597469,0.019153800490456018
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,gpt-oss-20b,1,0.182082740477219,0.371321764597469,0.019153800490456018
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,gpt-oss-20b,2,0.20527944909860477,0.371321764597469,0.019153800490456018
+generic,soybean,soybean_soynam|height|holdout1,gpt-oss-20b,0,0.5398144117709187,0.5447164618069931,0.3162219591494962
+generic,soybean,soybean_soynam|height|holdout1,gpt-oss-20b,1,0.37212161203019933,0.371321764597469,0.019153800490456018
+generic,soybean,soybean_soynam|height|holdout1,gpt-oss-20b,2,0.5398144117709187,0.5447164618069931,0.3162219591494962
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,gpt-oss-20b,0,0.2034704046308578,0.23376192764991394,0.09384430001214586
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,gpt-oss-20b,1,0.08816793470798596,0.25189627025775996,0.09329605385649449
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,gpt-oss-20b,2,,,
+generic,soybean,soybean_soynam|yield|holdout0,gpt-oss-20b,0,0.4236156516493456,0.4213978274106932,0.13846509459778664
+generic,soybean,soybean_soynam|yield|holdout0,gpt-oss-20b,1,0.18236483896361316,0.17872300814659683,0.22490187047531282
+generic,soybean,soybean_soynam|yield|holdout0,gpt-oss-20b,2,,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,gpt-oss-20b,0,0.26039356811211095,0.255423986390669,0.13717281850637833
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,gpt-oss-20b,1,0.16923271884096155,0.39142882743172064,0.12882334285325162
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,gpt-oss-20b,2,0.08353521571794284,0.255423986390669,0.13717281850637833
+generic,soybean,soybean_soynam|yield|holdout1,gpt-oss-20b,0,0.3458436054363778,0.351444025646745,0.1378985517120664
+generic,soybean,soybean_soynam|yield|holdout1,gpt-oss-20b,1,0.3458438306357675,0.3514446718741846,0.13789850732018274
+generic,soybean,soybean_soynam|yield|holdout1,gpt-oss-20b,2,,,
+explicit_with_metadata,maize,maize_g2f|yield|new2020,llama3.1-8b,0,0.0,0.6176749838168525,0.33062610458005803
+explicit_with_metadata,maize,maize_g2f|yield|new2020,llama3.1-8b,1,-0.02772861634800479,0.45260586604202285,0.2823859008371345
+explicit_with_metadata,maize,maize_g2f|yield|new2020,llama3.1-8b,2,0.4,1.0294459893336189e-06,0.054237651785949824
+generic,maize,maize_g2f|yield|new2020,llama3.1-8b,0,,,
+generic,maize,maize_g2f|yield|new2020,llama3.1-8b,1,0.352898103887486,0.6176749838168525,0.33062610458005803
+generic,maize,maize_g2f|yield|new2020,llama3.1-8b,2,,,
+explicit_with_metadata,maize,maize_g2f|yield|new2022,llama3.1-8b,0,,,
+explicit_with_metadata,maize,maize_g2f|yield|new2022,llama3.1-8b,1,0.0,0.01946789551093512,0.042217127540831935
+explicit_with_metadata,maize,maize_g2f|yield|new2022,llama3.1-8b,2,,0.4398116492764549,0.18460430606849426
+generic,maize,maize_g2f|yield|new2022,llama3.1-8b,0,0.5,0.5773804214813217,0.17077872330271607
+generic,maize,maize_g2f|yield|new2022,llama3.1-8b,1,0.9259514458825024,,
+generic,maize,maize_g2f|yield|new2022,llama3.1-8b,2,0.6659408967866987,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,llama3.1-8b,0,0.5,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,llama3.1-8b,1,,0.7231592918928509,-0.09751051244808431
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,llama3.1-8b,2,0.5,,
+generic,rice,rice_rdp1|Amylose content|IND,llama3.1-8b,0,0.5,0.774364757528418,0.3188919965857979
+generic,rice,rice_rdp1|Amylose content|IND,llama3.1-8b,1,0.4,0.774364757528418,0.3188919965857979
+generic,rice,rice_rdp1|Amylose content|IND,llama3.1-8b,2,0.7,0.7511290595299609,0.16105046746911109
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,llama3.1-8b,0,0.9776681753822026,0.810221061309224,0.1888259579642815
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,llama3.1-8b,1,0.8954897733501539,0.8062139937464241,0.21499856456247093
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,llama3.1-8b,2,0.7,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,llama3.1-8b,0,0.7,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,llama3.1-8b,1,0.59,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,llama3.1-8b,2,0.746,,
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,llama3.1-8b,0,-0.022264462142905925,,
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,llama3.1-8b,1,0.39029376518103986,0.6620337474192103,-0.091324548613463
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,llama3.1-8b,2,0.37841218107383684,0.6186292214919711,-0.05683291953978569
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,llama3.1-8b,0,0.6487470173620449,,
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,llama3.1-8b,1,0.6,,
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,llama3.1-8b,2,0.7,0.6186292214919711,-0.05683291953978569
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,llama3.1-8b,0,0.9739529961912416,0.7077005466873725,0.25088120369093975
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,llama3.1-8b,1,0.7225426945525181,0.7077005466873725,0.25088120369093975
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,llama3.1-8b,2,0.5,0.7077005466873725,0.25088120369093975
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,llama3.1-8b,0,0.7,0.7128618870511116,0.21250489697502797
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,llama3.1-8b,1,0.7,0.7077005466873725,0.25088120369093975
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,llama3.1-8b,2,0.3450782833611428,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,llama3.1-8b,0,,0.7413404524817228,0.4703948936759319
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,llama3.1-8b,1,,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,llama3.1-8b,2,0.7,,
+generic,rice,rice_rdp1|Plant height|IND,llama3.1-8b,0,0.7710900781249376,0.7406448249860503,0.47026090603818954
+generic,rice,rice_rdp1|Plant height|IND,llama3.1-8b,1,0.7262492180191121,,
+generic,rice,rice_rdp1|Plant height|IND,llama3.1-8b,2,0.3,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,llama3.1-8b,0,,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,llama3.1-8b,1,0.0,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,llama3.1-8b,2,0.0,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,llama3.1-8b,0,0.8,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,llama3.1-8b,1,0.4475377575820838,0.76158691478738,0.506102854245112
+generic,rice,rice_rdp1|Plant height|TRJ,llama3.1-8b,2,,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,llama3.1-8b,0,0.98,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,llama3.1-8b,1,0.8622022362384592,0.7401099087636445,0.3347389190818061
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,llama3.1-8b,2,0.13788677986512848,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,llama3.1-8b,0,0.7,0.7617618482661016,0.42952915919509194
+generic,rice,rice_rdp1|Seed length|IND,llama3.1-8b,1,,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,llama3.1-8b,2,,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,llama3.1-8b,0,0.7,0.7112591167665461,0.397449508500461
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,llama3.1-8b,1,,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,llama3.1-8b,2,0.4,,
+generic,rice,rice_rdp1|Seed length|TRJ,llama3.1-8b,0,,,
+generic,rice,rice_rdp1|Seed length|TRJ,llama3.1-8b,1,0.6090328094501158,0.7081184437343275,0.13676723402546656
+generic,rice,rice_rdp1|Seed length|TRJ,llama3.1-8b,2,0.7,0.7081184437343275,0.13676723402546656
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,llama3.1-8b,0,,0.78538719033778,0.1522613469748997
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,llama3.1-8b,1,0.8,0.2524494586771895,0.062460366646002775
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,llama3.1-8b,2,0.7,,
+generic,soybean,soybean_soynam|R8|holdout0,llama3.1-8b,0,0.04317102734482591,0.028114559521593908,2.6078622449909864e-17
+generic,soybean,soybean_soynam|R8|holdout0,llama3.1-8b,1,0.6,0.41139123622071017,0.08396421347191575
+generic,soybean,soybean_soynam|R8|holdout0,llama3.1-8b,2,0.6,0.24758241056954738,0.10303932456867095
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,llama3.1-8b,0,,0.2754071834086186,0.1179005730259004
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,llama3.1-8b,1,0.5,0.43606837268730425,0.10285840488982433
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,llama3.1-8b,2,0.5704329988014443,,
+generic,soybean,soybean_soynam|R8|holdout1,llama3.1-8b,0,0.9797696697256736,0.7857408359794215,0.2877631843028618
+generic,soybean,soybean_soynam|R8|holdout1,llama3.1-8b,1,0.5704329988014443,0.7857408359794215,0.2877631843028618
+generic,soybean,soybean_soynam|R8|holdout1,llama3.1-8b,2,,,
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,llama3.1-8b,0,,0.19281341522340262,0.09422696650033568
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,llama3.1-8b,1,0.82,0.19281341522340262,0.09422696650033568
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,llama3.1-8b,2,0.22346359904222834,0.19022726991864752,0.09557145199528926
+generic,soybean,soybean_soynam|height|holdout0,llama3.1-8b,0,,,
+generic,soybean,soybean_soynam|height|holdout0,llama3.1-8b,1,0.5131282892206425,0.7246154778278237,0.2512322680527265
+generic,soybean,soybean_soynam|height|holdout0,llama3.1-8b,2,0.8,0.7246154778278237,0.2512322680527265
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,llama3.1-8b,0,0.7,0.22475579031560092,-0.040693590335747896
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,llama3.1-8b,1,0.8,0.7505064504001082,0.18307903790729463
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,llama3.1-8b,2,-0.017470890720334923,0.4957465878773128,0.08864942612476978
+generic,soybean,soybean_soynam|height|holdout1,llama3.1-8b,0,,,
+generic,soybean,soybean_soynam|height|holdout1,llama3.1-8b,1,0.52,0.7506275200435739,0.15077912101900187
+generic,soybean,soybean_soynam|height|holdout1,llama3.1-8b,2,0.8,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,llama3.1-8b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,llama3.1-8b,1,0.5,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,llama3.1-8b,2,0.0,0.7497068076509368,0.2795462263413593
+generic,soybean,soybean_soynam|yield|holdout0,llama3.1-8b,0,,0.13271665706195204,0.0886786016044704
+generic,soybean,soybean_soynam|yield|holdout0,llama3.1-8b,1,,0.13178318595298114,0.03702091389246308
+generic,soybean,soybean_soynam|yield|holdout0,llama3.1-8b,2,0.745,0.7497068076509368,0.2795462263413593
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,llama3.1-8b,0,0.21481684982738683,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,llama3.1-8b,1,0.7192644697501134,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,llama3.1-8b,2,0.5,0.7369454716220444,0.2778238362278472
+generic,soybean,soybean_soynam|yield|holdout1,llama3.1-8b,0,0.7,0.1508420712787827,0.032650328326837
+generic,soybean,soybean_soynam|yield|holdout1,llama3.1-8b,1,0.7,,
+generic,soybean,soybean_soynam|yield|holdout1,llama3.1-8b,2,0.5173413774449117,0.7369454716220444,0.2778238362278472
+explicit_with_metadata,maize,maize_g2f|yield|new2020,mistral-small-24b,0,0.2205499784909173,0.5959180458564234,0.4035273397588151
+explicit_with_metadata,maize,maize_g2f|yield|new2020,mistral-small-24b,1,0.2675714642609015,0.48822968093298086,0.051346948081961795
+explicit_with_metadata,maize,maize_g2f|yield|new2020,mistral-small-24b,2,,,
+generic,maize,maize_g2f|yield|new2020,mistral-small-24b,0,0.195,0.2680287829267392,
+generic,maize,maize_g2f|yield|new2020,mistral-small-24b,1,0.34244551432261683,0.6125356803100905,0.34453726191234224
+generic,maize,maize_g2f|yield|new2020,mistral-small-24b,2,,0.6176592542657592,0.3292112219132278
+explicit_with_metadata,maize,maize_g2f|yield|new2022,mistral-small-24b,0,0.5830887318871354,0.6341877095339689,0.5183413995279765
+explicit_with_metadata,maize,maize_g2f|yield|new2022,mistral-small-24b,1,0.0,0.5032725187566405,0.19932560056537985
+explicit_with_metadata,maize,maize_g2f|yield|new2022,mistral-small-24b,2,0.19117308366184482,,
+generic,maize,maize_g2f|yield|new2022,mistral-small-24b,0,0.544,0.5978945739364113,0.30093916746608407
+generic,maize,maize_g2f|yield|new2022,mistral-small-24b,1,0.4433,0.4400222107005419,0.18460430606849426
+generic,maize,maize_g2f|yield|new2022,mistral-small-24b,2,0.440685081422332,0.6498573640110319,0.3406202921843637
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,mistral-small-24b,0,0.16734592839093992,0.7510714451843057,0.160507139865506
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,mistral-small-24b,1,0.04452606357016987,0.725669430270951,-0.09768062683210485
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,mistral-small-24b,2,-0.1354358770572308,0.725669430270951,-0.09768062683210485
+generic,rice,rice_rdp1|Amylose content|IND,mistral-small-24b,0,0.6788,0.725669430270951,-0.09768062683210485
+generic,rice,rice_rdp1|Amylose content|IND,mistral-small-24b,1,0.7189819996764253,0.7256699915164815,-0.09768045791676239
+generic,rice,rice_rdp1|Amylose content|IND,mistral-small-24b,2,0.7340252978196754,0.7510955747561919,0.16040947618818888
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,mistral-small-24b,0,0.3477996638394652,0.05994626515509203,-0.1255945538767991
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,mistral-small-24b,1,0.0,0.7956108477267332,0.20790315603077136
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,mistral-small-24b,2,-0.25285711857373033,0.7992580320778536,0.2247015310444091
+generic,rice,rice_rdp1|Amylose content|TRJ,mistral-small-24b,0,0.8110342127793965,0.7956108477267332,0.20790315603077136
+generic,rice,rice_rdp1|Amylose content|TRJ,mistral-small-24b,1,0.4,,
+generic,rice,rice_rdp1|Amylose content|TRJ,mistral-small-24b,2,0.7849387508369424,0.7881846581778912,0.2303353979244915
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,mistral-small-24b,0,0.28880216275865767,0.621628935719619,-0.056311497008947956
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,mistral-small-24b,1,0.46903318686942885,0.5460091197566515,0.3248359475309694
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,mistral-small-24b,2,0.1560074729131042,0.5460091197566515,0.3248359475309694
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,mistral-small-24b,0,0.2769849393421683,0.5289289262550022,-0.04088721568993668
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,mistral-small-24b,1,0.5,0.5460091197566515,0.3248359475309694
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,mistral-small-24b,2,0.5035337922857127,0.6216291427207594,-0.05631412982650878
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,mistral-small-24b,0,,,
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,mistral-small-24b,1,0.368,0.675244405221205,0.27865252532094326
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,mistral-small-24b,2,0.1,0.6776880669796596,0.2794844081037418
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,mistral-small-24b,0,0.6265378069891476,0.661545726510979,0.20805442223120546
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,mistral-small-24b,1,0.546,0.6841197793752289,0.2928899459486506
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,mistral-small-24b,2,0.42447550178030663,0.6752441931530967,0.27865117479657897
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,mistral-small-24b,0,0.1737016306332962,0.6894430339091855,0.00316366359809114
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,mistral-small-24b,1,0.5281686500212561,0.7769205516276843,0.4214180985051658
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,mistral-small-24b,2,,0.6899973419273302,0.0033186228585539387
+generic,rice,rice_rdp1|Plant height|IND,mistral-small-24b,0,0.7130977307881332,0.7763556356392605,0.33341778542575645
+generic,rice,rice_rdp1|Plant height|IND,mistral-small-24b,1,,,
+generic,rice,rice_rdp1|Plant height|IND,mistral-small-24b,2,0.45,0.6894430339091855,0.00316366359809114
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,mistral-small-24b,0,0.03184758561465749,0.06347733566990349,
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,mistral-small-24b,1,0.2397788298174054,0.756651100906377,0.5064522284745866
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,mistral-small-24b,2,,0.756651100906377,0.5064522284745866
+generic,rice,rice_rdp1|Plant height|TRJ,mistral-small-24b,0,0.7166434576667182,0.7566511761307952,0.5063414320471564
+generic,rice,rice_rdp1|Plant height|TRJ,mistral-small-24b,1,0.47134073092773204,0.7616158894410445,0.5062080147815093
+generic,rice,rice_rdp1|Plant height|TRJ,mistral-small-24b,2,,0.7566507985948849,0.5064514503040918
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,mistral-small-24b,0,0.532,0.7402677477703969,0.3347389190818061
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,mistral-small-24b,1,0.12047963308400744,0.7462671385816692,0.45050560793230576
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,mistral-small-24b,2,,0.7617907638486631,0.4298591358920693
+generic,rice,rice_rdp1|Seed length|IND,mistral-small-24b,0,0.757,0.7553799432764331,0.20662274827184346
+generic,rice,rice_rdp1|Seed length|IND,mistral-small-24b,1,0.74,0.7422219534029162,0.34210071524785984
+generic,rice,rice_rdp1|Seed length|IND,mistral-small-24b,2,-0.26694133166633394,0.7539243411911327,-0.08498501100696801
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,mistral-small-24b,0,0.31418407575781143,0.7053659536346718,0.4025104530705394
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,mistral-small-24b,1,0.71,0.7053664678546174,0.40251177440475316
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,mistral-small-24b,2,0.4638628193408034,0.6850105470022916,0.32855808880414744
+generic,rice,rice_rdp1|Seed length|TRJ,mistral-small-24b,0,0.6745435638139065,,
+generic,rice,rice_rdp1|Seed length|TRJ,mistral-small-24b,1,0.55,0.7379224807733797,0.2137749493093301
+generic,rice,rice_rdp1|Seed length|TRJ,mistral-small-24b,2,0.6897,0.7112735483537396,0.39733225292284774
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,mistral-small-24b,0,0.3,0.41136609420709985,0.08396421347191575
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,mistral-small-24b,1,0.3761538568621027,0.37305612362186175,0.12240186004267264
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,mistral-small-24b,2,0.3779656746470134,,
+generic,soybean,soybean_soynam|R8|holdout0,mistral-small-24b,0,,,
+generic,soybean,soybean_soynam|R8|holdout0,mistral-small-24b,1,0.45,,
+generic,soybean,soybean_soynam|R8|holdout0,mistral-small-24b,2,0.43,0.41136609420709985,0.08396421347191575
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,mistral-small-24b,0,,0.04126293883041837,
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,mistral-small-24b,1,0.5958862822625597,,
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,mistral-small-24b,2,0.6429684598377257,,
+generic,soybean,soybean_soynam|R8|holdout1,mistral-small-24b,0,0.6122,,
+generic,soybean,soybean_soynam|R8|holdout1,mistral-small-24b,1,0.56,,
+generic,soybean,soybean_soynam|R8|holdout1,mistral-small-24b,2,0.36637383534073187,0.60872374093269,0.07901860105682125
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,mistral-small-24b,0,0.29167894765372826,0.47916539549288373,0.33647107673905086
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,mistral-small-24b,1,0.39066985762474254,0.37580450000494625,0.1005861058128863
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,mistral-small-24b,2,,,
+generic,soybean,soybean_soynam|height|holdout0,mistral-small-24b,0,0.3906589110732101,,
+generic,soybean,soybean_soynam|height|holdout0,mistral-small-24b,1,,0.4453126225566251,0.32961675686068154
+generic,soybean,soybean_soynam|height|holdout0,mistral-small-24b,2,0.3535764558187925,0.3507209991940625,0.09162988053141936
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,mistral-small-24b,0,0.31463034264992584,0.5606263854359698,0.2359673727870561
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,mistral-small-24b,1,0.0,0.1830074527672913,0.3244928177596842
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,mistral-small-24b,2,0.572034048047243,0.5722116098423939,0.31896136742700754
+generic,soybean,soybean_soynam|height|holdout1,mistral-small-24b,0,0.3,0.5508340137668689,0.30824359483070435
+generic,soybean,soybean_soynam|height|holdout1,mistral-small-24b,1,0.49367739969163893,0.499955008737892,0.3162219591494962
+generic,soybean,soybean_soynam|height|holdout1,mistral-small-24b,2,0.3524037690813858,0.35154185645018865,0.010055104995258681
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,mistral-small-24b,0,0.13891652057865211,0.7497068076509367,0.2795462263413593
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,mistral-small-24b,1,0.3728265784056507,0.36828781935421945,0.10822677656021736
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,mistral-small-24b,2,0.0911543996694502,0.3506375114961779,0.10700169557294814
+generic,soybean,soybean_soynam|yield|holdout0,mistral-small-24b,0,0.423,0.42039854661079284,0.1347128173938389
+generic,soybean,soybean_soynam|yield|holdout0,mistral-small-24b,1,0.44846714334200566,,
+generic,soybean,soybean_soynam|yield|holdout0,mistral-small-24b,2,0.0462337392306169,0.23803106660753173,0.08906469499068762
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,mistral-small-24b,0,0.2117905917907234,0.2913757711643155,0.16208412236453157
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,mistral-small-24b,1,0.22790388662400632,0.17393522169708092,0.12234251865117478
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,mistral-small-24b,2,0.20556947777261264,0.2864315783231934,0.15669176453170788
+generic,soybean,soybean_soynam|yield|holdout1,mistral-small-24b,0,0.2932849026944233,0.24143431475959284,0.1361565526214191
+generic,soybean,soybean_soynam|yield|holdout1,mistral-small-24b,1,,,
+generic,soybean,soybean_soynam|yield|holdout1,mistral-small-24b,2,0.2931210689167911,0.24140421916807853,0.13627008894139225
+explicit_with_metadata,maize,maize_g2f|yield|new2020,qwen3-14b,0,0.37496345447496576,0.3751705392265487,0.050857824878358715
+explicit_with_metadata,maize,maize_g2f|yield|new2020,qwen3-14b,1,0.4052994440614788,0.3751705392265487,0.050857824878358715
+explicit_with_metadata,maize,maize_g2f|yield|new2020,qwen3-14b,2,0.5944110823712107,0.6176749838168527,0.33062610458005803
+generic,maize,maize_g2f|yield|new2020,qwen3-14b,0,0.4460775027684332,0.4586351673695878,0.24226338006890719
+generic,maize,maize_g2f|yield|new2020,qwen3-14b,1,0.0,0.3751705392265487,0.050857824878358715
+generic,maize,maize_g2f|yield|new2020,qwen3-14b,2,0.37496345447496576,0.3751705392265487,0.050857824878358715
+explicit_with_metadata,maize,maize_g2f|yield|new2022,qwen3-14b,0,0.3609662069606767,0.3532555678157036,0.14856021233512628
+explicit_with_metadata,maize,maize_g2f|yield|new2022,qwen3-14b,1,0.41126324932314173,0.4091792925179744,0.1055579504076747
+explicit_with_metadata,maize,maize_g2f|yield|new2022,qwen3-14b,2,0.0,0.3433410262045693,0.07676907875685292
+generic,maize,maize_g2f|yield|new2022,qwen3-14b,0,0.9728852786416251,0.6312648988420824,0.4277998430707585
+generic,maize,maize_g2f|yield|new2022,qwen3-14b,1,0.408545707537175,0.5670498028610312,0.27820826279536287
+generic,maize,maize_g2f|yield|new2022,qwen3-14b,2,0.3619492701189307,0.3539780482633386,0.1494809354713962
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,qwen3-14b,0,,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,qwen3-14b,1,,0.774364757528418,0.3188919965857979
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,qwen3-14b,2,-0.10570996482985075,0.774364757528418,0.3188919965857979
+generic,rice,rice_rdp1|Amylose content|IND,qwen3-14b,0,0.8215479538053381,0.7510714451843057,0.160507139865506
+generic,rice,rice_rdp1|Amylose content|IND,qwen3-14b,1,0.7404075574851776,,
+generic,rice,rice_rdp1|Amylose content|IND,qwen3-14b,2,0.7404075574851776,0.774364757528418,0.3188919965857979
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,qwen3-14b,0,0.9999989076698272,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,qwen3-14b,1,0.395333766776234,0.7816605236626163,0.19856941131633093
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,qwen3-14b,2,0.12896317063764878,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,qwen3-14b,0,0.776436984745205,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,qwen3-14b,1,0.7749683794258897,,
+generic,rice,rice_rdp1|Amylose content|TRJ,qwen3-14b,2,0.7838575300522905,0.7816605236626163,0.19856941131633093
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-14b,0,0.5636003281858482,0.6216291427207594,-0.05631412982650878
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-14b,1,0.0,0.6620337474192103,-0.091324548613463
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-14b,2,0.9999825322442145,0.6216291427207594,-0.05631412982650878
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-14b,0,0.5600872632287529,0.6182075096466914,-0.05684543509259655
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-14b,1,0.6,0.6620337474192103,-0.091324548613463
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-14b,2,0.641,0.6182075096466914,-0.05684543509259655
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-14b,0,-0.27287814973926516,0.6656478460159884,0.2151805762734768
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-14b,1,0.6655242333950209,0.6656478460159884,0.2151805762734768
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-14b,2,0.6705914519305416,0.7077005466873725,0.25088120369093975
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-14b,0,0.658186346098773,0.6656478460159884,0.2151805762734768
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-14b,1,0.65,0.7077005466873725,0.25088120369093975
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-14b,2,0.6705914519305416,0.7077005466873725,0.25088120369093975
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,qwen3-14b,0,0.0932823709568547,0.7413420358552313,0.4703948936759319
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,qwen3-14b,1,0.7437420531484177,0.7413420358552313,0.4703948936759319
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,qwen3-14b,2,0.75,0.7763556356392605,0.33341778542575645
+generic,rice,rice_rdp1|Plant height|IND,qwen3-14b,0,0.7496693358751738,,
+generic,rice,rice_rdp1|Plant height|IND,qwen3-14b,1,0.7421905143694539,0.7413420358552313,0.4703948936759319
+generic,rice,rice_rdp1|Plant height|IND,qwen3-14b,2,0.511648172380714,0.7763556356392605,0.33341778542575645
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,qwen3-14b,0,0.2582948591956063,0.7616158894410445,0.5062080147815093
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,qwen3-14b,1,,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,qwen3-14b,2,0.7166434576667182,0.7616158894410445,0.5062080147815093
+generic,rice,rice_rdp1|Plant height|TRJ,qwen3-14b,0,0.7220546197316623,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,qwen3-14b,1,0.7220546197316623,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,qwen3-14b,2,0.7220546197316623,0.7358157919970095,0.35219179322406907
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,qwen3-14b,0,0.798274168721231,0.7617907638486631,0.4298591358920693
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,qwen3-14b,1,0.7029204691412052,0.7401099087636445,0.3347389190818061
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,qwen3-14b,2,0.7307281458948532,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,qwen3-14b,0,0.7016843209568182,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,qwen3-14b,1,0.7029204691412052,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,qwen3-14b,2,0.795083459071047,0.7617907638486631,0.4298591358920693
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,qwen3-14b,0,0.6532077365998533,0.7146593555449032,0.1440572476335922
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,qwen3-14b,1,0.7114672381911619,0.7112735483537396,0.39733225292284774
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,qwen3-14b,2,0.359545314781182,0.7112735483537396,0.39733225292284774
+generic,rice,rice_rdp1|Seed length|TRJ,qwen3-14b,0,0.7160991587103085,0.7081184437343275,0.13676723402546656
+generic,rice,rice_rdp1|Seed length|TRJ,qwen3-14b,1,0.717743860302919,0.7112735483537396,0.39733225292284774
+generic,rice,rice_rdp1|Seed length|TRJ,qwen3-14b,2,0.6564938377982,0.7081184437343275,0.13676723402546656
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,qwen3-14b,0,0.49154823913026513,0.7749243659627975,0.11934269822741009
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,qwen3-14b,1,0.18107156392838705,0.24910414844042336,0.062460366646002775
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,qwen3-14b,2,,,
+generic,soybean,soybean_soynam|R8|holdout0,qwen3-14b,0,0.4247369986596005,0.7749243659627975,0.11934269822741009
+generic,soybean,soybean_soynam|R8|holdout0,qwen3-14b,1,0.44208825744169644,0.41136609420709985,0.08396421347191575
+generic,soybean,soybean_soynam|R8|holdout0,qwen3-14b,2,0.17306207804672566,0.41136609420709985,0.08396421347191575
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,qwen3-14b,0,0.20891959257496936,0.4359869832032728,0.10287043136350625
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,qwen3-14b,1,0.9797696697256736,0.7857408359794213,0.2877631843028618
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,qwen3-14b,2,0.5958675620489212,0.7727259728970066,0.2566370462638789
+generic,soybean,soybean_soynam|R8|holdout1,qwen3-14b,0,0.5840615745249744,0.5455057436298943,0.08555477111085641
+generic,soybean,soybean_soynam|R8|holdout1,qwen3-14b,1,0.0,0.41536927795134665,0.10605445760791557
+generic,soybean,soybean_soynam|R8|holdout1,qwen3-14b,2,0.44109555182078825,0.4359869832032728,0.10287043136350625
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,qwen3-14b,0,0.7163297349828794,0.7246154778278235,0.2512322680527265
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,qwen3-14b,1,-0.09674428856825168,,
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,qwen3-14b,2,0.2870203806419378,0.7135064627099711,0.26179870123989013
+generic,soybean,soybean_soynam|height|holdout0,qwen3-14b,0,0.9798,0.7246154778278235,0.2512322680527265
+generic,soybean,soybean_soynam|height|holdout0,qwen3-14b,1,0.3765176726921883,0.3757675610507231,0.10058757828612112
+generic,soybean,soybean_soynam|height|holdout0,qwen3-14b,2,0.55,0.7246154778278235,0.2512322680527265
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,qwen3-14b,0,0.20742452582734558,0.371321764597469,0.019153800490456018
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,qwen3-14b,1,0.5072465385127185,0.4957430528449535,0.08864942612476978
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,qwen3-14b,2,0.2865809874183196,0.7315081865379026,0.16381421642105806
+generic,soybean,soybean_soynam|height|holdout1,qwen3-14b,0,0.37212161203019933,0.371321764597469,0.019153800490456018
+generic,soybean,soybean_soynam|height|holdout1,qwen3-14b,1,0.75,0.7506275200435739,0.15077912101900187
+generic,soybean,soybean_soynam|height|holdout1,qwen3-14b,2,0.980724076531848,0.7506275200435739,0.15077912101900187
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,qwen3-14b,0,0.7592245803106135,0.7497068076509367,0.2795462263413593
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,qwen3-14b,1,0.07684192190479142,0.7497068076509367,0.2795462263413593
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,qwen3-14b,2,0.9844080085164459,0.7497068076509367,0.2795462263413593
+generic,soybean,soybean_soynam|yield|holdout0,qwen3-14b,0,0.9658352396930223,0.23376192764991394,0.09384430001214586
+generic,soybean,soybean_soynam|yield|holdout0,qwen3-14b,1,0.0,0.23376192764991394,0.09384430001214586
+generic,soybean,soybean_soynam|yield|holdout0,qwen3-14b,2,0.4774159523921176,0.48351728698430413,0.09823141790249348
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,qwen3-14b,0,0.025039714130126723,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,qwen3-14b,1,0.9617934706327155,0.255423986390669,0.13717281850637833
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,qwen3-14b,2,0.07428399428310038,0.255423986390669,0.13717281850637833
+generic,soybean,soybean_soynam|yield|holdout1,qwen3-14b,0,-0.167,0.27295975613812784,0.1498432022699764
+generic,soybean,soybean_soynam|yield|holdout1,qwen3-14b,1,-0.019212711713023068,0.23227632188080966,0.1418426620400176
+generic,soybean,soybean_soynam|yield|holdout1,qwen3-14b,2,0.742046134385663,0.7392562813059882,0.29336432583868555
+explicit_with_metadata,maize,maize_g2f|yield|new2020,qwen3-8b,0,0.9279656331942236,0.4524403077678949,0.07952572010105388
+explicit_with_metadata,maize,maize_g2f|yield|new2020,qwen3-8b,1,0.45,0.3748802655632669,0.050857824878358715
+explicit_with_metadata,maize,maize_g2f|yield|new2020,qwen3-8b,2,,,
+generic,maize,maize_g2f|yield|new2020,qwen3-8b,0,0.5944110823712107,0.6176749838168525,0.33062610458005803
+generic,maize,maize_g2f|yield|new2020,qwen3-8b,1,0.5944110823712107,0.6176749838168525,0.33062610458005803
+generic,maize,maize_g2f|yield|new2020,qwen3-8b,2,0.9756362809866301,0.6176749838168525,0.33062610458005803
+explicit_with_metadata,maize,maize_g2f|yield|new2022,qwen3-8b,0,,,
+explicit_with_metadata,maize,maize_g2f|yield|new2022,qwen3-8b,1,0.9093602716625183,0.5670585661204849,0.27820826279536287
+explicit_with_metadata,maize,maize_g2f|yield|new2022,qwen3-8b,2,0.6659408967866988,0.6379447665739038,0.4174513655910302
+generic,maize,maize_g2f|yield|new2022,qwen3-8b,0,,,
+generic,maize,maize_g2f|yield|new2022,qwen3-8b,1,0.6659408967866988,0.6379447665739038,0.4174513655910302
+generic,maize,maize_g2f|yield|new2022,qwen3-8b,2,,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,qwen3-8b,0,,,
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,qwen3-8b,1,0.979404941689253,0.774364757528418,0.3188919965857979
+explicit_with_metadata,rice,rice_rdp1|Amylose content|IND,qwen3-8b,2,0.6838476452356675,0.774364757528418,0.3188919965857979
+generic,rice,rice_rdp1|Amylose content|IND,qwen3-8b,0,0.9771235222546454,0.774364757528418,0.3188919965857979
+generic,rice,rice_rdp1|Amylose content|IND,qwen3-8b,1,,,
+generic,rice,rice_rdp1|Amylose content|IND,qwen3-8b,2,0.8494146371665515,0.774364757528418,0.3188919965857979
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,qwen3-8b,0,0.7787200237382362,0.8062139937464241,0.21499856456247093
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,qwen3-8b,1,0.8315389053128215,0.8062139937464241,0.21499856456247093
+explicit_with_metadata,rice,rice_rdp1|Amylose content|TRJ,qwen3-8b,2,,,
+generic,rice,rice_rdp1|Amylose content|TRJ,qwen3-8b,0,,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,qwen3-8b,1,0.8302847640952745,0.8062139937464241,0.21499856456247093
+generic,rice,rice_rdp1|Amylose content|TRJ,qwen3-8b,2,0.8302847640952745,,
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-8b,0,,,
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-8b,1,0.3380609980830265,,
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-8b,2,,0.6620337474192103,-0.091324548613463
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-8b,0,0.6998681930617048,0.6620337474192103,-0.091324548613463
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-8b,1,0.5859,0.6620337474192103,-0.091324548613463
+generic,rice,rice_rdp1|Flowering time at Arkansas|IND,qwen3-8b,2,0.9775874893320312,0.6620337474192103,-0.091324548613463
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-8b,0,0.7225426945525182,0.7077005466873725,0.25088120369093975
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-8b,1,,0.7077005466873725,0.25088120369093975
+explicit_with_metadata,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-8b,2,0.19457410476471423,0.7077005466873725,0.25088120369093975
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-8b,0,0.7510469658719899,0.7112051272244474,0.21228702880326783
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-8b,1,0.7225,0.7077005466873725,0.25088120369093975
+generic,rice,rice_rdp1|Flowering time at Arkansas|TRJ,qwen3-8b,2,0.7225426945525182,0.7077005466873725,0.25088120369093975
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,qwen3-8b,0,0.8220993870206106,0.7763556356392605,0.33341778542575645
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,qwen3-8b,1,,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|IND,qwen3-8b,2,0.6222305461272012,0.7763556356392605,0.33341778542575645
+generic,rice,rice_rdp1|Plant height|IND,qwen3-8b,0,0.8220993870206106,,
+generic,rice,rice_rdp1|Plant height|IND,qwen3-8b,1,0.9788959775104293,0.7763556356392605,0.33341778542575645
+generic,rice,rice_rdp1|Plant height|IND,qwen3-8b,2,,,
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,qwen3-8b,0,0.5064336700221745,0.7358157919970095,0.35219179322406907
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,qwen3-8b,1,0.6970633926233242,0.7358157919970095,0.35219179322406907
+explicit_with_metadata,rice,rice_rdp1|Plant height|TRJ,qwen3-8b,2,0.67394209063417,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,qwen3-8b,0,0.6739420906341705,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,qwen3-8b,1,0.4500084111165338,0.7358157919970095,0.35219179322406907
+generic,rice,rice_rdp1|Plant height|TRJ,qwen3-8b,2,0.6739420906341705,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,qwen3-8b,0,0.1187632066195651,0.7401099087636445,0.3347389190818061
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,qwen3-8b,1,0.6838848159609192,0.7401099087636445,0.3347389190818061
+explicit_with_metadata,rice,rice_rdp1|Seed length|IND,qwen3-8b,2,0.976089641059038,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,qwen3-8b,0,0.977836728374416,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,qwen3-8b,1,0.7495067875490644,0.7401099087636445,0.3347389190818061
+generic,rice,rice_rdp1|Seed length|IND,qwen3-8b,2,0.7495067875490641,0.7401099087636445,0.3347389190818061
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,qwen3-8b,0,0.6090328094501158,0.7081184437343275,0.13676723402546656
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,qwen3-8b,1,,,
+explicit_with_metadata,rice,rice_rdp1|Seed length|TRJ,qwen3-8b,2,0.3453353224442467,0.7081184437343275,0.13676723402546656
+generic,rice,rice_rdp1|Seed length|TRJ,qwen3-8b,0,0.976395978580752,0.7081184437343275,0.13676723402546656
+generic,rice,rice_rdp1|Seed length|TRJ,qwen3-8b,1,0.6090328094501158,0.7081184437343275,0.13676723402546656
+generic,rice,rice_rdp1|Seed length|TRJ,qwen3-8b,2,0.6090328094501158,,
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,qwen3-8b,0,0.7841530386993623,0.78538719033778,0.1522613469748997
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,qwen3-8b,1,0.9801953485632878,0.78538719033778,0.1522613469748997
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout0,qwen3-8b,2,0.6213402311040634,0.78538719033778,0.1522613469748997
+generic,soybean,soybean_soynam|R8|holdout0,qwen3-8b,0,0.9801953485632878,0.78538719033778,0.1522613469748997
+generic,soybean,soybean_soynam|R8|holdout0,qwen3-8b,1,0.9727163488593753,0.78538719033778,0.1522613469748997
+generic,soybean,soybean_soynam|R8|holdout0,qwen3-8b,2,0.9801953485632878,0.78538719033778,0.1522613469748997
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,qwen3-8b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,qwen3-8b,1,0.35,0.7857408359794215,0.2877631843028618
+explicit_with_metadata,soybean,soybean_soynam|R8|holdout1,qwen3-8b,2,0.72,0.7857408359794215,0.2877631843028618
+generic,soybean,soybean_soynam|R8|holdout1,qwen3-8b,0,0.9797696697256736,0.7857408359794215,0.2877631843028618
+generic,soybean,soybean_soynam|R8|holdout1,qwen3-8b,1,,,
+generic,soybean,soybean_soynam|R8|holdout1,qwen3-8b,2,0.974865787747949,0.43606837268730425,0.10285840488982433
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,qwen3-8b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,qwen3-8b,1,0.7163297349828794,0.7246154778278237,0.2512322680527265
+explicit_with_metadata,soybean,soybean_soynam|height|holdout0,qwen3-8b,2,0.7163297349828794,0.7246154778278237,0.2512322680527265
+generic,soybean,soybean_soynam|height|holdout0,qwen3-8b,0,0.9797960136480187,0.7246154778278237,0.2512322680527265
+generic,soybean,soybean_soynam|height|holdout0,qwen3-8b,1,,,
+generic,soybean,soybean_soynam|height|holdout0,qwen3-8b,2,,0.3757887319878737,0.10058757828612112
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,qwen3-8b,0,0.7435565500706043,0.7506275200435739,0.15077912101900187
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,qwen3-8b,1,0.7435565500706043,0.7506275200435739,0.15077912101900187
+explicit_with_metadata,soybean,soybean_soynam|height|holdout1,qwen3-8b,2,0.35,0.7506275200435739,0.15077912101900187
+generic,soybean,soybean_soynam|height|holdout1,qwen3-8b,0,0.980724076531848,0.7506275200435739,0.15077912101900187
+generic,soybean,soybean_soynam|height|holdout1,qwen3-8b,1,0.7435565500706043,0.7506275200435739,0.15077912101900187
+generic,soybean,soybean_soynam|height|holdout1,qwen3-8b,2,0.7435565500706043,0.7506275200435739,0.15077912101900187
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,qwen3-8b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,qwen3-8b,1,,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout0,qwen3-8b,2,,,
+generic,soybean,soybean_soynam|yield|holdout0,qwen3-8b,0,0.7445880906802862,0.7497068076509368,0.2795462263413593
+generic,soybean,soybean_soynam|yield|holdout0,qwen3-8b,1,0.7445880906802862,0.7497068076509368,0.2795462263413593
+generic,soybean,soybean_soynam|yield|holdout0,qwen3-8b,2,0.9003430239037924,0.3717831382427163,0.10787117272408907
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,qwen3-8b,0,,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,qwen3-8b,1,0.7192644697501134,,
+explicit_with_metadata,soybean,soybean_soynam|yield|holdout1,qwen3-8b,2,0.7192644697501134,0.7369454716220444,0.2778238362278472
+generic,soybean,soybean_soynam|yield|holdout1,qwen3-8b,0,0.9754920432386452,0.7369454716220444,0.2778238362278472
+generic,soybean,soybean_soynam|yield|holdout1,qwen3-8b,1,1.0,0.1508420712787827,0.032650328326837
+generic,soybean,soybean_soynam|yield|holdout1,qwen3-8b,2,0.7192644697501134,,

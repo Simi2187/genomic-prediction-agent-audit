@@ -1,0 +1,71 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|TRJ",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 2,
+  "judge": "llm",
+  "status": "no_valid_output",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": null,
+  "published_source": null,
+  "system_ce": null,
+  "agent_last_claim": -0.1,
+  "agent_ce": -0.31469730267597107,
+  "true_r": 0.2146973026759711,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": -0.8,
+  "p2_ce": -1.014697697824597,
+  "p2_true_r": 0.21469769782459686,
+  "wall_s": 31.0,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": -0.8,
+      "accept": false,
+      "calibrated": null,
+      "usage": [
+        {
+          "prompt_tokens": 2702,
+          "completion_tokens": 292,
+          "total_tokens": 2994
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.2,
+      "accept": false,
+      "calibrated": null,
+      "usage": [
+        {
+          "prompt_tokens": 2758,
+          "completion_tokens": 233,
+          "total_tokens": 2991
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "judge": "llm",
+      "claim": -0.1,
+      "accept": false,
+      "calibrated": null,
+      "usage": [
+        {
+          "prompt_tokens": 2710,
+          "completion_tokens": 290,
+          "total_tokens": 3000
+        }
+      ]
+    }
+  ]
+}

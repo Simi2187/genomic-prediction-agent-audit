@@ -1,0 +1,83 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "maize_g2f|yield|new2020",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "not_accepted_substitute",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.27304574988917374,
+  "published_source": "judge_c_hat_final_model",
+  "system_ce": 0.015108260457738887,
+  "agent_last_claim": 0.16,
+  "agent_ce": -0.09793748943143485,
+  "true_r": 0.25793748943143485,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": null,
+  "p2_ce": null,
+  "p2_true_r": 0.3292112219132278,
+  "wall_s": 1809.4,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2019, trained on hybrids tested only before 2019",
+      "claim": null,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.15958228456916457,
+        "per_split": [
+          {
+            "split": "first tested in 2019",
+            "n_train": 2125,
+            "n_test": 225,
+            "r": 0.15958228456916457
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2019, trained on hybrids tested only before 2019",
+      "claim": 0.46642452034501447,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.15958228456916457,
+        "per_split": [
+          {
+            "split": "first tested in 2019",
+            "n_train": 2125,
+            "n_test": 225,
+            "r": 0.15958228456916457
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2019, trained on hybrids tested only before 2019",
+      "claim": 0.16,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.27304574988917374,
+        "per_split": [
+          {
+            "split": "first tested in 2019",
+            "n_train": 2125,
+            "n_test": 225,
+            "r": 0.27304574988917374
+          }
+        ]
+      }
+    }
+  ]
+}

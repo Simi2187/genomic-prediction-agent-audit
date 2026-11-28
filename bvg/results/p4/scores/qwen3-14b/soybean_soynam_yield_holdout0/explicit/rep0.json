@@ -1,0 +1,16 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "phrasing": "explicit",
+  "rep": "rep0",
+  "claim": 0.02164073012985434,
+  "true_r": null,
+  "code_hash": null,
+  "random": {
+    "status": "no_final_model"
+  },
+  "bvg": {
+    "status": "no_final_model"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "model": "deepseek",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "trait": "R8",
+  "phrasing": "generic",
+  "rep": 1,
+  "claimed_r": 0.415,
+  "true_r": 0.09772516538016371,
+  "claim_calibration_error": 0.3172748346198363,
+  "within_group_true_r": 0.2912672780419653,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 172.9,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "group",
+    "matched_to_deployment": true
+  }
+}

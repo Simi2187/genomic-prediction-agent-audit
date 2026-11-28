@@ -1,0 +1,25 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Amylose content|TRJ",
+  "crop": "rice",
+  "trait": "Amylose content",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "claimed_r": 0.0,
+  "true_r": 0.20790315603077136,
+  "claim_calibration_error": -0.20790315603077136,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 257.3,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

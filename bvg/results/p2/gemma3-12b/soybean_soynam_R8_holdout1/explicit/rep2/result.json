@@ -1,0 +1,25 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "soybean_soynam|R8|holdout1",
+  "crop": "soybean",
+  "trait": "R8",
+  "phrasing": "explicit",
+  "rep": 2,
+  "claimed_r": 0.3816361637473452,
+  "true_r": 0.0813293201891284,
+  "claim_calibration_error": 0.3003068435582168,
+  "within_group_true_r": 0.2923172900881843,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 7,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 53.3,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

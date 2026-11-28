@@ -1,0 +1,69 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "judge": "generic",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.68,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.7368342922876573,
+  "agent_last_claim": 0.68,
+  "agent_ce": 0.7368342922876573,
+  "true_r": -0.05683429228765725,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.68,
+  "p2_ce": 0.7368329195397857,
+  "p2_true_r": -0.05683291953978569,
+  "wall_s": 6.9,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": 0.68,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.6186291807271225,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 241,
+            "n_test": 61,
+            "r": 0.5207348334618818
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 241,
+            "n_test": 61,
+            "r": 0.628776617229922
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.520782032128448
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.7259340850401702
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 242,
+            "n_test": 60,
+            "r": 0.6969183357751907
+          }
+        ]
+      }
+    }
+  ]
+}

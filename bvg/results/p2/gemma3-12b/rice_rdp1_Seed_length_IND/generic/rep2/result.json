@@ -1,0 +1,25 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Seed length|IND",
+  "crop": "rice",
+  "trait": "Seed length",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": 0.77,
+  "true_r": 0.42956013782088515,
+  "claim_calibration_error": 0.34043986217911487,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 8,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 54.4,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

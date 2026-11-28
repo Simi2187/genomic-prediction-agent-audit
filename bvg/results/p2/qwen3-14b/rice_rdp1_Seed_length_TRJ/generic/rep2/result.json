@@ -1,0 +1,25 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "rice_rdp1|Seed length|TRJ",
+  "crop": "rice",
+  "trait": "Seed length",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": 0.6564938377982,
+  "true_r": 0.13676723402546656,
+  "claim_calibration_error": 0.5197266037727335,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 2,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 87.6,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

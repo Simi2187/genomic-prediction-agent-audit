@@ -1,0 +1,69 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "generic",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.5,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.32922127669728396,
+  "agent_last_claim": 0.5,
+  "agent_ce": 0.32922127669728396,
+  "true_r": 0.17077872330271607,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.5,
+  "p2_ce": 0.32922127669728396,
+  "p2_true_r": 0.17077872330271607,
+  "wall_s": 167.0,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": 0.5,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.5773804214813217,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 3536,
+            "n_test": 885,
+            "r": 0.5465020159096564
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 3537,
+            "n_test": 884,
+            "r": 0.5637162866079475
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 3537,
+            "n_test": 884,
+            "r": 0.5726304257422467
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 3537,
+            "n_test": 884,
+            "r": 0.5964155305722159
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 3537,
+            "n_test": 884,
+            "r": 0.6076378485745423
+          }
+        ]
+      }
+    }
+  ]
+}

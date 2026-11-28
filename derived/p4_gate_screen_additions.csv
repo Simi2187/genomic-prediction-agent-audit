@@ -1,0 +1,2 @@
+crop,task,replicate,model,prompt,candidate_id,newer_year,newer_score,newer_ridge,older_year,older_score,older_ridge,passes_starting_gate
+maize,maize_g2f|yield|new2020,rep0,mistral-small-24b,generic,2eaedfb95a8675c2cfcb0df771bcbaf06cb6cff60fbaf490e7357418b13591f3,2019,0.03400240777977088,0.08713209862120107,2018,0.2543651482087651,0.1614139342664834,False

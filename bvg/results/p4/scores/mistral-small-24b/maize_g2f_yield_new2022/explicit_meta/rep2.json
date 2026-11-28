@@ -1,0 +1,16 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": "rep2",
+  "claim": 0.19117308366184482,
+  "true_r": null,
+  "code_hash": null,
+  "random": {
+    "status": "no_final_model"
+  },
+  "bvg": {
+    "status": "no_final_model"
+  }
+}

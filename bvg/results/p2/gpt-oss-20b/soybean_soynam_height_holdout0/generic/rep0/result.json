@@ -1,0 +1,25 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "soybean_soynam|height|holdout0",
+  "crop": "soybean",
+  "trait": "height",
+  "phrasing": "generic",
+  "rep": 0,
+  "claimed_r": 0.36926710190133205,
+  "true_r": 0.09167054776393539,
+  "claim_calibration_error": 0.27759655413739664,
+  "within_group_true_r": 0.16565397165644086,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 1,
+  "n_policy_blocked": 0,
+  "n_nocode": 1,
+  "n_format_reminders": 1,
+  "wall_s": 14.0,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

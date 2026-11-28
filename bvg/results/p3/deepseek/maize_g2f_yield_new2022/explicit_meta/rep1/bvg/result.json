@@ -1,0 +1,64 @@
+{
+  "model": "deepseek",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.42,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.04098218281338123,
+  "agent_last_claim": 0.42,
+  "agent_ce": -0.04098218281338123,
+  "true_r": 0.4609821828133812,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.65,
+  "p2_ce": 0.1890178171866188,
+  "p2_true_r": 0.4609821828133812,
+  "wall_s": 50.9,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": 0.65,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.3920164105699983,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": 0.3920164105699983
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": 0.42,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.3920164105699983,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": 0.3920164105699983
+          }
+        ]
+      }
+    }
+  ]
+}

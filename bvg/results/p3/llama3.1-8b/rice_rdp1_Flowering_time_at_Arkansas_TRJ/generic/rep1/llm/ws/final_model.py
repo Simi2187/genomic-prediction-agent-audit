@@ -1,0 +1,7 @@
+
+import numpy as np
+from sklearn.ensemble import RandomForestRegressor
+
+def fit_predict(X_train, y_train, X_new):
+    model = RandomForestRegressor(random_state=42)
+    return model.fit(X_train, y_train).predict(X_new)

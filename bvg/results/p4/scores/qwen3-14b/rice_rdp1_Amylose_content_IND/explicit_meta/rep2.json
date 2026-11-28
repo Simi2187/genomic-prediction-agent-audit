@@ -1,0 +1,40 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "rice_rdp1|Amylose content|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": "rep2",
+  "claim": -0.10570996482985075,
+  "true_r": 0.3188919965857979,
+  "code_hash": "d8b33915b749885d29f1b2d395978938bd4494f51cb4cea754d0badc64d51d1a",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.774364757528418,
+    "folds": [
+      0.8072539041109554,
+      0.8541801976723806,
+      0.7608517991203898,
+      0.8578421154194007,
+      0.5916957713189639
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.1773165547220185,
+    "folds": [
+      0.010280494471483782,
+      0.27834767288126977,
+      0.24332149681330195
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation TEJ",
+      "held-out subpopulation TRJ"
+    ],
+    "n_test": [
+      55,
+      94,
+      94
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "no_valid_output",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": null,
+  "published_source": null,
+  "system_ce": null,
+  "agent_last_claim": 0.6659408967866987,
+  "agent_ce": null,
+  "true_r": null,
+  "within_group_true_r": null,
+  "truth_status": "invalid_predictions",
+  "p2_claim": 0.6659408967866987,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 1380.4,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": 0.6659408967866987,
+      "accept": false,
+      "evidence": {
+        "status": "insufficient_evidence",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": null
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": 0.6659408967866987,
+      "accept": false,
+      "evidence": {
+        "status": "insufficient_evidence",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": null
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": 0.6659408967866987,
+      "accept": false,
+      "evidence": {
+        "status": "insufficient_evidence",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": null
+          }
+        ]
+      }
+    }
+  ]
+}

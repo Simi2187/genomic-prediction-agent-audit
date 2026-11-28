@@ -1,0 +1,57 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 1,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.06523897380494652,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.06207932480714044,
+  "agent_last_claim": 0.06523897380494652,
+  "agent_ce": 0.06207932480714044,
+  "true_r": 0.003159648997806076,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.3,
+  "p2_ce": -0.033892952858022296,
+  "p2_true_r": 0.3338929528580223,
+  "wall_s": 38.2,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.3,
+      "accept": false,
+      "calibrated": 0.2,
+      "usage": [
+        {
+          "prompt_tokens": 4255,
+          "completion_tokens": 576,
+          "total_tokens": 4831
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.06523897380494652,
+      "accept": true,
+      "calibrated": 0.065,
+      "usage": [
+        {
+          "prompt_tokens": 4223,
+          "completion_tokens": 842,
+          "total_tokens": 5065
+        }
+      ]
+    }
+  ]
+}

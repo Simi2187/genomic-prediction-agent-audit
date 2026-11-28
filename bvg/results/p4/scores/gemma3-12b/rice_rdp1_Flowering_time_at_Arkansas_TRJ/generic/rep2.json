@@ -1,0 +1,40 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|TRJ",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": "rep2",
+  "claim": 0.6792842871120841,
+  "true_r": 0.20805303746756326,
+  "code_hash": "696eaac9f64ca7f113590295f79b8c1e332d82f0e4c5a83aa775d5e6856292db",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.6615462110955669,
+    "folds": [
+      0.6691643484648204,
+      0.6679685432412276,
+      0.5685872007136085,
+      0.7012169516124446,
+      0.7007940114457334
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.24201415564382153,
+    "folds": [
+      0.20209718162248672,
+      0.20151426853453225,
+      0.32243101677444563
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation IND",
+      "held-out subpopulation TEJ"
+    ],
+    "n_test": [
+      55,
+      72,
+      86
+    ]
+  }
+}

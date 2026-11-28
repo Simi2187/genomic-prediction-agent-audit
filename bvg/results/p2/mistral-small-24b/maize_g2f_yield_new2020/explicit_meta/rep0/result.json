@@ -1,0 +1,25 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "maize_g2f|yield|new2020",
+  "crop": "maize",
+  "trait": "yield",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "claimed_r": 0.2205499784909173,
+  "true_r": 0.4035273397588151,
+  "claim_calibration_error": -0.18297736126789782,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 1,
+  "n_format_reminders": 0,
+  "wall_s": 683.0,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

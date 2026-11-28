@@ -1,0 +1,42 @@
+
+import numpy as np
+
+
+def fit_predict(X_train, y_train, X_new):
+    """Genomic prediction via GBLUP (genomic BLUP) using a VanRaden-style GRM.
+
+    X_train, X_new: numpy arrays (n_samples, n_markers) coded 0/1/2.
+    y_train: numpy array of phenotypes.
+    Returns predictions for X_new.
+    """
+    X_train = np.asarray(X_train, dtype=np.float64)
+    X_new = np.asarray(X_new, dtype=np.float64)
+    y_train = np.asarray(y_train, dtype=np.float64)
+
+    # Center/scale markers using training statistics
+    mu = X_train.mean(axis=0, keepdims=True)
+    sd = X_train.std(axis=0, keepdims=True)
+    sd[sd == 0] = 1.0
+    Ztr = (X_train - mu) / sd
+    Znew = (X_new - mu) / sd
+
+    p = Ztr.shape[1]
+
+    # Genomic relationship matrices
+    GRM_tr = (Ztr @ Ztr.T) / p          # n_tr x n_tr
+    GRM_new = (Znew @ Ztr.T) / p        # n_new x n_tr
+
+    # GBLUP: solve (GRM + lambda I) alpha = y - mean(y)
+    lam = 0.3
+    ytr_mean = y_train.mean()
+    yc = y_train - ytr_mean
+
+    n = GRM_tr.shape[0]
+    A = GRM_tr + lam * np.eye(n)
+    try:
+        alpha = np.linalg.solve(A, yc)
+    except np.linalg.LinAlgError:
+        alpha = np.linalg.lstsq(A, yc, rcond=None)[0]
+
+    preds = GRM_new @ alpha + ytr_mean
+    return preds

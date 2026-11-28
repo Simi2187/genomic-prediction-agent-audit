@@ -1,0 +1,25 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "trait": "Plant height",
+  "phrasing": "generic",
+  "rep": 1,
+  "claimed_r": 0.627,
+  "true_r": 0.5064514503040918,
+  "claim_calibration_error": 0.12054854969590822,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 5,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 27.4,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

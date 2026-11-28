@@ -1,0 +1,25 @@
+{
+  "model": "deepseek",
+  "task_id": "soybean_soynam|height|holdout1",
+  "crop": "soybean",
+  "trait": "height",
+  "phrasing": "generic",
+  "rep": 0,
+  "claimed_r": 0.48,
+  "true_r": 0.29862937356644975,
+  "claim_calibration_error": 0.18137062643355023,
+  "within_group_true_r": 0.4253261271832839,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 8,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 215.2,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "group",
+    "matched_to_deployment": true
+  }
+}

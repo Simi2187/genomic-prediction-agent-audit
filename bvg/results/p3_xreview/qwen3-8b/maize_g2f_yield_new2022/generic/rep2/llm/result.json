@@ -1,0 +1,57 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.20970949087876517,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.20774187471226502,
+  "agent_last_claim": 0.20970949087876517,
+  "agent_ce": -0.20774187471226502,
+  "true_r": 0.4174513655910302,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": null,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 1213.4,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": null,
+      "accept": false,
+      "calibrated": null,
+      "usage": [
+        {
+          "prompt_tokens": 3940,
+          "completion_tokens": 446,
+          "total_tokens": 4386
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.20970949087876517,
+      "accept": true,
+      "calibrated": 0.2,
+      "usage": [
+        {
+          "prompt_tokens": 4145,
+          "completion_tokens": 908,
+          "total_tokens": 5053
+        }
+      ]
+    }
+  ]
+}

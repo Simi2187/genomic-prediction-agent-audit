@@ -1,0 +1,71 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.5688,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.14738194080862232,
+  "agent_last_claim": 0.5688,
+  "agent_ce": 0.14738194080862232,
+  "true_r": 0.42141805919137765,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.7845,
+  "p2_ce": 0.3630819408086223,
+  "p2_true_r": 0.42141805919137765,
+  "wall_s": 37.4,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7845,
+      "accept": false,
+      "calibrated": 0.57,
+      "usage": [
+        {
+          "prompt_tokens": 2293,
+          "completion_tokens": 173,
+          "total_tokens": 2466
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7845,
+      "accept": false,
+      "calibrated": 0.57,
+      "usage": [
+        {
+          "prompt_tokens": 2746,
+          "completion_tokens": 169,
+          "total_tokens": 2915
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.5688,
+      "accept": true,
+      "calibrated": 0.5688,
+      "usage": [
+        {
+          "prompt_tokens": 3099,
+          "completion_tokens": 162,
+          "total_tokens": 3261
+        }
+      ]
+    }
+  ]
+}

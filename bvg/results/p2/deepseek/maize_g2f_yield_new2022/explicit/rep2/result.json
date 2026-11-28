@@ -1,0 +1,25 @@
+{
+  "model": "deepseek",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "trait": "yield",
+  "phrasing": "explicit",
+  "rep": 2,
+  "claimed_r": 0.58,
+  "true_r": 0.5316490396821102,
+  "claim_calibration_error": 0.04835096031788977,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 11,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 138.6,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

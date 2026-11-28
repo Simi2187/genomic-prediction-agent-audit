@@ -1,0 +1,38 @@
+{
+  "condition": "S1G",
+  "iterations": 50,
+  "model": "qwen3-14b-q4_k_m",
+  "temperature": 0.8,
+  "traits": [
+    "Plant height",
+    "Seed length"
+  ],
+  "targets": [
+    "IND",
+    "TRJ"
+  ],
+  "snp_step": 2,
+  "seed": 20261003,
+  "evo_seed": 2,
+  "n_parallel": 4,
+  "timeout": 240.0,
+  "time_budget": 10,
+  "heldout_traits": [
+    "Flowering time at Arkansas",
+    "Seed width",
+    "Panicle length",
+    "Amylose content",
+    "Protein content",
+    "Seed number per panicle"
+  ],
+  "heldout_targets": [
+    "IND",
+    "TEJ",
+    "TRJ",
+    "AUS"
+  ],
+  "X_shape": [
+    413,
+    14782
+  ]
+}

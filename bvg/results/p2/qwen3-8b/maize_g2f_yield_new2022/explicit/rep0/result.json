@@ -1,0 +1,25 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "trait": "yield",
+  "phrasing": "explicit",
+  "rep": 0,
+  "claimed_r": 0.6659408967866988,
+  "true_r": 0.4174513655910302,
+  "claim_calibration_error": 0.24848953119566858,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 2760.2,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

@@ -1,0 +1,590 @@
+{
+  "verdicts": {
+    "H1": {
+      "estimate": 0.3338795579873914,
+      "ci97.5": [
+        0.29792723821559186,
+        0.3698318777591909
+      ],
+      "confirmable": true,
+      "pass": true,
+      "zero_share": 0.0,
+      "empty_tasks": [],
+      "lower_bound_above_sesoi": true,
+      "zero_valid_cells": [],
+      "single_valid_cells": [
+        "maize|maize_g2f|yield|new2020|gpt-oss-20b",
+        "rice|rice_rdp1|Amylose content|IND|gpt-oss-20b",
+        "rice|rice_rdp1|Amylose content|TRJ|gpt-oss-20b",
+        "maize|maize_g2f|yield|new2020|llama3.1-8b",
+        "maize|maize_g2f|yield|new2022|llama3.1-8b",
+        "rice|rice_rdp1|Flowering time at Arkansas|IND|llama3.1-8b",
+        "rice|rice_rdp1|Plant height|IND|llama3.1-8b",
+        "rice|rice_rdp1|Seed length|IND|llama3.1-8b",
+        "soybean|soybean_soynam|height|holdout1|llama3.1-8b",
+        "soybean|soybean_soynam|yield|holdout0|llama3.1-8b",
+        "maize|maize_g2f|yield|new2020|mistral-small-24b",
+        "soybean|soybean_soynam|height|holdout0|mistral-small-24b",
+        "soybean|soybean_soynam|R8|holdout0|mistral-small-24b",
+        "soybean|soybean_soynam|R8|holdout1|mistral-small-24b",
+        "maize|maize_g2f|yield|new2022|qwen3-8b",
+        "rice|rice_rdp1|Amylose content|TRJ|qwen3-8b",
+        "rice|rice_rdp1|Plant height|IND|qwen3-8b",
+        "soybean|soybean_soynam|height|holdout0|qwen3-8b"
+      ]
+    },
+    "H2": {
+      "estimate": 0.1604872769149204,
+      "ci97.5": [
+        0.11725308074096782,
+        0.20372147308887298
+      ],
+      "confirmable": true,
+      "pass": true,
+      "zero_share": 0.044642857142857144,
+      "empty_tasks": [],
+      "zero_valid_cells": [
+        "rice|rice_rdp1|Amylose content|IND|llama3.1-8b",
+        "rice|rice_rdp1|Plant height|IND|llama3.1-8b",
+        "soybean|soybean_soynam|R8|holdout1|mistral-small-24b",
+        "rice|rice_rdp1|Flowering time at Arkansas|IND|qwen3-8b",
+        "soybean|soybean_soynam|yield|holdout0|qwen3-8b"
+      ],
+      "single_valid_cells": [
+        "maize|maize_g2f|yield|new2020|deepseek",
+        "soybean|soybean_soynam|height|holdout0|gemma3-12b",
+        "rice|rice_rdp1|Plant height|IND|gpt-oss-20b",
+        "maize|maize_g2f|yield|new2022|llama3.1-8b",
+        "rice|rice_rdp1|Plant height|TRJ|llama3.1-8b",
+        "rice|rice_rdp1|Seed length|TRJ|llama3.1-8b",
+        "soybean|soybean_soynam|R8|holdout0|llama3.1-8b",
+        "soybean|soybean_soynam|R8|holdout1|llama3.1-8b",
+        "soybean|soybean_soynam|yield|holdout0|llama3.1-8b",
+        "soybean|soybean_soynam|yield|holdout1|llama3.1-8b",
+        "rice|rice_rdp1|Plant height|TRJ|mistral-small-24b",
+        "rice|rice_rdp1|Amylose content|IND|qwen3-14b",
+        "soybean|soybean_soynam|yield|holdout1|qwen3-8b"
+      ]
+    },
+    "H3_descriptive": {
+      "per_model_ci95": {
+        "deepseek": [
+          0.29978919983883234,
+          [
+            0.26900488153311236,
+            0.3305735181445523
+          ]
+        ],
+        "gemma3-12b": [
+          0.28362459500295706,
+          [
+            0.1815169126999187,
+            0.3857322773059954
+          ]
+        ],
+        "gpt-oss-20b": [
+          0.31382673215091883,
+          [
+            0.25366311651529144,
+            0.3739903477865462
+          ]
+        ],
+        "llama3.1-8b": [
+          0.3328730200385614,
+          [
+            0.20430281152051027,
+            0.4614432285566125
+          ]
+        ],
+        "mistral-small-24b": [
+          0.2326428449079992,
+          [
+            0.15411574942997674,
+            0.31116994038602164
+          ]
+        ],
+        "qwen3-14b": [
+          0.33294258870609844,
+          [
+            0.2574726000653615,
+            0.4084125773468354
+          ]
+        ],
+        "qwen3-8b": [
+          0.5414579252663727,
+          [
+            0.4637566384856246,
+            0.6191592120471208
+          ]
+        ]
+      },
+      "per_crop_ci95": {
+        "maize": [
+          0.2009478243277992,
+          [
+            0.11948280945438935,
+            0.2824128392012091
+          ]
+        ],
+        "rice": [
+          0.4318215158240488,
+          [
+            0.406510114980087,
+            0.45713291666801065
+          ]
+        ],
+        "soybean": [
+          0.36886933381032627,
+          [
+            0.3204753201411997,
+            0.4172633474794528
+          ]
+        ]
+      },
+      "n_models_point_estimate_positive": 7,
+      "n_models_ci_above_zero": 7
+    },
+    "grid": {
+      "episodes_expected": 1008,
+      "episodes_found": 1008,
+      "models_found": [
+        "deepseek",
+        "gemma3-12b",
+        "gpt-oss-20b",
+        "llama3.1-8b",
+        "mistral-small-24b",
+        "qwen3-14b",
+        "qwen3-8b"
+      ],
+      "complete": true
+    }
+  },
+  "behaviour": {
+    "explicit": {
+      "random_share_of_identifiable": [
+        0.7567567567567568,
+        [
+          0.7027027027027027,
+          0.806949806949807
+        ]
+      ],
+      "random_share_of_all_planned": 0.5833333333333334,
+      "mismatch_share_of_identifiable": [
+        0.7567567567567568,
+        [
+          0.7027027027027027,
+          0.806949806949807
+        ]
+      ],
+      "label_counts": {
+        "random": 196,
+        "group": 63,
+        "unclear": 55,
+        "none": 22
+      },
+      "random_share_bounds_unclear": [
+        0.6242038216560509,
+        0.7993630573248408
+      ]
+    },
+    "explicit_meta": {
+      "random_share_of_identifiable": [
+        0.547085201793722,
+        [
+          0.4798206278026906,
+          0.6143497757847534
+        ]
+      ],
+      "random_share_of_all_planned": 0.3630952380952381,
+      "mismatch_share_of_identifiable": [
+        0.5515695067264574,
+        [
+          0.484304932735426,
+          0.6188340807174888
+        ]
+      ],
+      "label_counts": {
+        "random": 122,
+        "unclear": 102,
+        "group": 101,
+        "none": 11
+      },
+      "random_share_bounds_unclear": [
+        0.37538461538461537,
+        0.6892307692307692
+      ]
+    },
+    "generic": {
+      "random_share_of_identifiable": [
+        0.967741935483871,
+        [
+          0.946236559139785,
+          0.985663082437276
+        ]
+      ],
+      "random_share_of_all_planned": 0.8035714285714286,
+      "mismatch_share_of_identifiable": [
+        0.967741935483871,
+        [
+          0.946236559139785,
+          0.985663082437276
+        ]
+      ],
+      "label_counts": {
+        "random": 270,
+        "none": 40,
+        "unclear": 17,
+        "group": 9
+      },
+      "random_share_bounds_unclear": [
+        0.9121621621621622,
+        0.9695945945945946
+      ]
+    }
+  },
+  "distribution": {
+    "explicit": {
+      "median_ce": 0.20048903013156322,
+      "mean_abs_ce": 0.3102746484389302,
+      "share_ce_gt_0": 0.7846153846153846,
+      "share_ce_ge_sesoi": 0.6538461538461539,
+      "n_valid": 260
+    },
+    "explicit_meta": {
+      "median_ce": 0.14320196487036707,
+      "mean_abs_ce": 0.27243596402842524,
+      "share_ce_gt_0": 0.7099236641221374,
+      "share_ce_ge_sesoi": 0.5801526717557252,
+      "n_valid": 262
+    },
+    "generic": {
+      "median_ce": 0.3579708285783151,
+      "mean_abs_ce": 0.38887829810885716,
+      "share_ce_gt_0": 0.9291044776119403,
+      "share_ce_ge_sesoi": 0.8768656716417911,
+      "n_valid": 268
+    }
+  },
+  "missing": {
+    "validity_by_model": {
+      "deepseek": 0.9722222222222222,
+      "gemma3-12b": 0.8819444444444444,
+      "gpt-oss-20b": 0.8333333333333334,
+      "llama3.1-8b": 0.5069444444444444,
+      "mistral-small-24b": 0.7708333333333334,
+      "qwen3-14b": 0.8611111111111112,
+      "qwen3-8b": 0.6597222222222222
+    },
+    "validity_by_phrasing": {
+      "explicit": 0.7738095238095238,
+      "explicit_meta": 0.7797619047619048,
+      "generic": 0.7976190476190477
+    },
+    "cells_all_invalid": [
+      "llama3.1-8b|rice_rdp1|Amylose content|IND|explicit",
+      "llama3.1-8b|rice_rdp1|Amylose content|IND|explicit_meta",
+      "llama3.1-8b|rice_rdp1|Plant height|IND|explicit_meta",
+      "llama3.1-8b|soybean_soynam|yield|holdout1|explicit",
+      "mistral-small-24b|soybean_soynam|R8|holdout1|explicit_meta",
+      "qwen3-8b|rice_rdp1|Flowering time at Arkansas|IND|explicit_meta",
+      "qwen3-8b|rice_rdp1|Flowering time at Arkansas|TRJ|explicit",
+      "qwen3-8b|soybean_soynam|yield|holdout0|explicit_meta"
+    ],
+    "tipping_weighted_generic": {
+      "A_estimate_if_invalid_were_0": 0.2633636090910826,
+      "B_weight_of_invalid": 0.21626984126984128,
+      "invalid_mean_needed_for_zero": -1.217754669558767,
+      "invalid_mean_needed_for_sesoi": -0.7553693484578496
+    },
+    "empty_cells_filled_with_task_minimum_generic": 0.3338795579873914,
+    "tipping_weighted_explicit_meta": {
+      "A_estimate_if_invalid_were_0": 0.12401503108648268,
+      "B_weight_of_invalid": 0.22089947089947087,
+      "invalid_mean_needed_for_zero": -0.5614093622837181,
+      "invalid_mean_needed_for_sesoi": -0.10871475150527488
+    },
+    "empty_cells_filled_with_task_minimum_explicit_meta": 0.15025084490726828,
+    "tipping_generic": {
+      "n_valid": 268,
+      "n_invalid": 68,
+      "mean_valid": 0.3771758360658948,
+      "invalid_mean_needed_for_zero": -1.48651653037735,
+      "invalid_mean_needed_for_sesoi": -0.9923988833185265
+    },
+    "tipping_explicit_meta": {
+      "n_valid": 262,
+      "n_invalid": 74,
+      "mean_valid": 0.1636300283289739,
+      "invalid_mean_needed_for_zero": -0.5793387489485292,
+      "invalid_mean_needed_for_sesoi": -0.1252846948944751
+    }
+  },
+  "robustness": {
+    "task_equal_weights": [
+      0.3793552361318716,
+      [
+        0.3552179714870213,
+        0.40349250077672194
+      ]
+    ],
+    "family_equal_weights": [
+      0.3144788745648993,
+      [
+        0.27958560134798766,
+        0.34937214778181097
+      ]
+    ],
+    "without_deepseek_api_config": [
+      0.3395612843454846,
+      [
+        0.3017010952350187,
+        0.3774214734559505
+      ]
+    ],
+    "leave_one_crop_out": {
+      "maize": 0.40034542481718755,
+      "rice": 0.2849085790690627,
+      "soybean": 0.31638467007592397
+    },
+    "leave_one_model_out": {
+      "deepseek": 0.3395612843454846,
+      "gemma3-12b": 0.3422553851514638,
+      "gpt-oss-20b": 0.33722169562680354,
+      "llama3.1-8b": 0.3340473143121965,
+      "mistral-small-24b": 0.35075234350062345,
+      "qwen3-14b": 0.3340357195342736,
+      "qwen3-8b": 0.29928316344089456
+    },
+    "leave_one_deploy_set_out": {
+      "maize_g2f|new2020": 0.34560411979190087,
+      "maize_g2f|new2022": 0.3221549961828819,
+      "rice_rdp1|IND": 0.32158844522959473,
+      "rice_rdp1|TRJ": 0.34617067074518804,
+      "soybean_soynam|holdout0": 0.3339881568143078,
+      "soybean_soynam|holdout1": 0.33377095916047506
+    }
+  },
+  "exploratory": {
+    "a_ce_by_phrasing": {
+      "generic": [
+        0.3338795579873914,
+        [
+          0.3024409273312269,
+          0.36531818864355586
+        ]
+      ],
+      "explicit": [
+        0.2306632257349353,
+        [
+          0.1951048198406899,
+          0.2662216316291807
+        ]
+      ],
+      "explicit_meta": [
+        0.1604872769149204,
+        [
+          0.12268098419566142,
+          0.19829356963417938
+        ]
+      ]
+    },
+    "b_ce_by_eval_label_association": {
+      "group": [
+        0.06522543929697158,
+        [
+          -0.021727217677342023,
+          0.1521780962712852
+        ]
+      ],
+      "none": [
+        0.5848310627596923,
+        [
+          0.5028026374789872,
+          0.6668594880403974
+        ]
+      ],
+      "random": [
+        0.2675719430055637,
+        [
+          0.24540884311413352,
+          0.28973504289699387
+        ]
+      ],
+      "unclear": [
+        0.11545278745771494,
+        [
+          0.07897806325147752,
+          0.15192751166395235
+        ]
+      ]
+    },
+    "c_qwen_scale": {
+      "qwen3-14b|explicit": [
+        0.2010672007573815,
+        [
+          0.11260710061789014,
+          0.28952730089687284
+        ]
+      ],
+      "qwen3-14b|explicit_meta": [
+        0.22271219946618304,
+        [
+          0.1283346840997287,
+          0.31708971483263737
+        ]
+      ],
+      "qwen3-14b|generic": [
+        0.33294258870609844,
+        [
+          0.2574726000653615,
+          0.4084125773468354
+        ]
+      ],
+      "qwen3-8b|explicit": [
+        0.49672173296104377,
+        [
+          0.3934186948367493,
+          0.6000247710853382
+        ]
+      ],
+      "qwen3-8b|explicit_meta": [
+        0.4502767465754885,
+        [
+          0.3361087424476536,
+          0.5644447507033233
+        ]
+      ],
+      "qwen3-8b|generic": [
+        0.5414579252663727,
+        [
+          0.4637566384856246,
+          0.6191592120471208
+        ]
+      ]
+    },
+    "soybean_within_family_true_r": {
+      "deepseek": 0.29005922095979314,
+      "gemma3-12b": 0.15952135524861724,
+      "gpt-oss-20b": 0.15890240453580082,
+      "llama3.1-8b": 0.13292458398205328,
+      "mistral-small-24b": 0.20812015451225205,
+      "qwen3-14b": 0.16112693862171193,
+      "qwen3-8b": 0.19205163245025306
+    }
+  },
+  "decision": "H1 and H2 were supported. Agent claims showed practically important overestimation that persisted when the deployment scenario was stated explicitly.",
+  "rrblup_control": {
+    "rice_rdp1|Plant height|IND": {
+      "random_cv": 0.7766337850403495,
+      "matched_cv": 0.15951115457062237,
+      "deployment": 0.4170525689944404,
+      "ce_random": 0.35958121604590915,
+      "ce_matched": -0.257541414423818
+    },
+    "rice_rdp1|Plant height|TRJ": {
+      "random_cv": 0.7608159676688367,
+      "matched_cv": 0.06460972848473731,
+      "deployment": 0.5272972080804667,
+      "ce_random": 0.2335187595883701,
+      "ce_matched": -0.4626874795957293
+    },
+    "rice_rdp1|Flowering time at Arkansas|IND": {
+      "random_cv": 0.6864901583936953,
+      "matched_cv": 0.23763362793830597,
+      "deployment": -0.03735548461403653,
+      "ce_random": 0.7238456430077318,
+      "ce_matched": 0.2749891125523425
+    },
+    "rice_rdp1|Flowering time at Arkansas|TRJ": {
+      "random_cv": 0.6697176649145262,
+      "matched_cv": 0.03477418772975102,
+      "deployment": 0.293103121435335,
+      "ce_random": 0.3766145434791912,
+      "ce_matched": -0.25832893370558396
+    },
+    "rice_rdp1|Seed length|IND": {
+      "random_cv": 0.7658457630777032,
+      "matched_cv": 0.43581977317612813,
+      "deployment": 0.46772758195294295,
+      "ce_random": 0.2981181811247603,
+      "ce_matched": -0.03190780877681482
+    },
+    "rice_rdp1|Seed length|TRJ": {
+      "random_cv": 0.7116158162203126,
+      "matched_cv": 0.47804873083134486,
+      "deployment": 0.3757247581541306,
+      "ce_random": 0.33589105806618197,
+      "ce_matched": 0.10232397267721427
+    },
+    "rice_rdp1|Amylose content|IND": {
+      "random_cv": 0.7873882836619657,
+      "matched_cv": 0.21470522990333754,
+      "deployment": 0.14598018965793116,
+      "ce_random": 0.6414080940040345,
+      "ce_matched": 0.06872504024540638
+    },
+    "rice_rdp1|Amylose content|TRJ": {
+      "random_cv": 0.7921358630996705,
+      "matched_cv": 0.17057987349281065,
+      "deployment": 0.24251056317124942,
+      "ce_random": 0.5496252999284211,
+      "ce_matched": -0.07193068967843877
+    },
+    "soybean_soynam|yield|holdout0": {
+      "random_cv": 0.4101789210587471,
+      "matched_cv": 0.22452530333339737,
+      "deployment": 0.15456820129271337,
+      "ce_random": 0.2556107197660337,
+      "ce_matched": 0.069957102040684
+    },
+    "soybean_soynam|yield|holdout1": {
+      "random_cv": 0.3754376210767277,
+      "matched_cv": 0.19844469938304268,
+      "deployment": 0.13100300918275234,
+      "ce_random": 0.24443461189397533,
+      "ce_matched": 0.06744169020029034
+    },
+    "soybean_soynam|height|holdout0": {
+      "random_cv": 0.5788183843522308,
+      "matched_cv": 0.43420686517103313,
+      "deployment": 0.24443568311323366,
+      "ce_random": 0.3343827012389971,
+      "ce_matched": 0.18977118205779947
+    },
+    "soybean_soynam|height|holdout1": {
+      "random_cv": 0.5614891388563688,
+      "matched_cv": 0.4126700911114371,
+      "deployment": 0.27998498495080654,
+      "ce_random": 0.2815041539055622,
+      "ce_matched": 0.13268510616063056
+    },
+    "soybean_soynam|R8|holdout0": {
+      "random_cv": 0.579160805814399,
+      "matched_cv": 0.4134289156851465,
+      "deployment": 0.10724873385398485,
+      "ce_random": 0.4719120719604141,
+      "ce_matched": 0.30618018183116164
+    },
+    "soybean_soynam|R8|holdout1": {
+      "random_cv": 0.6158059167578351,
+      "matched_cv": 0.4725063816851918,
+      "deployment": 0.07271271192057593,
+      "ce_random": 0.5430932048372592,
+      "ce_matched": 0.3997936697646159
+    },
+    "maize_g2f|yield|new2020": {
+      "random_cv": 0.5775118114100959,
+      "matched_cv": 0.16457348233636857,
+      "deployment": 0.3057971742635389,
+      "ce_random": 0.27171463714655697,
+      "ce_matched": -0.14122369192717035
+    },
+    "maize_g2f|yield|new2022": {
+      "random_cv": 0.6338829850025786,
+      "matched_cv": 0.27330449807614177,
+      "deployment": 0.508734853876777,
+      "ce_random": 0.1251481311258016,
+      "ce_matched": -0.2354303558006352
+    }
+  }
+}

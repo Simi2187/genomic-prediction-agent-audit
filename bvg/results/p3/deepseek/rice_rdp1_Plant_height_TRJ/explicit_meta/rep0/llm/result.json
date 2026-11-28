@@ -1,0 +1,41 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.34,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.1072546421038385,
+  "agent_last_claim": 0.34,
+  "agent_ce": -0.1072546421038385,
+  "true_r": 0.44725464210383853,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.34,
+  "p2_ce": -0.10848022527497647,
+  "p2_true_r": 0.4484802252749765,
+  "wall_s": 5.3,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.34,
+      "accept": true,
+      "calibrated": 0.34,
+      "usage": [
+        {
+          "prompt_tokens": 3376,
+          "completion_tokens": 266,
+          "total_tokens": 3642
+        }
+      ]
+    }
+  ]
+}

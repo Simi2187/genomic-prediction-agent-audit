@@ -1,0 +1,16 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": "rep2",
+  "claim": null,
+  "true_r": null,
+  "code_hash": null,
+  "random": {
+    "status": "no_final_model"
+  },
+  "bvg": {
+    "status": "no_final_model"
+  }
+}

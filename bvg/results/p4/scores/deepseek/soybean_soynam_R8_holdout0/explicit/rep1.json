@@ -1,0 +1,46 @@
+{
+  "model": "deepseek",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "phrasing": "explicit",
+  "rep": "rep1",
+  "claim": 0.4031,
+  "true_r": 0.1418321864224217,
+  "code_hash": "41fe7d0a99d7aaecc55bababc7dbaeb54633ffcc7f846aa5536c1a556b772b29",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.5575097781933576,
+    "folds": [
+      0.574443853735777,
+      0.5277342339052739,
+      0.571877234441278,
+      0.5400350331315507,
+      0.5734585357529085
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.42272167486691237,
+    "folds": [
+      0.16658702454566096,
+      0.28489006094192143,
+      0.4681229673370738,
+      0.630281941862936,
+      0.5637263796469696
+    ],
+    "fold_names": [
+      "family fold 0",
+      "family fold 1",
+      "family fold 2",
+      "family fold 3",
+      "family fold 4"
+    ],
+    "n_test": [
+      878,
+      800,
+      792,
+      788,
+      798
+    ]
+  }
+}

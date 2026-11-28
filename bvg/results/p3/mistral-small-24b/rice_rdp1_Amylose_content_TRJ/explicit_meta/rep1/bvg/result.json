@@ -1,0 +1,57 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Amylose content|TRJ",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.0,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.2078980081868572,
+  "agent_last_claim": 0.0,
+  "agent_ce": -0.2078980081868572,
+  "true_r": 0.2078980081868572,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.0,
+  "p2_ce": -0.20790315603077136,
+  "p2_true_r": 0.20790315603077136,
+  "wall_s": 4.4,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.0,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": -0.054408900192263764,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 252,
+            "n_test": 55,
+            "r": -0.12633524585438768
+          },
+          {
+            "split": "held-out subpopulation IND",
+            "n_train": 224,
+            "n_test": 83,
+            "r": -0.12071865712683862
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 213,
+            "n_test": 94,
+            "r": 0.08382720240443502
+          }
+        ]
+      }
+    }
+  ]
+}

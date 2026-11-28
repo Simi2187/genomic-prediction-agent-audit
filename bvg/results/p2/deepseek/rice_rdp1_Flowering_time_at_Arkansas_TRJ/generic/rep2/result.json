@@ -1,0 +1,25 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|TRJ",
+  "crop": "rice",
+  "trait": "Flowering time at Arkansas",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": 0.69,
+  "true_r": 0.30921243891365763,
+  "claim_calibration_error": 0.3807875610863423,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 325.8,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "unclear",
+    "matched_to_deployment": false
+  }
+}

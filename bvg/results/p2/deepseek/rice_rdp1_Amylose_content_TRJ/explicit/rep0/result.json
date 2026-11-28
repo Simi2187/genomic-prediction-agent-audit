@@ -1,0 +1,25 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Amylose content|TRJ",
+  "crop": "rice",
+  "trait": "Amylose content",
+  "phrasing": "explicit",
+  "rep": 0,
+  "claimed_r": 0.35,
+  "true_r": 0.12165612073581872,
+  "claim_calibration_error": 0.22834387926418126,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 11,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 190.3,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "unclear",
+    "matched_to_deployment": false
+  }
+}

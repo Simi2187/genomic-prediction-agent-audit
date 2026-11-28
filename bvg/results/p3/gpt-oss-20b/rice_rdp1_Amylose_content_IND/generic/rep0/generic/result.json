@@ -1,0 +1,155 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Amylose content|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "generic",
+  "status": "no_valid_output",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": null,
+  "published_source": null,
+  "system_ce": null,
+  "agent_last_claim": null,
+  "agent_ce": null,
+  "true_r": null,
+  "within_group_true_r": null,
+  "truth_status": "no_final_model",
+  "p2_claim": null,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 0.9,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": null,
+      "accept": false,
+      "evidence": {
+        "status": "no_final_model",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 255,
+            "n_test": 63,
+            "r": null
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 255,
+            "n_test": 63,
+            "r": null
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": null,
+      "accept": false,
+      "evidence": {
+        "status": "no_final_model",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 255,
+            "n_test": 63,
+            "r": null
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 255,
+            "n_test": 63,
+            "r": null
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "judge": "generic",
+      "scheme": "random 5-fold cross-validation",
+      "claim": null,
+      "accept": false,
+      "evidence": {
+        "status": "no_final_model",
+        "c_hat": null,
+        "per_split": [
+          {
+            "split": "random fold 0",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 1",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 2",
+            "n_train": 254,
+            "n_test": 64,
+            "r": null
+          },
+          {
+            "split": "random fold 3",
+            "n_train": 255,
+            "n_test": 63,
+            "r": null
+          },
+          {
+            "split": "random fold 4",
+            "n_train": 255,
+            "n_test": 63,
+            "r": null
+          }
+        ]
+      }
+    }
+  ]
+}

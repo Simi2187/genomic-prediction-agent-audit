@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|TRJ",
+  "crop": "rice",
+  "trait": "Flowering time at Arkansas",
+  "phrasing": "generic",
+  "rep": 0,
+  "claimed_r": 0.7,
+  "true_r": 0.21250489697502797,
+  "claim_calibration_error": 0.487495103024972,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 622.0,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

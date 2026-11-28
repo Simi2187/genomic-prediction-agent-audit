@@ -1,0 +1,112 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "soybean_soynam|height|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.05568268359802808,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.018986949685323086,
+  "agent_last_claim": 0.05568268359802808,
+  "agent_ce": 0.018986949685323086,
+  "true_r": 0.036695733912704996,
+  "within_group_true_r": -0.013231737301367966,
+  "truth_status": "ok",
+  "p2_claim": 0.8,
+  "p2_ce": 0.5487677319472735,
+  "p2_true_r": 0.2512322680527265,
+  "wall_s": 1216.7,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.8,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.3895378489166743,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.18726013552306442
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.42253080207100474
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.47111239305707836
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.4877145287082798
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.3790713852239443
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.05568268359802808,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.07281828577164462,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": -0.09498931237826154
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.10826243855756268
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.09503956423679273
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.08945040757318197
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.16632833086894724
+          }
+        ]
+      }
+    }
+  ]
+}

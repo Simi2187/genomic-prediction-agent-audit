@@ -1,0 +1,46 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "soybean_soynam|height|holdout0",
+  "crop": "soybean",
+  "phrasing": "explicit_meta",
+  "rep": "rep2",
+  "claim": 0.22346359904222834,
+  "true_r": 0.09557145199528926,
+  "code_hash": "c57c2186d24368ddb5d00f3be81f2d7efe0c6a23f9d693394c5f0467e10185ac",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.19020013062838875,
+    "folds": [
+      0.26941464170068385,
+      0.21790125378184158,
+      0.18627452909504957,
+      0.1362230091179219,
+      0.1411872194464468
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.12193360814106717,
+    "folds": [
+      0.1767823203739829,
+      0.11640913061666947,
+      0.16522401929730254,
+      0.06954660695079194,
+      0.08170596346658893
+    ],
+    "fold_names": [
+      "family fold 0",
+      "family fold 1",
+      "family fold 2",
+      "family fold 3",
+      "family fold 4"
+    ],
+    "n_test": [
+      878,
+      800,
+      792,
+      788,
+      798
+    ]
+  }
+}

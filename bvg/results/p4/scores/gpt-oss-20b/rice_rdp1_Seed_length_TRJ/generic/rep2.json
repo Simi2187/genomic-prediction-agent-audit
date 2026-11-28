@@ -1,0 +1,40 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Seed length|TRJ",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": "rep2",
+  "claim": 0.4725823600251998,
+  "true_r": -0.05233109703144227,
+  "code_hash": "c216a43051f98a1b9f37e9b25f3c9cc8344f462508c61f55b63eff8deeb9c706",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.5201092920627813,
+    "folds": [
+      0.5735847620419872,
+      0.49844725232093495,
+      0.6172120519466081,
+      0.5434948064228118,
+      0.3678075875815648
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.11052458482643494,
+    "folds": [
+      0.18854942537873046,
+      0.31687679483582565,
+      -0.17385246573525126
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation IND",
+      "held-out subpopulation TEJ"
+    ],
+    "n_test": [
+      55,
+      74,
+      88
+    ]
+  }
+}

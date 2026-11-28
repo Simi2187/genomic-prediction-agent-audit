@@ -1,0 +1,40 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": "rep1",
+  "claim": 0.47134073092773204,
+  "true_r": 0.5062080147815093,
+  "code_hash": "ef7864048953074472ff883629aa2a2f95854e60f3d6a1999fe2cdbc484cddb1",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.7616152889628535,
+    "folds": [
+      0.8049657846606101,
+      0.7259102784880612,
+      0.8200962056403395,
+      0.7099242796313038,
+      0.747179896393953
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.06505084361774764,
+    "folds": [
+      -0.20166613876283865,
+      0.373088945576876,
+      0.023729724039205594
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation IND",
+      "held-out subpopulation TEJ"
+    ],
+    "n_test": [
+      55,
+      79,
+      88
+    ]
+  }
+}

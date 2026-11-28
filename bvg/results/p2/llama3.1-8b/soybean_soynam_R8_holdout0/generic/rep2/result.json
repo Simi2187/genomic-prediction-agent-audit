@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "trait": "R8",
+  "phrasing": "generic",
+  "rep": 2,
+  "claimed_r": 0.6,
+  "true_r": 0.10303932456867095,
+  "claim_calibration_error": 0.49696067543132905,
+  "within_group_true_r": 0.04435651768145389,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 1415.6,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

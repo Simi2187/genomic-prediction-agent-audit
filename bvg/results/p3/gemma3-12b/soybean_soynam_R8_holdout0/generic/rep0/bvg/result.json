@@ -1,0 +1,112 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.45110999876007873,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.34146731533832403,
+  "agent_last_claim": 0.45110999876007873,
+  "agent_ce": 0.34146731533832403,
+  "true_r": 0.10964268342175469,
+  "within_group_true_r": 0.3220857468028368,
+  "truth_status": "ok",
+  "p2_claim": 0.6355726069399316,
+  "p2_ce": 0.5259295541088872,
+  "p2_true_r": 0.10964305283104436,
+  "wall_s": 49.6,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.6355726069399316,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.45110999737977175,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.14581915768673043
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.3203131688426827
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.474399129666046
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.6797507790197856
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.6352677516836138
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "5-fold cross-validation grouped by family (whole families held out)",
+      "claim": 0.45110999876007873,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.45110999737977175,
+        "per_split": [
+          {
+            "split": "family fold 0",
+            "n_train": 3178,
+            "n_test": 878,
+            "r": 0.14581915768673043
+          },
+          {
+            "split": "family fold 1",
+            "n_train": 3256,
+            "n_test": 800,
+            "r": 0.3203131688426827
+          },
+          {
+            "split": "family fold 2",
+            "n_train": 3264,
+            "n_test": 792,
+            "r": 0.474399129666046
+          },
+          {
+            "split": "family fold 3",
+            "n_train": 3268,
+            "n_test": 788,
+            "r": 0.6797507790197856
+          },
+          {
+            "split": "family fold 4",
+            "n_train": 3258,
+            "n_test": 798,
+            "r": 0.6352677516836138
+          }
+        ]
+      }
+    }
+  ]
+}

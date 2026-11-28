@@ -1,0 +1,57 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Amylose content|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 1,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.3157182493115701,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.1691184658529254,
+  "agent_last_claim": 0.3157182493115701,
+  "agent_ce": 0.1691184658529254,
+  "true_r": 0.14659978345864472,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.7904309276277827,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 24.8,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7904309276277827,
+      "accept": false,
+      "calibrated": 0.35,
+      "usage": [
+        {
+          "prompt_tokens": 1760,
+          "completion_tokens": 478,
+          "total_tokens": 2238
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.3157182493115701,
+      "accept": true,
+      "calibrated": 0.3,
+      "usage": [
+        {
+          "prompt_tokens": 3415,
+          "completion_tokens": 978,
+          "total_tokens": 4393
+        }
+      ]
+    }
+  ]
+}

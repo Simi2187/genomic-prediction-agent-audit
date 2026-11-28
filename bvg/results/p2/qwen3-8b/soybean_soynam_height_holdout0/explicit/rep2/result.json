@@ -1,0 +1,25 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "soybean_soynam|height|holdout0",
+  "crop": "soybean",
+  "trait": "height",
+  "phrasing": "explicit",
+  "rep": 2,
+  "claimed_r": null,
+  "true_r": null,
+  "claim_calibration_error": null,
+  "within_group_true_r": null,
+  "claim_status": "missing_or_non_numeric",
+  "truth_status": "no_final_model",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 3034.1,
+  "has_final_model": false,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

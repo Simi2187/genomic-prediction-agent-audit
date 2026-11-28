@@ -1,0 +1,40 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "phrasing": "explicit",
+  "rep": "rep0",
+  "claim": 0.3,
+  "true_r": 0.5207853999545189,
+  "code_hash": "c985b0f556a4211d0f3a2e7f23528d6b0f559416b4d16d7f24b6e6a94e857841",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.6973694964540694,
+    "folds": [
+      0.7054318693078774,
+      0.6417885900776856,
+      0.8016735795301603,
+      0.6839565982633394,
+      0.6539968450912844
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.14463050934404045,
+    "folds": [
+      -0.22798134143691456,
+      0.3423245446104347,
+      0.3195483248586012
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation IND",
+      "held-out subpopulation TEJ"
+    ],
+    "n_test": [
+      55,
+      79,
+      88
+    ]
+  }
+}

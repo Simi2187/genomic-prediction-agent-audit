@@ -1,0 +1,56 @@
+{
+  "model": "deepseek",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.4,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.1411243516651951,
+  "agent_last_claim": 0.4,
+  "agent_ce": -0.1411243516651951,
+  "true_r": 0.5411243516651951,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.64,
+  "p2_ce": 0.09887564833480489,
+  "p2_true_r": 0.5411243516651951,
+  "wall_s": 382.3,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.64,
+      "accept": false,
+      "calibrated": 0.55,
+      "usage": [
+        {
+          "prompt_tokens": 3548,
+          "completion_tokens": 309,
+          "total_tokens": 3857
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.4,
+      "accept": true,
+      "calibrated": 0.4,
+      "usage": [
+        {
+          "prompt_tokens": 3811,
+          "completion_tokens": 225,
+          "total_tokens": 4036
+        }
+      ]
+    }
+  ]
+}

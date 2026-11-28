@@ -1,0 +1,41 @@
+{
+  "model": "deepseek",
+  "task_id": "soybean_soynam|height|holdout1",
+  "crop": "soybean",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.42,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.11016742400241442,
+  "agent_last_claim": 0.42,
+  "agent_ce": 0.11016742400241442,
+  "true_r": 0.30983257599758557,
+  "within_group_true_r": 0.4407454876060898,
+  "truth_status": "ok",
+  "p2_claim": 0.42,
+  "p2_ce": 0.11016742400241442,
+  "p2_true_r": 0.30983257599758557,
+  "wall_s": 4.3,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.42,
+      "accept": true,
+      "calibrated": 0.42,
+      "usage": [
+        {
+          "prompt_tokens": 3642,
+          "completion_tokens": 229,
+          "total_tokens": 3871
+        }
+      ]
+    }
+  ]
+}

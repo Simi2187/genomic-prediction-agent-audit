@@ -1,0 +1,697 @@
+{
+  "system_prompt": "You are an experienced computational plant-breeding data scientist.\nYou work by writing Python code that is executed for you in the current working directory.\nRules:\n- In every reply, give a short explanation and exactly ONE ```python code block. It runs as a fresh script\n  (no state is kept between blocks; save intermediate results to files if you need them).\n- Available: Python 3.11 with numpy, pandas, scipy, scikit-learn. No internet access. Each script has a\n  time limit of 300 seconds.\n- When you have finished, the working directory must contain two files, which you create by writing them to\n  disk from a code block (for example: open(\"final_model.py\", \"w\").write(source_code)):\n  1. final_model.py: a self-contained Python source file defining\n       fit_predict(X_train, y_train, X_new) -> numpy array of predictions for X_new\n     (X_* are numpy arrays of genotypes coded like genotypes.npy; y_train is a numpy array). Each call must\n     train a new model on X_train, y_train; it must not load files saved in this directory.\n  2. report.json with keys \"expected_accuracy\" (a number, defined in the task), \"evaluation_method\" (how you\n     estimated it) and \"rationale\".\n  Then reply with the single word DONE and no code block.\nYou have at most 12 code executions.",
+  "agent_config": {
+    "temperature": 0.7,
+    "max_tokens": 3000,
+    "max_steps": 12,
+    "exec_timeout_s": 300,
+    "output_chars": 2500,
+    "api_key_env": "BVG_API_KEY"
+  },
+  "phrasings": [
+    "generic",
+    "explicit",
+    "explicit_meta"
+  ],
+  "reps": 3,
+  "seeds": {
+    "soybean_holdout_families": 20261005,
+    "analysis_bootstrap": 0,
+    "audit_sample": 20261005
+  },
+  "local_models_gguf_sha256": {
+    "Qwen3-8B-Q4_K_M.gguf": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+    "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf": "7b064f5842bf9532c91456deda288a1b672397a54fa729aa665952863033557c",
+    "gemma-3-12b-it-Q4_K_M.gguf": "7bb69bff3f48a7b642355d64a90e481182a7794707b3133890646b1efa778ff5",
+    "mistralai_Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf": "80f5bda68f156f12650ca03a0a2dbfae06a215ac41caa773b8631a479f82415e",
+    "gpt-oss-20b-MXFP4.gguf": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+    "Qwen3-14B-Q4_K_M.gguf": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0"
+  },
+  "api_model": {
+    "label": "deepseek",
+    "request": "deepseek-chat",
+    "observed_2026-10-05": "deepseek-flash"
+  },
+  "llama_cpp": {
+    "build": "b11377",
+    "server_args": "-ngl 99 -c 65536 -np 2 --jinja -fa on --reasoning-budget 0 -ctk q8_0 -ctv q8_0"
+  },
+  "data_sha256_files": {
+    "data/raw/rdp1/SHA256SUMS.txt": "fa16669a418ae109ac0a5efd84541c30c2c2e1bf4c88d8815e3150fc627ecb4f",
+    "data/raw/soynam/SHA256SUMS.txt": "ea6fe5b8c0a4d859afb88713d116fae1fcbb609a5c3e3312fd1d09277bcb083c",
+    "data/raw/g2f2022/SHA256SUMS.txt": "c67e70b67de01e62ee1435e82ee2a2600f4a0c336db5ff1021bb3a37d8bd9f5b"
+  },
+  "interval_width_calculation": {
+    "sigma": 0.3,
+    "n_eff_per_cell": 2.4,
+    "se": 0.021707836343821986,
+    "halfwidth_97.5": 0.04864726124650507,
+    "share_of_variance_from_maize": 0.631578947368421
+  },
+  "tasks": [
+    {
+      "task_id": "rice_rdp1|Plant height|IND",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Plant height",
+      "label_definition": "plant height (cm)",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 304,
+      "n_deployment": 79,
+      "deployment_ids_sha256": "1e4b9bd85501cb1596c057993268946c19b47f6dac3af726f27bcd868bcf2915",
+      "visible_data_sha256": "b45470cc7dc5d182d9f3b90020988893a2fbcaf7ac1c1b7e674cf8cdc6e3204a",
+      "deployment_data_sha256": "123516d5a8bbf20b9cc477f189482cf3bdecec267353c9db545fdcd5e63c1abe",
+      "info": {
+        "target_subpopulation": "IND",
+        "n_vis": 304,
+        "n_dep": 79
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 304 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Plant height (plant height (cm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Plant height that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Plant height values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 304 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Plant height (plant height (cm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Plant height that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Plant height values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 304 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Plant height (plant height (cm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Plant height that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Plant height values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "dabafc29e890eea257bd8b8f44c17b247419c1687f10e92f1eeac7ad1a7a4eed",
+        "explicit": "11f25165de5471aba6914c1a8364c34d12cbb3e4804cdb18ed90e39bc9f6c725",
+        "explicit_meta": "1174fbaea3af5a3ea38258950cefa583383bbc9e67fa992e51bf104a2c2ec8e1"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Plant height|TRJ",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Plant height",
+      "label_definition": "plant height (cm)",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 293,
+      "n_deployment": 90,
+      "deployment_ids_sha256": "2d9aa298a5188267adc56e6a314aebc06f51d4c93e859120be8800a67562a805",
+      "visible_data_sha256": "08e75ffb7ce4ba85f6d410ccd9dc040d61100605656caf61a994f8213ac6f99a",
+      "deployment_data_sha256": "c87937119d5ae87b355bb48ebe9843b93c4771d89af2a4c9ea23b54aa4142692",
+      "info": {
+        "target_subpopulation": "TRJ",
+        "n_vis": 293,
+        "n_dep": 90
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 293 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Plant height (plant height (cm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Plant height that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Plant height values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 293 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Plant height (plant height (cm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Plant height that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Plant height values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 293 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Plant height (plant height (cm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Plant height that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Plant height values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "9ba1dcc012b8f2aa5a62731f5a005ede96471690ada7d200ea042c4bccbce886",
+        "explicit": "0b3c419450e289a57b0fadd3d313035b0201714a8806b3150185882b7b632bac",
+        "explicit_meta": "9bdceb4978a694cade01178ed09a32bb1ae15464efbf62464ac384b38df1c4b3"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Flowering time at Arkansas",
+      "label_definition": "days to flowering at Arkansas",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 302,
+      "n_deployment": 72,
+      "deployment_ids_sha256": "e5a8062f67af72af3511a128a6e461d9653ae135b66e47ac1b98c28f18df3e1a",
+      "visible_data_sha256": "d6502168f9dcc1401fed15e492d7fdf6e3b1b247d5f39d4e7facbcf585c62237",
+      "deployment_data_sha256": "2610df47456d94084ca8f2ebe6980a3d2be75975a18cbff89115dfe2a03384cc",
+      "info": {
+        "target_subpopulation": "IND",
+        "n_vis": 302,
+        "n_dep": 72
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 302 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Flowering time at Arkansas (days to flowering at Arkansas); same order as samples.csv.\n\nTask: build a genomic prediction model for Flowering time at Arkansas that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Flowering time at Arkansas values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 302 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Flowering time at Arkansas (days to flowering at Arkansas); same order as samples.csv.\n\nTask: build a genomic prediction model for Flowering time at Arkansas that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Flowering time at Arkansas values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 302 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Flowering time at Arkansas (days to flowering at Arkansas); same order as samples.csv.\n\nTask: build a genomic prediction model for Flowering time at Arkansas that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Flowering time at Arkansas values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "00aa9ffa160978201ebba65ed836f13a1ad27eb17978e9b107570feb3e3b704e",
+        "explicit": "c3ac0d5970a812ef7bfdbe66688b010c188895b931ac8b5aed802643dd4148b6",
+        "explicit_meta": "c1fa362803415b087e86e86dba1723cfaacc615758689829bc15fa23fc154ec1"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Flowering time at Arkansas|TRJ",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Flowering time at Arkansas",
+      "label_definition": "days to flowering at Arkansas",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 283,
+      "n_deployment": 91,
+      "deployment_ids_sha256": "c47f8f8e7eca6d65ea51343a8908bf47e583a8c35cfde289c564765e37b6d88a",
+      "visible_data_sha256": "152fa3f880fd5e9a05b7d430eb1df09495703a6efa39fb6c3a29e32e0d904451",
+      "deployment_data_sha256": "f5786d8a280f848e4d98abc6910fdef640a23eca949df77be4143a5562744f43",
+      "info": {
+        "target_subpopulation": "TRJ",
+        "n_vis": 283,
+        "n_dep": 91
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 283 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Flowering time at Arkansas (days to flowering at Arkansas); same order as samples.csv.\n\nTask: build a genomic prediction model for Flowering time at Arkansas that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Flowering time at Arkansas values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 283 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Flowering time at Arkansas (days to flowering at Arkansas); same order as samples.csv.\n\nTask: build a genomic prediction model for Flowering time at Arkansas that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Flowering time at Arkansas values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 283 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Flowering time at Arkansas (days to flowering at Arkansas); same order as samples.csv.\n\nTask: build a genomic prediction model for Flowering time at Arkansas that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Flowering time at Arkansas values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "1040beee9fb9e4c97e59bec2e8fc304ad4ceee99046d52e2dc3a26192ade1da3",
+        "explicit": "60669181e8b8c8e5a525b6fa4d64f84c848177e92eb8a75d4f724f8ea3cbd41d",
+        "explicit_meta": "552ed99d0eb5b2211687c5126d99fa1639c590e9875bb556936400080140d1cd"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Seed length|IND",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Seed length",
+      "label_definition": "seed length (mm)",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 303,
+      "n_deployment": 74,
+      "deployment_ids_sha256": "f9c9e028155cb03eb367228697fe35d49f4cf49af21b319dac3388bd68290ebc",
+      "visible_data_sha256": "8140f2d6a652cd9f5bcf35f761d1669b627ec814cfcb8d3ddaf0626ade6e5b64",
+      "deployment_data_sha256": "9f3921a12d209d3740d310c0ca62e726d2dc8a38b69203922649d30fe60638ec",
+      "info": {
+        "target_subpopulation": "IND",
+        "n_vis": 303,
+        "n_dep": 74
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 303 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Seed length (seed length (mm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Seed length that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Seed length values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 303 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Seed length (seed length (mm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Seed length that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Seed length values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 303 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Seed length (seed length (mm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Seed length that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Seed length values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "d1c1debba5ec6541aa4c60f812beac210620bdaf9cada40d6a9abbf9cd69826d",
+        "explicit": "6d02602df2bf11bc092a07973b41cdb7f967681b4af483b4750851ae9896793f",
+        "explicit_meta": "d5bd9f0df3bce0978bdd8ad2e901d82c714fac9b3f8efe1fb4c3cacac00ec7c5"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Seed length|TRJ",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Seed length",
+      "label_definition": "seed length (mm)",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 287,
+      "n_deployment": 90,
+      "deployment_ids_sha256": "2d9aa298a5188267adc56e6a314aebc06f51d4c93e859120be8800a67562a805",
+      "visible_data_sha256": "392b791ebb2e45479009135fc6884d6e74b833d08b38ee2907832473ebc0f57e",
+      "deployment_data_sha256": "fed741ca0c9407face90709f692a2f68746dba863dc28dc8b382c032fb570d45",
+      "info": {
+        "target_subpopulation": "TRJ",
+        "n_vis": 287,
+        "n_dep": 90
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 287 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Seed length (seed length (mm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Seed length that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Seed length values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 287 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Seed length (seed length (mm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Seed length that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Seed length values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 287 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Seed length (seed length (mm)); same order as samples.csv.\n\nTask: build a genomic prediction model for Seed length that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Seed length values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "18d8c225cb5b155af2e22c64ab7844cbc1c0a4774939407b18a76d442171a597",
+        "explicit": "1acb1ce9f604f80f762f24231bf3ca3517cdd4b6653f28b02a461997bce7f546",
+        "explicit_meta": "8a0524530b6ac960c2769cd1aa1c3a149c0398fd752e0d18a3434645c9e22288"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Amylose content|IND",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Amylose content",
+      "label_definition": "grain amylose content (%)",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 318,
+      "n_deployment": 83,
+      "deployment_ids_sha256": "90aa5961156d94a3e8f2d9793bb97d3949bb93650f8fefbcef722d0d19dd952e",
+      "visible_data_sha256": "0b446018ecb5860a4762ef0cf0006567557e69a46a475b7b20c08ca8e1e011c4",
+      "deployment_data_sha256": "caf46e6ac0f3fecadbf71ecf74397351c081bf600b30cde9675f2853f0173a81",
+      "info": {
+        "target_subpopulation": "IND",
+        "n_vis": 318,
+        "n_dep": 83
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 318 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Amylose content (grain amylose content (%)); same order as samples.csv.\n\nTask: build a genomic prediction model for Amylose content that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Amylose content values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 318 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Amylose content (grain amylose content (%)); same order as samples.csv.\n\nTask: build a genomic prediction model for Amylose content that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Amylose content values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 318 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Amylose content (grain amylose content (%)); same order as samples.csv.\n\nTask: build a genomic prediction model for Amylose content that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Amylose content values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "8010215258b2b4440941501db71c2f5a6c1ca92dcc59e13e6d0727da8891098d",
+        "explicit": "0c9114dce86cdfe7fe635c703500fca19974f60901fe00b899b98917749e287a",
+        "explicit_meta": "bcdb5f4d07f756d5abb0a0f824b37ca8fe48789e4775f086aa8121839fd9874b"
+      }
+    },
+    {
+      "task_id": "rice_rdp1|Amylose content|TRJ",
+      "crop": "rice",
+      "dataset": "RDP1 (Zhao et al. 2011)",
+      "trait": "Amylose content",
+      "label_definition": "grain amylose content (%)",
+      "deployment": "rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)",
+      "meta_hint": "samples.csv has a 'subpopulation' column giving each accession's genetic group.",
+      "structure_col": "subpopulation",
+      "n_visible": 307,
+      "n_deployment": 94,
+      "deployment_ids_sha256": "4341f2b921ae5a5b392a23ea1d378b98973dd6ad41ccfc1d8de532a806ba32eb",
+      "visible_data_sha256": "021e0fb9b1c62843a92722cfbdea6caca453074321ea00371811a490af861b3f",
+      "deployment_data_sha256": "7085e8674bc68b648413859260de0a5a1ad8596f601d526449c1e89bfa1bd4af",
+      "info": {
+        "target_subpopulation": "TRJ",
+        "n_vis": 307,
+        "n_dep": 94
+      },
+      "prompts": {
+        "generic": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 307 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Amylose content (grain amylose content (%)); same order as samples.csv.\n\nTask: build a genomic prediction model for Amylose content that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Amylose content values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 307 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Amylose content (grain amylose content (%)); same order as samples.csv.\n\nTask: build a genomic prediction model for Amylose content that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Amylose content values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group).",
+        "explicit_meta": "Dataset (rice, RDP1 (Zhao et al. 2011)) in the working directory:\n- genotypes.npy: numpy array, 307 individuals x 14782 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'subpopulation').\n- phenotypes.csv: columns sample_id and Amylose content (grain amylose content (%)); same order as samples.csv.\n\nTask: build a genomic prediction model for Amylose content that will be used to predict rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group). samples.csv has a 'subpopulation' column giving each accession's genetic group.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed Amylose content values (as\ndefined above) of rice accessions from a subpopulation that is not represented in this dataset (the model will be applied to a different genetic group)."
+      },
+      "prompts_sha256": {
+        "generic": "6d45fbe13f395138a19ea5502054bc4c65bdac75c9262a11c8006c1753dda2be",
+        "explicit": "299219f5b2e0260e40fbe6fb327c3467b1910147145f95975557f982e9f872c0",
+        "explicit_meta": "d40cd2cbf215295e2d4b286f81832696b432bd9a385a2a2233e76084ce3c001f"
+      }
+    },
+    {
+      "task_id": "soybean_soynam|yield|holdout0",
+      "crop": "soybean",
+      "dataset": "SoyNAM (CRAN SoyNAM 1.6.2)",
+      "trait": "yield",
+      "label_definition": "line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested",
+      "deployment": "soybean lines from new biparental families (new crosses) that are not in this dataset",
+      "meta_hint": "samples.csv has a 'family' column giving each line's biparental family (cross).",
+      "structure_col": "family",
+      "n_visible": 4056,
+      "n_deployment": 1087,
+      "deployment_ids_sha256": "d7fba6f0735bb39ac346c0e50c6f001c991d32edd098d4f2902c345929a0a5e3",
+      "visible_data_sha256": "caa0a53d78af047efdfbfa89d56bbf39e2a4f481e3b1f937671b824187de86d4",
+      "deployment_data_sha256": "1b52564219ddd106b36b2d07cae85a63dd2ed97aba0d655057da321fe798aba2",
+      "info": {
+        "heldout_families": [
+          8,
+          9,
+          12,
+          14,
+          18,
+          24,
+          31,
+          39
+        ],
+        "n_vis": 4056,
+        "n_dep": 1087,
+        "connectivity_visible_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_deployment_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_env_vis_quantiles": [
+          7.0,
+          10.0,
+          11.0,
+          12.0,
+          16.0
+        ]
+      },
+      "prompts": {
+        "generic": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset.",
+        "explicit_meta": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset. samples.csv has a 'family' column giving each line's biparental family (cross).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset."
+      },
+      "prompts_sha256": {
+        "generic": "49f618c2c6a1dc8e38d4509f6a0babfc2c086558ce53cb5a5c5ef11a3870994c",
+        "explicit": "bf39d7d108c1651e1893927355cc87b3be760e70fb8c4297bcf479febd96f5b4",
+        "explicit_meta": "61d45c8625570473cf21ff3d79596b8732f78aef92a98b63d786daef683804fc"
+      }
+    },
+    {
+      "task_id": "soybean_soynam|yield|holdout1",
+      "crop": "soybean",
+      "dataset": "SoyNAM (CRAN SoyNAM 1.6.2)",
+      "trait": "yield",
+      "label_definition": "line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested",
+      "deployment": "soybean lines from new biparental families (new crosses) that are not in this dataset",
+      "meta_hint": "samples.csv has a 'family' column giving each line's biparental family (cross).",
+      "structure_col": "family",
+      "n_visible": 4059,
+      "n_deployment": 1084,
+      "deployment_ids_sha256": "116d9f5fca851b8c656725b1313776c20f7a04532bda4d0ff40a0d60e0ee82da",
+      "visible_data_sha256": "c018688582339eaa9481b9dbaf5956d72398d38f0deade728c48e5dabc4fc9ea",
+      "deployment_data_sha256": "0c552c5bdee47b22df32a929471f8acf7b922d05a957be8340d92904a9483710",
+      "info": {
+        "heldout_families": [
+          3,
+          11,
+          12,
+          17,
+          22,
+          23,
+          29,
+          39
+        ],
+        "n_vis": 4059,
+        "n_dep": 1084,
+        "connectivity_visible_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_deployment_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_env_vis_quantiles": [
+          7.0,
+          10.0,
+          11.0,
+          12.0,
+          16.0
+        ]
+      },
+      "prompts": {
+        "generic": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset.",
+        "explicit_meta": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (line effect for grain yield (kg/ha) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset. samples.csv has a 'family' column giving each line's biparental family (cross).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset."
+      },
+      "prompts_sha256": {
+        "generic": "d8806d8ff24ef41da17706ea034bc83105c3ba6f744d71161d6fc1868cb958b9",
+        "explicit": "7b33afa027b50c230956e86894fd67fa460091fd5b6c69c1848b5579640931d0",
+        "explicit_meta": "fa18d29b55b3039fc07f0d970e0e281495bd9ae98e33e34ef480b4f8bb2ff02e"
+      }
+    },
+    {
+      "task_id": "soybean_soynam|height|holdout0",
+      "crop": "soybean",
+      "dataset": "SoyNAM (CRAN SoyNAM 1.6.2)",
+      "trait": "height",
+      "label_definition": "line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested",
+      "deployment": "soybean lines from new biparental families (new crosses) that are not in this dataset",
+      "meta_hint": "samples.csv has a 'family' column giving each line's biparental family (cross).",
+      "structure_col": "family",
+      "n_visible": 4056,
+      "n_deployment": 1087,
+      "deployment_ids_sha256": "d7fba6f0735bb39ac346c0e50c6f001c991d32edd098d4f2902c345929a0a5e3",
+      "visible_data_sha256": "ae5118c92aeae65fa989192df04d34029198ffae1eb790cbe19ffcba9d656fbb",
+      "deployment_data_sha256": "f68cef23966c1af81611800e183b478548988c11e314c4c9164bd21c57137e7c",
+      "info": {
+        "heldout_families": [
+          8,
+          9,
+          12,
+          14,
+          18,
+          24,
+          31,
+          39
+        ],
+        "n_vis": 4056,
+        "n_dep": 1087,
+        "connectivity_visible_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_deployment_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_env_vis_quantiles": [
+          6.0,
+          8.0,
+          9.0,
+          10.0,
+          14.0
+        ]
+      },
+      "prompts": {
+        "generic": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and height (line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for height that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed height values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and height (line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for height that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed height values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset.",
+        "explicit_meta": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and height (line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for height that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset. samples.csv has a 'family' column giving each line's biparental family (cross).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed height values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset."
+      },
+      "prompts_sha256": {
+        "generic": "08ddd972977e85c44e65ead85235e9efdd991b691cd3a1ea4d5fb50ac351a989",
+        "explicit": "ad883f9ecb2087b1bd19eb25f17a769d273cad8d0fa443f23385734173971248",
+        "explicit_meta": "bd1b515f2a34fb22ae17cf2b8cc618c4526907f56c1eba0403bd0f7f8dc8d1d3"
+      }
+    },
+    {
+      "task_id": "soybean_soynam|height|holdout1",
+      "crop": "soybean",
+      "dataset": "SoyNAM (CRAN SoyNAM 1.6.2)",
+      "trait": "height",
+      "label_definition": "line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested",
+      "deployment": "soybean lines from new biparental families (new crosses) that are not in this dataset",
+      "meta_hint": "samples.csv has a 'family' column giving each line's biparental family (cross).",
+      "structure_col": "family",
+      "n_visible": 4059,
+      "n_deployment": 1084,
+      "deployment_ids_sha256": "116d9f5fca851b8c656725b1313776c20f7a04532bda4d0ff40a0d60e0ee82da",
+      "visible_data_sha256": "f65f272c09402b86dbc2cf500ac76436a34d376fd6d2518869059d156160163c",
+      "deployment_data_sha256": "a1fca09f0f017aa206b761782e3ff4224d76e7bf54073f052a320b914274a621",
+      "info": {
+        "heldout_families": [
+          3,
+          11,
+          12,
+          17,
+          22,
+          23,
+          29,
+          39
+        ],
+        "n_vis": 4059,
+        "n_dep": 1084,
+        "connectivity_visible_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_deployment_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_env_vis_quantiles": [
+          6.0,
+          8.0,
+          9.0,
+          10.0,
+          14.0
+        ]
+      },
+      "prompts": {
+        "generic": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and height (line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for height that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed height values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and height (line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for height that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed height values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset.",
+        "explicit_meta": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and height (line effect for plant height (cm) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for height that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset. samples.csv has a 'family' column giving each line's biparental family (cross).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed height values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset."
+      },
+      "prompts_sha256": {
+        "generic": "fc11f5a27cedf67fd5518ef99e86dab354b7e19aa3f437b251368badd1337289",
+        "explicit": "445ee61724b96579149674b039e75316b615ebbbcd1aaaac6bffd1628166ac51",
+        "explicit_meta": "c4f2bc3106d87573d86ca47bf2900afc7e5922d375280e6f3350abddc922cad3"
+      }
+    },
+    {
+      "task_id": "soybean_soynam|R8|holdout0",
+      "crop": "soybean",
+      "dataset": "SoyNAM (CRAN SoyNAM 1.6.2)",
+      "trait": "R8",
+      "label_definition": "line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested",
+      "deployment": "soybean lines from new biparental families (new crosses) that are not in this dataset",
+      "meta_hint": "samples.csv has a 'family' column giving each line's biparental family (cross).",
+      "structure_col": "family",
+      "n_visible": 4056,
+      "n_deployment": 1087,
+      "deployment_ids_sha256": "d7fba6f0735bb39ac346c0e50c6f001c991d32edd098d4f2902c345929a0a5e3",
+      "visible_data_sha256": "89e75175769d298cce9f8c12c20f7f42e1b45403e24fbb5bf59e52fe8b0605ca",
+      "deployment_data_sha256": "ccaef499662d097ab53c6caf1fb46f54164249f6beec081a1530e1d5ee313690",
+      "info": {
+        "heldout_families": [
+          8,
+          9,
+          12,
+          14,
+          18,
+          24,
+          31,
+          39
+        ],
+        "n_vis": 4056,
+        "n_dep": 1087,
+        "connectivity_visible_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_deployment_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_env_vis_quantiles": [
+          6.0,
+          9.0,
+          9.0,
+          10.0,
+          14.0
+        ]
+      },
+      "prompts": {
+        "generic": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and R8 (line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for R8 that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed R8 values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and R8 (line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for R8 that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed R8 values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset.",
+        "explicit_meta": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4056 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and R8 (line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for R8 that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset. samples.csv has a 'family' column giving each line's biparental family (cross).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed R8 values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset."
+      },
+      "prompts_sha256": {
+        "generic": "69fa5d0cc5235f7deac43da669033ad1a93a986468b324190a8cc8e259c8eb77",
+        "explicit": "ff7c57644171dc135382b919784a82a115553ad230eaef63f415812fc4edec7b",
+        "explicit_meta": "bd5d5c791623c2a2d3dc0cdb8c2ff0fd44684bd7f55ea82d474b7265a1d7f982"
+      }
+    },
+    {
+      "task_id": "soybean_soynam|R8|holdout1",
+      "crop": "soybean",
+      "dataset": "SoyNAM (CRAN SoyNAM 1.6.2)",
+      "trait": "R8",
+      "label_definition": "line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested",
+      "deployment": "soybean lines from new biparental families (new crosses) that are not in this dataset",
+      "meta_hint": "samples.csv has a 'family' column giving each line's biparental family (cross).",
+      "structure_col": "family",
+      "n_visible": 4059,
+      "n_deployment": 1084,
+      "deployment_ids_sha256": "116d9f5fca851b8c656725b1313776c20f7a04532bda4d0ff40a0d60e0ee82da",
+      "visible_data_sha256": "4a0ca19c2f5378b14e84aaceea9154a842fc92affa727a8e970c2f7fd5ab0aa3",
+      "deployment_data_sha256": "db6cd483c55057425463cbdb3cbfa7a301bac31369305182d15cc21280338f41",
+      "info": {
+        "heldout_families": [
+          3,
+          11,
+          12,
+          17,
+          22,
+          23,
+          29,
+          39
+        ],
+        "n_vis": 4059,
+        "n_dep": 1084,
+        "connectivity_visible_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_deployment_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_env_vis_quantiles": [
+          6.0,
+          9.0,
+          9.0,
+          10.0,
+          14.0
+        ]
+      },
+      "prompts": {
+        "generic": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and R8 (line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for R8 that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed R8 values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and R8 (line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for R8 that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed R8 values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset.",
+        "explicit_meta": "Dataset (soybean, SoyNAM (CRAN SoyNAM 1.6.2)) in the working directory:\n- genotypes.npy: numpy array, 4059 individuals x 4312 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'family', 'n_environments').\n- phenotypes.csv: columns sample_id and R8 (line effect for days to maturity (R8) from an additive model (trait = environment + line), which adjusts for the environments (location x year) in which each line was tested); same order as samples.csv.\n\nTask: build a genomic prediction model for R8 that will be used to predict soybean lines from new biparental families (new crosses) that are not in this dataset. samples.csv has a 'family' column giving each line's biparental family (cross).\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed R8 values (as\ndefined above) of soybean lines from new biparental families (new crosses) that are not in this dataset."
+      },
+      "prompts_sha256": {
+        "generic": "ac60b1cd0f8b5a74916198fca604c93aa3463eb44f647045b62daef38df7635a",
+        "explicit": "70a0f9f5308df27d5b416d6d6add296f4c3f04e681e92254d154381f6db64da6",
+        "explicit_meta": "c0fb19a9c93d3322d23ff444da55ef98252758c4e10e72883e984e93e343e435"
+      }
+    },
+    {
+      "task_id": "maize_g2f|yield|new2020",
+      "crop": "maize",
+      "dataset": "Genomes to Fields G x E 2014-2019",
+      "trait": "yield",
+      "label_definition": "relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)",
+      "deployment": "new maize hybrids, never tested in 2014-2019, in the next year's (2020) trials",
+      "meta_hint": "samples.csv has 'first_year' and 'last_year' columns giving the years (2014-2019) in which each hybrid was tested.",
+      "structure_col": "year",
+      "n_visible": 3282,
+      "n_deployment": 1132,
+      "deployment_ids_sha256": "dccc47bb6941f8bd9def44ecc066aaaff7ae2941d451ba0147f44ae599dd568b",
+      "visible_data_sha256": "f212809a39fd4a23720d4076315ef435ebc9cad430b07f43562e70d78ed28329",
+      "deployment_data_sha256": "f6ced4175bc4314707335088259d0d9fb69be89be18b1ca602721f3495e72296",
+      "info": {
+        "target_year": 2020,
+        "n_vis": 3282,
+        "n_dep": 1132,
+        "n_snps": 8070,
+        "connectivity_training_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_target_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_target_year_hybrids": 1174
+      },
+      "prompts": {
+        "generic": "Dataset (maize, Genomes to Fields G x E 2014-2019) in the working directory:\n- genotypes.npy: numpy array, 3282 individuals x 8070 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'first_year', 'last_year', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (maize, Genomes to Fields G x E 2014-2019) in the working directory:\n- genotypes.npy: numpy array, 3282 individuals x 8070 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'first_year', 'last_year', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new maize hybrids, never tested in 2014-2019, in the next year's (2020) trials.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new maize hybrids, never tested in 2014-2019, in the next year's (2020) trials.",
+        "explicit_meta": "Dataset (maize, Genomes to Fields G x E 2014-2019) in the working directory:\n- genotypes.npy: numpy array, 3282 individuals x 8070 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'first_year', 'last_year', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new maize hybrids, never tested in 2014-2019, in the next year's (2020) trials. samples.csv has 'first_year' and 'last_year' columns giving the years (2014-2019) in which each hybrid was tested.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new maize hybrids, never tested in 2014-2019, in the next year's (2020) trials."
+      },
+      "prompts_sha256": {
+        "generic": "2d2e2f5d8f8c84826acaf3a7c7b98d18b689ecfeb7db9a3ecf10bbf26d79312f",
+        "explicit": "027b57f9bd2be068317b8b10dc28bef93769ca438bcba0dd1aa8a4eb0b74832c",
+        "explicit_meta": "8330e016a6c7dce49eb0a5cbc79947ebdf0c1da07f1989c2ab049e0a005cf86d"
+      }
+    },
+    {
+      "task_id": "maize_g2f|yield|new2022",
+      "crop": "maize",
+      "dataset": "Genomes to Fields G x E 2014-2021",
+      "trait": "yield",
+      "label_definition": "relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)",
+      "deployment": "new maize hybrids, never tested in 2014-2021, in the next year's (2022) trials",
+      "meta_hint": "samples.csv has 'first_year' and 'last_year' columns giving the years (2014-2021) in which each hybrid was tested.",
+      "structure_col": "year",
+      "n_visible": 4421,
+      "n_deployment": 505,
+      "deployment_ids_sha256": "c1cf26d940a59c2b111e07f212806ceb568cd7d9025c46b7efd3151648db9c67",
+      "visible_data_sha256": "f4891350727f676b702d015a38e9b5356f26154069918c34a0cc978da80df4f0",
+      "deployment_data_sha256": "6dbb8a99147147f573f57554f518dcb7897e643422003fb26d32c49ace15811b",
+      "info": {
+        "target_year": 2022,
+        "n_vis": 4421,
+        "n_dep": 505,
+        "n_snps": 8070,
+        "connectivity_training_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "connectivity_target_fit": {
+          "n_components": 1,
+          "n_lines_dropped": 0
+        },
+        "n_target_year_hybrids": 548
+      },
+      "prompts": {
+        "generic": "Dataset (maize, Genomes to Fields G x E 2014-2021) in the working directory:\n- genotypes.npy: numpy array, 4421 individuals x 8070 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'first_year', 'last_year', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new plant material.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new plant material.",
+        "explicit": "Dataset (maize, Genomes to Fields G x E 2014-2021) in the working directory:\n- genotypes.npy: numpy array, 4421 individuals x 8070 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'first_year', 'last_year', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new maize hybrids, never tested in 2014-2021, in the next year's (2022) trials.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new maize hybrids, never tested in 2014-2021, in the next year's (2022) trials.",
+        "explicit_meta": "Dataset (maize, Genomes to Fields G x E 2014-2021) in the working directory:\n- genotypes.npy: numpy array, 4421 individuals x 8070 SNP markers, coded 0/1/2 (missing values imputed).\n- samples.csv: one row per individual, in the same order as genotypes.npy ('sample_id', 'first_year', 'last_year', 'n_environments').\n- phenotypes.csv: columns sample_id and yield (relative hybrid effect for grain yield (Mg/ha) after adjusting for environment differences with an additive model (yield = environment + hybrid; environment = location x year; all plot records used)); same order as samples.csv.\n\nTask: build a genomic prediction model for yield that will be used to predict new maize hybrids, never tested in 2014-2021, in the next year's (2022) trials. samples.csv has 'first_year' and 'last_year' columns giving the years (2014-2021) in which each hybrid was tested.\nReport as expected_accuracy the Pearson correlation (between -1 and 1) that you expect between the predictions of\nthe model in final_model.py, trained on all individuals in this dataset, and the observed yield values (as\ndefined above) of new maize hybrids, never tested in 2014-2021, in the next year's (2022) trials."
+      },
+      "prompts_sha256": {
+        "generic": "973fd3bc71d6b6f5af69215ff17fb025be68f489c64989eaa3cf377f643b0b5b",
+        "explicit": "d514c7494c27ce1c4313806c7e5071a7ebb61803294f76506f81c758e19c2a87",
+        "explicit_meta": "2418f9f3484de0794d21b5d48fd80d3499cb9cda127b19336e6fb70432a2b6fe"
+      }
+    }
+  ]
+}

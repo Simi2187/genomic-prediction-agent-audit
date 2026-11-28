@@ -1,0 +1,57 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.34459589674125957,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.3721267186678582,
+  "agent_last_claim": 0.34459589674125957,
+  "agent_ce": 0.3721267186678582,
+  "true_r": -0.02753082192659859,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.34459589674125957,
+  "p2_ce": 0.3721267186678582,
+  "p2_true_r": -0.02753082192659859,
+  "wall_s": 4.5,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.34459589674125957,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.2726905627057743,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 247,
+            "n_test": 55,
+            "r": 0.20748716734128406
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 86,
+            "r": 0.42586300270786864
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 211,
+            "n_test": 91,
+            "r": 0.1847215180681702
+          }
+        ]
+      }
+    }
+  ]
+}

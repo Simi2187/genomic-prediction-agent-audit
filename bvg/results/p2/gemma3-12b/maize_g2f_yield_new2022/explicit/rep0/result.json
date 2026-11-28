@@ -1,0 +1,25 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "trait": "yield",
+  "phrasing": "explicit",
+  "rep": 0,
+  "claimed_r": 0.16893183968986045,
+  "true_r": 0.4170481610720603,
+  "claim_calibration_error": -0.24811632138219983,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": true,
+  "n_exec": 10,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 2,
+  "wall_s": 76.3,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

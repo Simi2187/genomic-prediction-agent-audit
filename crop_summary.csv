@@ -1,0 +1,5 @@
+scope,tasks,p3_paired_runs,p3_planned_runs,p3_random_mae,p3_matched_mae,p3_paired_change,p3_change_ci95_low,p3_change_ci95_high,p4_pools,p4_random_spearman,p4_matched_spearman,p4_paired_change,p4_change_ci95_low,p4_change_ci95_high
+rice,8,279,336,0.468,0.169,-0.298,-0.309,-0.288,24,0.303,0.077,-0.227,-0.314,-0.140
+soybean,6,202,252,0.338,0.152,-0.186,-0.197,-0.175,18,0.517,0.691,0.173,0.125,0.222
+maize,2,67,84,0.244,0.116,-0.128,-0.156,-0.101,6,0.810,0.474,-0.336,-0.522,-0.150
+overall,16,548,672,0.350,0.146,-0.204,-0.215,-0.193,48,0.544,0.414,-0.130,-0.192,-0.068

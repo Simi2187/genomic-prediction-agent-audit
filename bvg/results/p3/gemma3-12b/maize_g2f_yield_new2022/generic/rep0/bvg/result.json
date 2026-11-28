@@ -1,0 +1,45 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": -0.08078449453365406,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.11327566957683494,
+  "agent_last_claim": -0.08078449453365406,
+  "agent_ce": -0.11327566957683494,
+  "true_r": 0.032491175043180866,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": -0.08078449453365406,
+  "p2_ce": -0.10365810494099713,
+  "p2_true_r": 0.022873610407343068,
+  "wall_s": 8.9,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": -0.08078449453365406,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.005335309072917107,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": 0.005335309072917107
+          }
+        ]
+      }
+    }
+  ]
+}

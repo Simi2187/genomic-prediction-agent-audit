@@ -1,0 +1,40 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "rice_rdp1|Seed length|IND",
+  "crop": "rice",
+  "phrasing": "explicit",
+  "rep": "rep2",
+  "claim": 0.77,
+  "true_r": 0.42952915919509194,
+  "code_hash": "2dc8eb6228f129208b03c67a10f7e2a934d557a2bed4a9c3a6f9a3de31310e65",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.7617618677342523,
+    "folds": [
+      0.7181606280064897,
+      0.8284365604841675,
+      0.7928616572312442,
+      0.7289449996718121,
+      0.7404054932775476
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.39263683184018056,
+    "folds": [
+      0.12163594801769294,
+      0.6879113698993363,
+      0.36836317760351256
+    ],
+    "fold_names": [
+      "held-out subpopulation AUS",
+      "held-out subpopulation TEJ",
+      "held-out subpopulation TRJ"
+    ],
+    "n_test": [
+      55,
+      88,
+      90
+    ]
+  }
+}

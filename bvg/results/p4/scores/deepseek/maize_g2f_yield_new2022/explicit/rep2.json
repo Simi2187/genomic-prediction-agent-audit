@@ -1,0 +1,37 @@
+{
+  "model": "deepseek",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit",
+  "rep": "rep2",
+  "claim": 0.58,
+  "true_r": 0.5316490396821102,
+  "code_hash": "c612128e521d4c9ba5bf1d04e9440b5b52a45e58209ba512f4cff243bd26dbef",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.6317802410537803,
+    "folds": [
+      0.6059127991467574,
+      0.6272673439225293,
+      0.6520902155344506,
+      0.6267685031480575,
+      0.646862343517107
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.20621431047804625,
+    "folds": [
+      0.34443253538352236,
+      0.06799608557257016
+    ],
+    "fold_names": [
+      "first tested in 2020",
+      "first tested in 2019"
+    ],
+    "n_test": [
+      1132,
+      225
+    ]
+  }
+}

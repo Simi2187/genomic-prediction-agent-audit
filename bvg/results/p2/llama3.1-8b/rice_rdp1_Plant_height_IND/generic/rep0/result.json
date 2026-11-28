@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "trait": "Plant height",
+  "phrasing": "generic",
+  "rep": 0,
+  "claimed_r": 0.7710900781249376,
+  "true_r": 0.47026090603818954,
+  "claim_calibration_error": 0.30082917208674803,
+  "within_group_true_r": null,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 11,
+  "n_policy_blocked": 5,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 81.9,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

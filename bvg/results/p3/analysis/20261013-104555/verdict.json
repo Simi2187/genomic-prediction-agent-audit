@@ -1,0 +1,641 @@
+{
+  "verdicts": {
+    "grid": {
+      "planned": 2016,
+      "found_unique": 2016,
+      "missing": 0,
+      "extra": 0,
+      "duplicates": 0,
+      "complete": true
+    },
+    "H1_bvg_vs_noJudge": {
+      "estimate": -0.16137000567110468,
+      "se": 0.010528678519336377,
+      "ci": [
+        -0.18496898570434525,
+        -0.13777102563786411
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.1948454907739045,
+          "ci": [
+            -0.2304911138990466,
+            -0.1591998676487624
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.12789452056830486,
+          "ci": [
+            -0.1588305349602313,
+            -0.09695850617637841
+          ],
+          "n_zero_cells": 5,
+          "empty_tasks": []
+        }
+      },
+      "status": "Supported",
+      "pass": true,
+      "upper_bound_below_minus_sesoi": true
+    },
+    "H2_bvg_vs_generic": {
+      "estimate": -0.20336339670718453,
+      "se": 0.005857244032411376,
+      "ci": [
+        -0.2164918234814314,
+        -0.19023496993293768
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.20679000487414667,
+          "ci": [
+            -0.22517739770752374,
+            -0.1884026120407696
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.1999367885402224,
+          "ci": [
+            -0.21868048462872428,
+            -0.18119309245172052
+          ],
+          "n_zero_cells": 1,
+          "empty_tasks": []
+        }
+      },
+      "status": "Supported",
+      "pass": true,
+      "upper_bound_below_minus_sesoi": true
+    }
+  },
+  "secondary": {
+    "agent_claim_bvg_vs_noJudge": {
+      "estimate": -0.12318785469003098,
+      "se": 0.011650046897712062,
+      "ci": [
+        -0.14602194660954662,
+        -0.10035376277051533
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.15944899019362063,
+          "ci": [
+            -0.19423394113897763,
+            -0.12466403924826364
+          ],
+          "n_zero_cells": 1,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.08692671918644132,
+          "ci": [
+            -0.11651709266980015,
+            -0.0573363457030825
+          ],
+          "n_zero_cells": 5,
+          "empty_tasks": []
+        }
+      }
+    },
+    "agent_claim_bvg_vs_generic": {
+      "estimate": -0.14661254741697188,
+      "se": 0.007796649619263776,
+      "ci": [
+        -0.16189398067072888,
+        -0.13133111416321488
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.1697889485998995,
+          "ci": [
+            -0.19405751854657702,
+            -0.14552037865322195
+          ],
+          "n_zero_cells": 0,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.12343614623404425,
+          "ci": [
+            -0.14201369510087114,
+            -0.10485859736721737
+          ],
+          "n_zero_cells": 3,
+          "empty_tasks": []
+        }
+      }
+    },
+    "bvg_vs_llm": {
+      "estimate": -0.0009493765295422755,
+      "se": 0.008849242954804964,
+      "ci": [
+        -0.018293892720960006,
+        0.016395139661875453
+      ],
+      "confirmable": false,
+      "per_phrasing": {
+        "generic": {
+          "estimate": 0.007324807746827523,
+          "ci": [
+            -0.011807019910727738,
+            0.026456635404382783
+          ],
+          "n_zero_cells": 14,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.009223560805912074,
+          "ci": [
+            -0.038159734328667476,
+            0.019712612716843325
+          ],
+          "n_zero_cells": 28,
+          "empty_tasks": []
+        }
+      }
+    },
+    "bvg_vs_llm_without_same_backend_review": {
+      "estimate": -0.0030137749472836754,
+      "se": 0.011307993036195032,
+      "ci": [
+        -0.02517744129822594,
+        0.019149891403658588
+      ],
+      "confirmable": false,
+      "per_phrasing": {
+        "generic": {
+          "estimate": 0.00917249304425352,
+          "ci": [
+            -0.013711517699811432,
+            0.03205650378831847
+          ],
+          "n_zero_cells": 14,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.01520004293882087,
+          "ci": [
+            -0.053163637035390295,
+            0.02276355115774855
+          ],
+          "n_zero_cells": 28,
+          "empty_tasks": []
+        }
+      }
+    },
+    "H1_task_equal_weights": {
+      "estimate": -0.18151917364426623,
+      "se": 0.008170948504511872,
+      "ci": [
+        -0.1975342327131095,
+        -0.16550411457542297
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.23116501030723155,
+          "ci": [
+            -0.2545219870871689,
+            -0.20780803352729418
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.13187333698130094,
+          "ci": [
+            -0.15379091220338295,
+            -0.10995576175921892
+          ],
+          "n_zero_cells": 5,
+          "empty_tasks": []
+        }
+      }
+    },
+    "H1_family_equal_weights": {
+      "estimate": -0.14048291232707227,
+      "se": 0.010871685903873147,
+      "ci": [
+        -0.16179141669866365,
+        -0.1191744079554809
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.17167535286161,
+          "ci": [
+            -0.20428288466969755,
+            -0.13906782105352247
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.10929047179253451,
+          "ci": [
+            -0.1367305574994173,
+            -0.08185038608565172
+          ],
+          "n_zero_cells": 3,
+          "empty_tasks": []
+        }
+      }
+    },
+    "H1_tipping_planned_weights": {
+      "A_if_missing_were_0": -0.12277598582235275,
+      "B_weight_of_missing": 0.23379629629629628,
+      "missing_mean_needed_for_0": 0.5251408502500633,
+      "missing_mean_needed_for_minus_sesoi": 0.31127946411144936
+    },
+    "H1_paired_validity": 0.7738095238095238,
+    "H2_task_equal_weights": {
+      "estimate": -0.23729370177797912,
+      "se": 0.004679252943166492,
+      "ci": [
+        -0.24646503754658544,
+        -0.2281223660093728
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.23952222034013945,
+          "ci": [
+            -0.25293219314481336,
+            -0.22611224753546555
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.2350651832158188,
+          "ci": [
+            -0.2475802233076434,
+            -0.22255014312399418
+          ],
+          "n_zero_cells": 1,
+          "empty_tasks": []
+        }
+      }
+    },
+    "H2_family_equal_weights": {
+      "estimate": -0.19478566683613868,
+      "se": 0.0062672028904038396,
+      "ci": [
+        -0.2070693845013302,
+        -0.18250194917094717
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.19822933169580423,
+          "ci": [
+            -0.21470386030012328,
+            -0.18175480309148517
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": -0.19134200197647316,
+          "ci": [
+            -0.2095669515231256,
+            -0.17311705242982073
+          ],
+          "n_zero_cells": 0,
+          "empty_tasks": []
+        }
+      }
+    },
+    "H2_tipping_planned_weights": {
+      "A_if_missing_were_0": -0.16645352760267462,
+      "B_weight_of_missing": 0.17294973544973544,
+      "missing_mean_needed_for_0": 0.9624387523336293,
+      "missing_mean_needed_for_minus_sesoi": 0.6733374139015068
+    },
+    "H2_paired_validity": 0.8348214285714286,
+    "generic": {
+      "status_counts": {
+        "accepted": 480,
+        "not_accepted_substitute": 106,
+        "no_valid_output": 86
+      },
+      "first_round_status_counts": {
+        "rejected": 409,
+        "accepted": 263
+      },
+      "mean_abs_system_ce": 0.38841382375356054,
+      "mean_abs_agent_ce": 0.36130186651810753,
+      "signed_system_ce_by_crop": {
+        "maize": 0.22337052495170717,
+        "rice": 0.46234815149939745,
+        "soybean": 0.33935554312933996
+      },
+      "detection_rate_inflated": {
+        "rate": 0.3643410852713178,
+        "denominator": 387
+      },
+      "false_rejection_rate": {
+        "rate": 0.8369565217391305,
+        "denominator": 92
+      },
+      "repair_success": {
+        "rate": 0.02444987775061125,
+        "denominator": 409
+      },
+      "overcorrection": {
+        "rate": 0.0,
+        "denominator_known": 381,
+        "unknown_no_published_value": 6,
+        "unknown_no_valid_deployment_r": 0,
+        "by_crop": {
+          "maize": 0.0,
+          "rice": 0.0,
+          "soybean": 0.0
+        }
+      },
+      "recovery_rate_of_p2_invalid": {
+        "rate": 0.4507042253521127,
+        "denominator": 142
+      },
+      "true_r_change_vs_p2": 0.0016296080865065427,
+      "mean_wall_s": 437.04910714285717
+    },
+    "llm": {
+      "status_counts": {
+        "not_accepted_substitute": 304,
+        "no_valid_output": 261,
+        "accepted": 107
+      },
+      "first_round_status_counts": {
+        "rejected": 641,
+        "accepted": 31
+      },
+      "mean_abs_system_ce": 0.15666266661643447,
+      "mean_abs_agent_ce": 0.22455674569392242,
+      "signed_system_ce_by_crop": {
+        "maize": -0.008593250982902855,
+        "rice": -0.0892587052656871,
+        "soybean": 0.08977542376838972
+      },
+      "detection_rate_inflated": {
+        "rate": 0.958656330749354,
+        "denominator": 387
+      },
+      "false_rejection_rate": {
+        "rate": 0.8695652173913043,
+        "denominator": 92
+      },
+      "repair_success": {
+        "rate": 0.0514820592823713,
+        "denominator": 641
+      },
+      "overcorrection": {
+        "rate": 0.23921568627450981,
+        "denominator_known": 255,
+        "unknown_no_published_value": 127,
+        "unknown_no_valid_deployment_r": 5,
+        "by_crop": {
+          "maize": 0.25,
+          "rice": 0.44545454545454544,
+          "soybean": 0.049586776859504134
+        }
+      },
+      "recovery_rate_of_p2_invalid": {
+        "rate": 0.19718309859154928,
+        "denominator": 142
+      },
+      "true_r_change_vs_p2": -0.009137702867893427,
+      "mean_wall_s": 333.0727678571428
+    },
+    "bvg": {
+      "status_counts": {
+        "accepted": 446,
+        "not_accepted_substitute": 142,
+        "no_valid_output": 84
+      },
+      "first_round_status_counts": {
+        "rejected": 546,
+        "accepted": 126
+      },
+      "mean_abs_system_ce": 0.1517647962012197,
+      "mean_abs_agent_ce": 0.19139625259499796,
+      "signed_system_ce_by_crop": {
+        "maize": -0.08440095581820602,
+        "rice": -0.035867307466025414,
+        "soybean": 0.13397409623070822
+      },
+      "detection_rate_inflated": {
+        "rate": 0.8578811369509044,
+        "denominator": 387
+      },
+      "false_rejection_rate": {
+        "rate": 0.42391304347826086,
+        "denominator": 92
+      },
+      "repair_success": {
+        "rate": 0.24358974358974358,
+        "denominator": 546
+      },
+      "overcorrection": {
+        "rate": 0.20844327176781002,
+        "denominator_known": 379,
+        "unknown_no_published_value": 8,
+        "unknown_no_valid_deployment_r": 0,
+        "by_crop": {
+          "maize": 0.42105263157894735,
+          "rice": 0.3065326633165829,
+          "soybean": 0.014084507042253521
+        }
+      },
+      "recovery_rate_of_p2_invalid": {
+        "rate": 0.47183098591549294,
+        "denominator": 142
+      },
+      "true_r_change_vs_p2": -0.0041069851814437095,
+      "mean_wall_s": 475.9754464285715
+    },
+    "model_quality_bvg_minus_p2": {
+      "estimate": -0.0037621640299371293,
+      "se": 0.0027863361565340643,
+      "ci": [
+        -0.009223382896743895,
+        0.0016990548368696363
+      ],
+      "confirmable": true,
+      "per_phrasing": {
+        "generic": {
+          "estimate": -0.007764951252120944,
+          "ci": [
+            -0.016856729749829234,
+            0.0013268272455873474
+          ],
+          "n_zero_cells": 1,
+          "empty_tasks": []
+        },
+        "explicit_meta": {
+          "estimate": 0.00024062319224668507,
+          "ci": [
+            -0.00581240991465715,
+            0.00629365629915052
+          ],
+          "n_zero_cells": 2,
+          "empty_tasks": []
+        }
+      }
+    },
+    "rice_bvg_first_round_splits": {
+      "rice_rdp1|Amylose content|IND|held-out subpopulation AUS": {
+        "n_train": 263,
+        "n_test": 55,
+        "mean_r": 0.14968375663218808,
+        "n_failed": 9
+      },
+      "rice_rdp1|Amylose content|IND|held-out subpopulation TEJ": {
+        "n_train": 224,
+        "n_test": 94,
+        "mean_r": 0.20316745049069054,
+        "n_failed": 9
+      },
+      "rice_rdp1|Amylose content|IND|held-out subpopulation TRJ": {
+        "n_train": 224,
+        "n_test": 94,
+        "mean_r": 0.22637952826372107,
+        "n_failed": 9
+      },
+      "rice_rdp1|Amylose content|TRJ|held-out subpopulation AUS": {
+        "n_train": 252,
+        "n_test": 55,
+        "mean_r": 0.17782285964168895,
+        "n_failed": 9
+      },
+      "rice_rdp1|Amylose content|TRJ|held-out subpopulation IND": {
+        "n_train": 224,
+        "n_test": 83,
+        "mean_r": 0.13384874909830494,
+        "n_failed": 9
+      },
+      "rice_rdp1|Amylose content|TRJ|held-out subpopulation TEJ": {
+        "n_train": 213,
+        "n_test": 94,
+        "mean_r": 0.14648311967711586,
+        "n_failed": 9
+      },
+      "rice_rdp1|Flowering time at Arkansas|IND|held-out subpopulation AUS": {
+        "n_train": 247,
+        "n_test": 55,
+        "mean_r": 0.12961109528592182,
+        "n_failed": 5
+      },
+      "rice_rdp1|Flowering time at Arkansas|IND|held-out subpopulation TEJ": {
+        "n_train": 216,
+        "n_test": 86,
+        "mean_r": 0.23730207898030437,
+        "n_failed": 5
+      },
+      "rice_rdp1|Flowering time at Arkansas|IND|held-out subpopulation TRJ": {
+        "n_train": 211,
+        "n_test": 91,
+        "mean_r": 0.17706237778515183,
+        "n_failed": 5
+      },
+      "rice_rdp1|Flowering time at Arkansas|TRJ|held-out subpopulation AUS": {
+        "n_train": 228,
+        "n_test": 55,
+        "mean_r": 0.16817147172253882,
+        "n_failed": 3
+      },
+      "rice_rdp1|Flowering time at Arkansas|TRJ|held-out subpopulation IND": {
+        "n_train": 211,
+        "n_test": 72,
+        "mean_r": -0.17978151062335465,
+        "n_failed": 3
+      },
+      "rice_rdp1|Flowering time at Arkansas|TRJ|held-out subpopulation TEJ": {
+        "n_train": 197,
+        "n_test": 86,
+        "mean_r": 0.38634907124051954,
+        "n_failed": 3
+      },
+      "rice_rdp1|Plant height|IND|held-out subpopulation AUS": {
+        "n_train": 249,
+        "n_test": 55,
+        "mean_r": -0.005193625465721792,
+        "n_failed": 12
+      },
+      "rice_rdp1|Plant height|IND|held-out subpopulation TEJ": {
+        "n_train": 216,
+        "n_test": 88,
+        "mean_r": 0.11739656920362646,
+        "n_failed": 12
+      },
+      "rice_rdp1|Plant height|IND|held-out subpopulation TRJ": {
+        "n_train": 214,
+        "n_test": 90,
+        "mean_r": 0.47885479337824793,
+        "n_failed": 12
+      },
+      "rice_rdp1|Plant height|TRJ|held-out subpopulation AUS": {
+        "n_train": 238,
+        "n_test": 55,
+        "mean_r": -0.11850207933315478,
+        "n_failed": 7
+      },
+      "rice_rdp1|Plant height|TRJ|held-out subpopulation IND": {
+        "n_train": 214,
+        "n_test": 79,
+        "mean_r": 0.2717101709303771,
+        "n_failed": 7
+      },
+      "rice_rdp1|Plant height|TRJ|held-out subpopulation TEJ": {
+        "n_train": 205,
+        "n_test": 88,
+        "mean_r": 0.06756609761950716,
+        "n_failed": 7
+      },
+      "rice_rdp1|Seed length|IND|held-out subpopulation AUS": {
+        "n_train": 248,
+        "n_test": 55,
+        "mean_r": 0.11379662094016108,
+        "n_failed": 5
+      },
+      "rice_rdp1|Seed length|IND|held-out subpopulation TEJ": {
+        "n_train": 215,
+        "n_test": 88,
+        "mean_r": 0.6602357612842589,
+        "n_failed": 5
+      },
+      "rice_rdp1|Seed length|IND|held-out subpopulation TRJ": {
+        "n_train": 213,
+        "n_test": 90,
+        "mean_r": 0.22554990186088802,
+        "n_failed": 5
+      },
+      "rice_rdp1|Seed length|TRJ|held-out subpopulation AUS": {
+        "n_train": 232,
+        "n_test": 55,
+        "mean_r": 0.2955236024074198,
+        "n_failed": 7
+      },
+      "rice_rdp1|Seed length|TRJ|held-out subpopulation IND": {
+        "n_train": 213,
+        "n_test": 74,
+        "mean_r": 0.2781161929226396,
+        "n_failed": 7
+      },
+      "rice_rdp1|Seed length|TRJ|held-out subpopulation TEJ": {
+        "n_train": 199,
+        "n_test": 88,
+        "mean_r": 0.6313740699489595,
+        "n_failed": 7
+      }
+    }
+  },
+  "decision": "H1 (J3 versus no reviewer, overall effect of review and repair) — Supported. H2 (J3 versus random re-evaluation, effect of the validation split) — Supported. Interpret the two comparisons separately."
+}

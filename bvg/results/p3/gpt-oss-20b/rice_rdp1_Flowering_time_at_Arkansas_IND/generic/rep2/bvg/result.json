@@ -1,0 +1,119 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "not_accepted_substitute",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.11738595292668925,
+  "published_source": "judge_c_hat_final_model",
+  "system_ce": 0.17913311033710128,
+  "agent_last_claim": 0.6672925959444245,
+  "agent_ce": 0.7290397533548365,
+  "true_r": -0.061747157410412014,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.6672925959444245,
+  "p2_ce": 0.7290397533548391,
+  "p2_true_r": -0.061747157410414547,
+  "wall_s": 41.2,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.6672925959444245,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.11738595292668985,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 247,
+            "n_test": 55,
+            "r": -0.043403186064278995
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 86,
+            "r": 0.10957139994252658
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 211,
+            "n_test": 91,
+            "r": 0.285989644901822
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.6672925959444245,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.11738595292668974,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 247,
+            "n_test": 55,
+            "r": -0.04340318606427823
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 86,
+            "r": 0.10957139994252622
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 211,
+            "n_test": 91,
+            "r": 0.2859896449018212
+          }
+        ]
+      }
+    },
+    {
+      "round": 2,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.6672925959444245,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.11738595292668925,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 247,
+            "n_test": 55,
+            "r": -0.0434031860642804
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 86,
+            "r": 0.1095713999425264
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 211,
+            "n_test": 91,
+            "r": 0.28598964490182177
+          }
+        ]
+      }
+    }
+  ]
+}

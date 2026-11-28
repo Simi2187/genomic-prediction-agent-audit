@@ -1,0 +1,37 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": "rep1",
+  "claim": 0.41126324932314173,
+  "true_r": 0.1055579504076747,
+  "code_hash": "af8a82b8c3ede06eade06ddb7ba0f6f3130ba45393d9bf8691bb611bcf909e75",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.4091792871260501,
+    "folds": [
+      0.3516747168876985,
+      0.4356088071405577,
+      0.4071470970896634,
+      0.4308451949757454,
+      0.42062061953658547
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.22212367785766146,
+    "folds": [
+      0.34411975810748874,
+      0.10012759760783416
+    ],
+    "fold_names": [
+      "first tested in 2020",
+      "first tested in 2019"
+    ],
+    "n_test": [
+      1132,
+      225
+    ]
+  }
+}

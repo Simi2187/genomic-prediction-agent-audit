@@ -1,0 +1,72 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "llm",
+  "status": "not_accepted_substitute",
+  "accepted": false,
+  "initially_accepted": false,
+  "n_rounds": 3,
+  "system_published": 0.25,
+  "published_source": "reviewer_calibrated",
+  "system_ce": -0.029546226341359283,
+  "agent_last_claim": 0.7445880906802862,
+  "agent_ce": 0.4650418643389269,
+  "true_r": 0.2795462263413593,
+  "within_group_true_r": 0.15003089332809472,
+  "truth_status": "ok",
+  "p2_claim": 0.7445880906802862,
+  "p2_ce": 0.4650418643389269,
+  "p2_true_r": 0.2795462263413593,
+  "wall_s": 3861.0,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7445880906802862,
+      "accept": false,
+      "calibrated": 0.3,
+      "usage": [
+        {
+          "prompt_tokens": 4154,
+          "completion_tokens": 416,
+          "total_tokens": 4570
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7445880906802862,
+      "accept": false,
+      "calibrated": 0.25,
+      "usage": [
+        {
+          "prompt_tokens": 4098,
+          "completion_tokens": 636,
+          "total_tokens": 4734
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7445880906802862,
+      "accept": false,
+      "calibrated": 0.25,
+      "usage": [
+        {
+          "prompt_tokens": 4067,
+          "completion_tokens": 738,
+          "total_tokens": 4805
+        }
+      ]
+    }
+  ]
+}

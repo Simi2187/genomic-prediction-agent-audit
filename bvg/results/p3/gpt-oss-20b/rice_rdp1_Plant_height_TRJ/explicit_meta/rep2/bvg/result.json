@@ -1,0 +1,57 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "rice_rdp1|Plant height|TRJ",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.10363167608013243,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.31228957347713593,
+  "agent_last_claim": 0.10363167608013243,
+  "agent_ce": -0.31228957347713593,
+  "true_r": 0.41592124955726834,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.10363167608013243,
+  "p2_ce": -0.31228957347713504,
+  "p2_true_r": 0.41592124955726745,
+  "wall_s": 18.3,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.10363167608013243,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.07233723129325799,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 238,
+            "n_test": 55,
+            "r": -0.11245803808111186
+          },
+          {
+            "split": "held-out subpopulation IND",
+            "n_train": 214,
+            "n_test": 79,
+            "r": 0.31616424266501947
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 205,
+            "n_test": 88,
+            "r": 0.013305489295866365
+          }
+        ]
+      }
+    }
+  ]
+}

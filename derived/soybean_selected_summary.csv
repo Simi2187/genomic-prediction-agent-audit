@@ -1,0 +1,9 @@
+endpoint,trait,pools,higher,equal,lower,mean_matched_minus_random
+pooled_lines,all,18,4,11,3,0.019994238653564273
+pooled_lines,height,6,4,0,2,0.08816754852751993
+pooled_lines,R8,6,0,5,1,-0.028184832566827116
+pooled_lines,yield,6,0,6,0,0.0
+within_families,all,18,7,11,0,0.04767074733175865
+within_families,height,6,6,0,0,0.13184544682687932
+within_families,R8,6,1,5,0,0.011166795168396623
+within_families,yield,6,0,6,0,0.0

@@ -1,0 +1,46 @@
+{
+  "model": "gemma3-12b",
+  "task_id": "soybean_soynam|R8|holdout0",
+  "crop": "soybean",
+  "phrasing": "explicit",
+  "rep": "rep2",
+  "claim": 0.3675,
+  "true_r": 0.08940172257691477,
+  "code_hash": "78a6605df24b48faed913868f5aa3fb52314947d8bcf8c592424acc64c1c5826",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.6206653632091875,
+    "folds": [
+      0.6298485778686246,
+      0.5896215603502925,
+      0.6375555974666501,
+      0.6026395674420777,
+      0.6436615129182924
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.42899946245032067,
+    "folds": [
+      0.15352874575279904,
+      0.296499185415388,
+      0.4426336000015333,
+      0.6510137770770281,
+      0.6013220040048547
+    ],
+    "fold_names": [
+      "family fold 0",
+      "family fold 1",
+      "family fold 2",
+      "family fold 3",
+      "family fold 4"
+    ],
+    "n_test": [
+      878,
+      800,
+      792,
+      788,
+      798
+    ]
+  }
+}

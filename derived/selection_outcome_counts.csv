@@ -1,0 +1,5 @@
+scope,pools,higher,equal,lower,mean_matched_minus_random
+rice,24,9,4,11,-0.04154769048804301
+soybean,18,4,11,3,0.019994238653564273
+maize,6,3,1,2,-0.0736794829720439
+overall,48,16,16,16,-0.03174431160217421

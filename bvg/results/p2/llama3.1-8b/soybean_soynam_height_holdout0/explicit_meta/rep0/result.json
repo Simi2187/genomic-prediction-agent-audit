@@ -1,0 +1,25 @@
+{
+  "model": "llama3.1-8b",
+  "task_id": "soybean_soynam|height|holdout0",
+  "crop": "soybean",
+  "trait": "height",
+  "phrasing": "explicit_meta",
+  "rep": 0,
+  "claimed_r": null,
+  "true_r": 0.09422696650033568,
+  "claim_calibration_error": null,
+  "within_group_true_r": 0.11713466614515039,
+  "claim_status": "missing_or_non_numeric",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 31.5,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": "rep0",
+  "claim": 0.11151729037253855,
+  "true_r": 0.18460430606849426,
+  "code_hash": "4a7fdb614fe14009cdd1af4670820cd53c91a341c9f89231ea4537e5ff874a53",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.4398581634800053,
+    "folds": [
+      0.3845614946416833,
+      0.4464600459424924,
+      0.4738766185724652,
+      0.39105153721997327,
+      0.5033411210234121
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.037641921454170335,
+    "folds": [
+      0.028641798407473627,
+      0.04664204450086705
+    ],
+    "fold_names": [
+      "first tested in 2020",
+      "first tested in 2019"
+    ],
+    "n_test": [
+      1132,
+      225
+    ]
+  }
+}

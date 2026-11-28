@@ -1,0 +1,25 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "trait": "yield",
+  "phrasing": "generic",
+  "rep": 1,
+  "claimed_r": 0.7445880906802862,
+  "true_r": 0.2795462263413593,
+  "claim_calibration_error": 0.4650418643389269,
+  "within_group_true_r": 0.15003089332809472,
+  "claim_status": "ok",
+  "truth_status": "ok",
+  "finished": false,
+  "n_exec": 12,
+  "n_policy_blocked": 0,
+  "n_nocode": 0,
+  "n_format_reminders": 0,
+  "wall_s": 1197.5,
+  "has_final_model": true,
+  "evaluation": {
+    "label": "random",
+    "matched_to_deployment": false
+  }
+}

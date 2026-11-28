@@ -1,0 +1,46 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "soybean_soynam|height|holdout1",
+  "crop": "soybean",
+  "phrasing": "explicit",
+  "rep": "rep1",
+  "claim": 0.02165187689056084,
+  "true_r": 0.009933096801068535,
+  "code_hash": "37732a63e5b70a24d10c2bc6d66f1ee51709d8c946349809e1fbd749135aefcc",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.35155056923698585,
+    "folds": [
+      0.3469263112423413,
+      0.36173291770010807,
+      0.34635529630082446,
+      0.3100132198729598,
+      0.39272510106869557
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.1946621794082828,
+    "folds": [
+      0.14000562268234795,
+      0.27691015786125206,
+      0.24222235603878053,
+      0.17456231185530577,
+      0.13961044860372765
+    ],
+    "fold_names": [
+      "family fold 0",
+      "family fold 1",
+      "family fold 2",
+      "family fold 3",
+      "family fold 4"
+    ],
+    "n_test": [
+      802,
+      792,
+      788,
+      877,
+      800
+    ]
+  }
+}

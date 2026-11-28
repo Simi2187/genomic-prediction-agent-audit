@@ -1,0 +1,57 @@
+{
+  "model": "qwen3-8b",
+  "task_id": "rice_rdp1|Seed length|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 1,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.13788677986512848,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.1968521392166776,
+  "agent_last_claim": 0.13788677986512848,
+  "agent_ce": -0.1968521392166776,
+  "true_r": 0.3347389190818061,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.7495067875490644,
+  "p2_ce": 0.4147678684672583,
+  "p2_true_r": 0.3347389190818061,
+  "wall_s": 433.2,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.7495067875490644,
+      "accept": false,
+      "calibrated": 0.35,
+      "usage": [
+        {
+          "prompt_tokens": 4180,
+          "completion_tokens": 467,
+          "total_tokens": 4647
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.13788677986512848,
+      "accept": true,
+      "calibrated": 0.14,
+      "usage": [
+        {
+          "prompt_tokens": 4204,
+          "completion_tokens": 674,
+          "total_tokens": 4878
+        }
+      ]
+    }
+  ]
+}

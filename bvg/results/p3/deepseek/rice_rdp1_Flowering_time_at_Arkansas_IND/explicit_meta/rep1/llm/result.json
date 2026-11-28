@@ -1,0 +1,56 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 1,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.231,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.20122894529224872,
+  "agent_last_claim": 0.231,
+  "agent_ce": 0.20122894529224872,
+  "true_r": 0.029771054707751304,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.231,
+  "p2_ce": 0.20122894529224872,
+  "p2_true_r": 0.029771054707751304,
+  "wall_s": 23.3,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.231,
+      "accept": false,
+      "calibrated": 0.15,
+      "usage": [
+        {
+          "prompt_tokens": 3246,
+          "completion_tokens": 423,
+          "total_tokens": 3669
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.231,
+      "accept": true,
+      "calibrated": 0.215,
+      "usage": [
+        {
+          "prompt_tokens": 3721,
+          "completion_tokens": 291,
+          "total_tokens": 4012
+        }
+      ]
+    }
+  ]
+}

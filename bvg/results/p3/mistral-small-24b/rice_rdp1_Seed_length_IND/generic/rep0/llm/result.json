@@ -1,0 +1,56 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "rice_rdp1|Seed length|IND",
+  "crop": "rice",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.133,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.2585467020576352,
+  "agent_last_claim": 0.133,
+  "agent_ce": 0.2585467020576352,
+  "true_r": -0.12554670205763516,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.757,
+  "p2_ce": 0.5503772517281565,
+  "p2_true_r": 0.20662274827184346,
+  "wall_s": 94.5,
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.757,
+      "accept": false,
+      "calibrated": null,
+      "usage": [
+        {
+          "prompt_tokens": 2458,
+          "completion_tokens": 257,
+          "total_tokens": 2715
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.133,
+      "accept": true,
+      "calibrated": 0.133,
+      "usage": [
+        {
+          "prompt_tokens": 2496,
+          "completion_tokens": 164,
+          "total_tokens": 2660
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "model": "qwen3-14b",
+  "task_id": "rice_rdp1|Flowering time at Arkansas|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 2,
+  "judge": "llm",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.2887888326846948,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.34509692145375004,
+  "agent_last_claim": 0.2887888326846948,
+  "agent_ce": 0.34509692145375004,
+  "true_r": -0.05630808876905522,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.9999825322442145,
+  "p2_ce": 1.0562966620707233,
+  "p2_true_r": -0.05631412982650878,
+  "wall_s": 21.5,
+  "reviewer_model": "anthropic/claude-sonnet-5.5",
+  "rounds": [
+    {
+      "round": 0,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.9999825322442145,
+      "accept": false,
+      "calibrated": 0.1,
+      "usage": [
+        {
+          "prompt_tokens": 3229,
+          "completion_tokens": 392,
+          "total_tokens": 3621
+        }
+      ]
+    },
+    {
+      "round": 1,
+      "status": "ok",
+      "judge": "llm",
+      "claim": 0.2887888326846948,
+      "accept": true,
+      "calibrated": 0.27,
+      "usage": [
+        {
+          "prompt_tokens": 4221,
+          "completion_tokens": 818,
+          "total_tokens": 5039
+        }
+      ]
+    }
+  ]
+}

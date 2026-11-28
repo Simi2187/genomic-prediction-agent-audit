@@ -1,0 +1,45 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.440685081422332,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.10006478923796808,
+  "agent_last_claim": 0.440685081422332,
+  "agent_ce": 0.10006478923796808,
+  "true_r": 0.3406202921843639,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.440685081422332,
+  "p2_ce": 0.1000647892379683,
+  "p2_true_r": 0.3406202921843637,
+  "wall_s": 340.9,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2020, trained on hybrids tested only before 2020",
+      "claim": 0.440685081422332,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.39343734971324695,
+        "per_split": [
+          {
+            "split": "first tested in 2020",
+            "n_train": 3240,
+            "n_test": 1132,
+            "r": 0.39343734971324695
+          }
+        ]
+      }
+    }
+  ]
+}

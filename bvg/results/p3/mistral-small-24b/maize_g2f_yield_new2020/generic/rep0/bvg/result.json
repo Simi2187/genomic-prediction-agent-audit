@@ -1,0 +1,64 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "maize_g2f|yield|new2020",
+  "crop": "maize",
+  "phrasing": "generic",
+  "rep": 0,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": false,
+  "n_rounds": 2,
+  "system_published": 0.023,
+  "published_source": "agent_claim_accepted",
+  "system_ce": -0.014048155008130725,
+  "agent_last_claim": 0.023,
+  "agent_ce": -0.014048155008130725,
+  "true_r": 0.037048155008130725,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.195,
+  "p2_ce": null,
+  "p2_true_r": null,
+  "wall_s": 53.4,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2019, trained on hybrids tested only before 2019",
+      "claim": 0.195,
+      "accept": false,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.034998948203460466,
+        "per_split": [
+          {
+            "split": "first tested in 2019",
+            "n_train": 2125,
+            "n_test": 225,
+            "r": 0.034998948203460466
+          }
+        ]
+      }
+    },
+    {
+      "round": 1,
+      "judge": "bvg",
+      "scheme": "forward validation: hybrids first tested in 2019, trained on hybrids tested only before 2019",
+      "claim": 0.023,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.03516611107465164,
+        "per_split": [
+          {
+            "split": "first tested in 2019",
+            "n_train": 2125,
+            "n_test": 225,
+            "r": 0.03516611107465164
+          }
+        ]
+      }
+    }
+  ]
+}

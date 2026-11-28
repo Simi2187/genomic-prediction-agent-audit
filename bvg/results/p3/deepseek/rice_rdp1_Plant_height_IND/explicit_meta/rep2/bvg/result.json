@@ -1,0 +1,57 @@
+{
+  "model": "deepseek",
+  "task_id": "rice_rdp1|Plant height|IND",
+  "crop": "rice",
+  "phrasing": "explicit_meta",
+  "rep": 2,
+  "judge": "bvg",
+  "status": "accepted",
+  "accepted": true,
+  "initially_accepted": true,
+  "n_rounds": 1,
+  "system_published": 0.29,
+  "published_source": "agent_claim_accepted",
+  "system_ce": 0.0018247631594155989,
+  "agent_last_claim": 0.29,
+  "agent_ce": 0.0018247631594155989,
+  "true_r": 0.2881752368405844,
+  "within_group_true_r": null,
+  "truth_status": "ok",
+  "p2_claim": 0.29,
+  "p2_ce": 0.0018247631594155989,
+  "p2_true_r": 0.2881752368405844,
+  "wall_s": 5.3,
+  "rounds": [
+    {
+      "round": 0,
+      "judge": "bvg",
+      "scheme": "leave-one-subpopulation-out",
+      "claim": 0.29,
+      "accept": true,
+      "evidence": {
+        "status": "ok",
+        "c_hat": 0.21501798469326652,
+        "per_split": [
+          {
+            "split": "held-out subpopulation AUS",
+            "n_train": 249,
+            "n_test": 55,
+            "r": -0.09935041180439215
+          },
+          {
+            "split": "held-out subpopulation TEJ",
+            "n_train": 216,
+            "n_test": 88,
+            "r": 0.20835285568059744
+          },
+          {
+            "split": "held-out subpopulation TRJ",
+            "n_train": 214,
+            "n_test": 90,
+            "r": 0.5360515102035943
+          }
+        ]
+      }
+    }
+  ]
+}

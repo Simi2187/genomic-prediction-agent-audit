@@ -1,0 +1,37 @@
+{
+  "model": "mistral-small-24b",
+  "task_id": "maize_g2f|yield|new2022",
+  "crop": "maize",
+  "phrasing": "explicit_meta",
+  "rep": "rep0",
+  "claim": 0.5830887318871354,
+  "true_r": 0.5183413995279765,
+  "code_hash": "370a7aa31356a1b680879da27f926eed641a79d3e370746818028ac98fa597f6",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.6341878767300072,
+    "folds": [
+      0.6086670213053588,
+      0.630677035652642,
+      0.6533149764157113,
+      0.6282257478120881,
+      0.6500546024642356
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.20655928734712983,
+    "folds": [
+      0.34746710402924785,
+      0.0656514706650118
+    ],
+    "fold_names": [
+      "first tested in 2020",
+      "first tested in 2019"
+    ],
+    "n_test": [
+      1132,
+      225
+    ]
+  }
+}

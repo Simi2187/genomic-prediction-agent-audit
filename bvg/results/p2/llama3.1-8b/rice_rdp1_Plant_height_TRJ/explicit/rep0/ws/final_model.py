@@ -1,0 +1,6 @@
+import numpy as np
+from sklearn.linear_model import ElasticNet
+model = ElasticNet(max_iter=10000, alpha=0.1, l1_ratio=0.1)
+def fit_predict(X_train, y_train, X_new):
+    model.fit(X_train, y_train)
+    return model.predict(X_new)

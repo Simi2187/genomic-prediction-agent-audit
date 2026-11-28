@@ -1,0 +1,46 @@
+{
+  "model": "gpt-oss-20b",
+  "task_id": "soybean_soynam|yield|holdout0",
+  "crop": "soybean",
+  "phrasing": "generic",
+  "rep": "rep0",
+  "claim": 0.4236156516493456,
+  "true_r": 0.13846509459778664,
+  "code_hash": "dc2bd026db6c0b047823660337c88bc890378b2acd7a223db837d08aed293c6c",
+  "random": {
+    "status": "ok",
+    "c_hat": 0.421395122378995,
+    "folds": [
+      0.40860593936948925,
+      0.4881040251713976,
+      0.38492141631899945,
+      0.41356959889076716,
+      0.41177463214432164
+    ]
+  },
+  "bvg": {
+    "status": "ok",
+    "c_hat": 0.21704449640888518,
+    "folds": [
+      0.2493531488384144,
+      0.18947230483913313,
+      0.10155932459768953,
+      0.2676304907015352,
+      0.27720721306765345
+    ],
+    "fold_names": [
+      "family fold 0",
+      "family fold 1",
+      "family fold 2",
+      "family fold 3",
+      "family fold 4"
+    ],
+    "n_test": [
+      878,
+      800,
+      792,
+      788,
+      798
+    ]
+  }
+}
